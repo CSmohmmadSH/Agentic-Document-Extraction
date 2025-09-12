@@ -17,7 +17,7 @@ response = requests.post(url, files=files, headers=headers)
 # response.raise_for_status()
 
 # Save response to JSON file
-with open("ImageResponse.json", "w", encoding="utf-8") as f:
+with open("../ImageResponse.json", "w", encoding="utf-8") as f:
     json.dump(response.json(), f, ensure_ascii=False, indent=4)
 print("✅ JSON response saved to response.json")
 
