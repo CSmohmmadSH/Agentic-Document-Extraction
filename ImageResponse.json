@@ -1,0 +1,23 @@
+{
+    "data": {
+        "markdown": "## Document Description\n\nThis document is an official letter from the Kingdom of Saudi Arabia, featuring the emblem of the country at the top center. It is issued by the Council of Ministers and is dated 1444/11/27 AH. The document number is 6379.\n\n### Content Summary\n\nThe letter discusses the approval of a memorandum of understanding between the Kingdom of Saudi Arabia and the International Federation of Red Cross and Red Crescent Societies. The memorandum focuses on cooperation in the field of limiting nuclear, chemical, and biological weapons.\n\n### Key Details\n\n- **Date of Issue**: 1444/11/27 AH\n- **Document Number**: 6379\n- **Issuing Authority**: Council of Ministers, Kingdom of Saudi Arabia\n- **Subject**: Approval of a memorandum of understanding\n- **Parties Involved**: \n  - Kingdom of Saudi Arabia\n  - International Federation of Red Cross and Red Crescent Societies\n- **Focus**: Cooperation in limiting nuclear, chemical, and biological weapons\n- **Approval Reference**: \n  - Royal Decree No. 111105 dated 1444/11/28 AH\n  - Council of Ministers Decision No. 589 dated 1444/11/28 AH\n\n### Signatory\n\n- **Name**: Salman bin Abdulaziz Al Saud\n\n### Additional Notes\n\nThe document emphasizes the importance of international cooperation in the field of disarmament and highlights the role of the Red Cross and Red Crescent in humanitarian efforts. <!-- figure, from page 0 (l=0.054,t=0.006,r=0.977,b=0.987), with ID f729de87-1bc6-4525-8211-6fed22f0f661 -->",
+        "chunks": [
+            {
+                "text": "## Document Description\n\nThis document is an official letter from the Kingdom of Saudi Arabia, featuring the emblem of the country at the top center. It is issued by the Council of Ministers and is dated 1444/11/27 AH. The document number is 6379.\n\n### Content Summary\n\nThe letter discusses the approval of a memorandum of understanding between the Kingdom of Saudi Arabia and the International Federation of Red Cross and Red Crescent Societies. The memorandum focuses on cooperation in the field of limiting nuclear, chemical, and biological weapons.\n\n### Key Details\n\n- **Date of Issue**: 1444/11/27 AH\n- **Document Number**: 6379\n- **Issuing Authority**: Council of Ministers, Kingdom of Saudi Arabia\n- **Subject**: Approval of a memorandum of understanding\n- **Parties Involved**: \n  - Kingdom of Saudi Arabia\n  - International Federation of Red Cross and Red Crescent Societies\n- **Focus**: Cooperation in limiting nuclear, chemical, and biological weapons\n- **Approval Reference**: \n  - Royal Decree No. 111105 dated 1444/11/28 AH\n  - Council of Ministers Decision No. 589 dated 1444/11/28 AH\n\n### Signatory\n\n- **Name**: Salman bin Abdulaziz Al Saud\n\n### Additional Notes\n\nThe document emphasizes the importance of international cooperation in the field of disarmament and highlights the role of the Red Cross and Red Crescent in humanitarian efforts.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.05375,
+                            "t": 0.006185939553219447,
+                            "r": 0.9774999999999999,
+                            "b": 0.9870992115637318
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "figure",
+                "chunk_id": "f729de87-1bc6-4525-8211-6fed22f0f661"
+            }
+        ]
+    }
+}
