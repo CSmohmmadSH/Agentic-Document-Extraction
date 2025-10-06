@@ -1,0 +1,569 @@
+{
+    "data": {
+        "markdown": "RICE <!-- text, from page 0 (l=0.440,t=0.068,r=0.560,b=0.108), with ID 18abc756-ed90-428c-b813-a8c9b332b8b9 -->\n\nSummary : This map displays the major rice exporting and importing countries worldwide, using color coding to distinguish between exporters and importers.\n\nmap:\nScope & Reference :\n  • World map with a Robinson projection.\n  • All continents are visible; latitude and longitude grid lines are present.\n  • No explicit scale bar or north arrow, but standard map orientation (north up).\n\nKeys & Annotations :\n  • Title: \"Major Rice Exporters and Importers\".\n  • Legend at the bottom center:\n    – Yellow: Major Exporters\n    – Orange: Major Importers\n  • No country names or additional annotations on the map itself.\n\nOrdering :\n  • Countries are color-coded:\n    – Major Exporters (yellow): United States, Brazil, India, Thailand, Vietnam.\n    – Major Importers (orange): China, Indonesia, Bangladesh, Saudi Arabia, Iran, Iraq, Nigeria, South Africa, several European countries, and others.\n  • Most other countries are left in the default map color (blue), indicating they are neither major exporters nor importers.\n\nAnalysis :\n  • Major rice exporters are concentrated in Asia (India, Thailand, Vietnam), the Americas (United States, Brazil), and are relatively few in number.\n  • Major importers are more widely distributed, including large parts of Asia (China, Indonesia, Bangladesh), the Middle East, Africa, and Europe.\n  • The map visually emphasizes the global trade flow of rice, with production concentrated in a few countries and consumption/import spread across many regions. <!-- figure, from page 0 (l=0.206,t=0.153,r=0.782,b=0.382), with ID 3fe9a839-f40d-404b-a73c-3335d056ab1f -->\n\nPRICES <!-- text, from page 0 (l=0.076,t=0.434,r=0.151,b=0.455), with ID 7c8ba706-8181-476d-b8b5-ee328ddf0bfc -->\n\n**Generally firm, although patterns vary across market segments**\nInternational rice prices have made moderate increases in the past five months, as depicted by the FAO All Rice Price Index (2002–2004=100), rising from a June value of 209 points to 216 points in October. Despite this general firmness, quotations have not followed consistent patterns across the various rice market segments. After a prolonged period of weakness, Japonica prices have <!-- text, from page 0 (l=0.074,t=0.469,r=0.482,b=0.623), with ID 98531fdb-74ff-47f0-81fc-63ce5dc935f4 -->\n\nSummary : This figure presents a multi-series line chart comparing export prices for higher-quality Indica rice in selected countries from October 2015 to October 2017, measured in USD per tonne.\n\nline chart:\n# Title & Axes :\n  • Title: \"Figure 1. Export prices for higher-quality Indica rice in selected countries\"\n  • Y-axis: \"USD per tonne\" (range: 280 to 520, tick marks at 280, 340, 400, 460, 520)\n  • X-axis: Date (monthly intervals from Oct 15 to Oct 17; tick labels: Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17)\n\n# Data Points :\n  • US 2/4% L.G. (purple solid line): \n      – Starts near 500 USD/tonne in Oct 15, declines to ~400 by Oct 16, then rises sharply to ~520 by Oct 17.\n  • Thailand 100% B (orange solid line): \n      – Starts near 380 USD/tonne, fluctuates between 380–460, peaks near 460 in Jun 17, then declines to ~400 by Oct 17.\n  • Viet Nam 5% (blue solid line): \n      – Starts near 350 USD/tonne, fluctuates between 340–400, with a peak near 400 in Jun 17.\n  • Pakistan 5% (green dashed line): \n      – Starts near 300 USD/tonne, rises to ~380 by Jun 16, then fluctuates between 340–400, ending near 360 in Oct 17.\n  • India IR 5% (light blue solid line): \n      – Starts near 340 USD/tonne, remains relatively stable between 340–380, with a small peak near 400 in Jun 17.\n\n# Design Encodings :\n  • US 2/4% L.G.: purple solid line\n  • Thailand 100% B: orange solid line\n  • Viet Nam 5%: blue solid line\n  • Pakistan 5%: green dashed line\n  • India IR 5%: light blue solid line\n  • All series plotted on the same axes; no log-scale, error bars, or confidence bands.\n\n# Distribution & Trends :\n  • US 2/4% L.G. shows a pronounced decline followed by a sharp increase.\n  • Thailand 100% B and Viet Nam 5% both show moderate fluctuations and a peak around mid-2017.\n  • Pakistan 5% starts lower, rises, then stabilises.\n  • India IR 5% remains the most stable, with minor fluctuations.\n\n# Analysis :\n  • US 2/4% L.G. consistently commands the highest price, with a notable dip and subsequent surge.\n  • Thailand 100% B and Viet Nam 5% prices are closely matched, peaking in mid-2017.\n  • Pakistan 5% starts as the lowest but converges with other series by mid-2016.\n  • India IR 5% is the most stable, with the least volatility.\n  • All series show a general upward trend from early 2017 to mid-2017, followed by some divergence. <!-- figure, from page 0 (l=0.078,t=0.631,r=0.494,b=0.918), with ID 75e94e6c-9f95-4c03-a92f-7246b8ec4733 -->\n\nregained momentum, as prospects of a smaller US harvest\nhave amplified the support lent by seasonal tightness and\nthe resumption of trading activities in the Far East. In the\nfragrant market, the strength manifested by Basmati prices\nearlier in the year spread to Thai Hom Mali rice values,\ncausing aromatic prices to reach multi-year highs. <!-- text, from page 0 (l=0.506,t=0.438,r=0.919,b=0.538), with ID 4cc4ec44-1a24-4219-9013-3ccbc3c2d1cf -->\n\nHowever, in the Indica market, price firmness during the first half of the year was followed by considerably weaker patterns. This was especially the case in Asia, where prices fell amid signs that ample exportable availabilities existed to meet reviving demand from African buyers and the <!-- text, from page 0 (l=0.507,t=0.538,r=0.922,b=0.622), with ID 87f7ad0c-b192-4f56-8fca-e67b0556bafa -->\n\nSummary : This figure presents a multi-series line chart comparing export prices (USD per tonne) for aromatic and Japonica rice varieties in selected countries from October 2015 to October 2017.\n\nline chart:\nTitle & Axes :\n  • Title: \"Figure 2. Export prices for Aromatic and Japonica rice in selected countries\".\n  • Y-axis: \"USD per tonne\", with tick marks at 500, 650, 800, 950, 1100, 1250, 1400.\n  • X-axis: Date range from \"Oct 15\" to \"Oct 17\", with tick marks at approximately 6-month intervals (Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17).\n\nData Points :\n  • Pakistan Basmati (solid blue line): \n      – Starts near 650 USD/tonne in Oct 15, fluctuates, rises sharply after Oct 16, peaks above 1250 USD/tonne around Jun 17, then declines to about 1100 USD/tonne by Oct 17.\n  • Thai Fragrant 100% B (solid orange line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, remains flat until early 2017, then rises steadily to peak near 1100 USD/tonne by Oct 17.\n  • India Pusa Basmati (dashed blue line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 800 USD/tonne by Oct 16, then rises sharply, peaking above 1350 USD/tonne around Jun 17, and ends near 1100 USD/tonne by Oct 17.\n  • US 1/4% M.G. (dashed green line): \n      – Starts near 800 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, then gradually rises to about 850 USD/tonne by Oct 17.\n\nDesign Encodings :\n  • Pakistan Basmati: solid blue line.\n  • Thai Fragrant 100% B: solid orange line.\n  • India Pusa Basmati: dashed blue line.\n  • US 1/4% M.G.: dashed green line.\n  • All lines are continuous, no markers; legend is present for series identification.\n\nDistribution & Trends :\n  • Pakistan Basmati and India Pusa Basmati show similar trends: initial decline, then sharp increase peaking mid-2017, followed by a slight decrease.\n  • Thai Fragrant 100% B shows a decline, plateau, then steady increase.\n  • US 1/4% M.G. shows a gradual decline followed by a slow, steady increase.\n\nAnalysis :\n  • All rice varieties experienced a price decline from Oct 15 to Oct 16.\n  • Pakistan Basmati and India Pusa Basmati had the most pronounced price surge from late 2016 to mid-2017, peaking above 1250 and 1350 USD/tonne, respectively.\n  • Thai Fragrant 100% B and US 1/4% M.G. had less dramatic increases, with Thai Fragrant peaking near 1100 USD/tonne and US 1/4% M.G. ending near 850 USD/tonne.\n  • The data suggests a global upward trend in aromatic rice export prices from late 2016 to mid-2017, with some decline or plateauing by Oct 17. <!-- figure, from page 0 (l=0.507,t=0.631,r=0.923,b=0.919), with ID 53016d07-32f9-433d-86f2-b3a1391f4e3c -->\n\n28 <!-- marginalia, from page 0 (l=0.067,t=0.960,r=0.097,b=0.983), with ID 4eb77624-ccfa-4c2f-8a6f-658d11fcf237 -->\n\nFOOD OUTLOOK  \nNOVEMBER 2017 <!-- marginalia, from page 0 (l=0.111,t=0.960,r=0.220,b=0.987), with ID 83f7060d-052d-4f0f-8921-091c3ae25196 -->\n\nMarket assessments <!-- marginalia, from page 0 (l=0.006,t=0.060,r=0.042,b=0.239), with ID 9aa0c892-0c9c-4d4d-b2c1-f9dbef765466 -->\n\nsurge in orders from South Asian countries affected by\npoor weather. In Thailand, the price of benchmark 100%\nB white rice dropped by 12 percent below its June value to\narrive at USD 411 per tonne in October, notwithstanding a\ngeneral strengthening of the Thai baht. Among the major\nrice exporters, only the United States saw long-grain prices\ncontinue their upward trajectory, sustained primarily by\nexpectations of a steep production decline and an upbeat\npace of foreign sales. <!-- text, from page 1 (l=0.074,t=0.071,r=0.488,b=0.222), with ID 5b79e935-cafc-43c8-976a-0de1c424e836 -->\n\nOn an annual basis, these tendencies brought the January–October average of the FAO All Rice Price Index to 204 points, up 4 percent from its value in the corresponding period of 2016. Most of this increase was the result of a 32 percent surge in aromatic quotations, although lower quality Indica values also posted a 3 percent increase. Prices in the other rice market segments remained slightly below their corresponding levels in the previous year. <!-- text, from page 1 (l=0.075,t=0.222,r=0.493,b=0.374), with ID 53815369-7bcc-4de6-b49b-fc9d588a239b -->\n\nPRODUCTION\n\nGrowth prospects undermined by weather setbacks\nSince the previous Food Outlook report, a series of unfavourable climate-related events have affected main paddy crops in the Northern Hemisphere, which have now reached the harvesting stage. This has been the case in Asia, where, unlike 2016, the critical Northern Hemisphere summer months were characterized by mixed growing conditions that inhibited planting expansions. As a result, FAO’s latest forecast of world rice production in 2017 points to a broadly stable output level of 500.8 million tonnes (milled basis). <!-- text, from page 1 (l=0.075,t=0.384,r=0.494,b=0.622), with ID a0e62e6f-eded-4682-b14b-2c604117d063 -->\n\nSummary : This figure presents global paddy (rice) production in million tonnes and the area harvested in million hectares from 2009 to 2017, showing both annual production (bar chart) and area (line chart) trends.\n\nbar and line chart:\n# Title & Axes :\n  • Title: \"Figure 3. Global paddy production and area\".\n  • Left Y-axis: \"million tonnes\" (range: 500 to 780, tick marks at 556, 612, 668, 724, 780).\n  • Right Y-axis: \"million ha\" (range: 130 to 165, tick marks at 137, 144, 151, 158, 165).\n  • X-axis: Years (labels: 2009, 2011, 2013, 2015, 2016 estim., 2017 f'cast).\n\n# Data Points :\n  • Production (bar chart, blue):\n    – 2009: ~668 million tonnes\n    – 2010: ~680 million tonnes\n    – 2011: ~710 million tonnes\n    – 2012: ~720 million tonnes\n    – 2013: ~730 million tonnes\n    – 2014: ~735 million tonnes\n    – 2015: ~735 million tonnes\n    – 2016 (estim.): ~750 million tonnes\n    – 2017 (f'cast): ~760 million tonnes\n  • Area (line chart, orange):\n    – 2009: ~158 million ha\n    – 2010: ~160 million ha\n    – 2011: ~162 million ha\n    – 2012: ~163 million ha\n    – 2013: ~164 million ha\n    – 2014: ~162 million ha\n    – 2015: ~160 million ha\n    – 2016 (estim.): ~161 million ha\n    – 2017 (f'cast): ~161 million ha\n\n# Design Encodings :\n  • Production: Blue vertical bars.\n  • Area: Orange line with slight undulations.\n  • Dual Y-axes: Left for production, right for area.\n  • X-axis: Years, with some years omitted for spacing.\n  • Legend: Blue for \"Production\", orange for \"Area\".\n\n# Distribution & Trends :\n  • Production shows a steady increase from 2009 to 2017.\n  • Area increases from 2009 to 2013, peaks, then slightly declines and stabilizes from 2015 onward.\n\n# Analysis :\n  • Global paddy production has consistently increased over the period, rising from about 668 million tonnes in 2009 to a forecast of about 760 million tonnes in 2017.\n  • The area harvested increased until 2013, peaking at about 164 million ha, then declined slightly and stabilized around 160–161 million ha.\n  • The increase in production outpaces the increase in area, suggesting improvements in yield or efficiency.\n  • No major anomalies; both series show smooth trends with no abrupt changes. <!-- figure, from page 1 (l=0.077,t=0.637,r=0.494,b=0.919), with ID 5eb6ec74-0ec0-4dc6-add4-d60c7ca1adac -->\n\nProduction in Asia is now forecast to fall 550 000 tonnes below the 2016 bumper harvest to 452.5 million tonnes. Within the region, the Republic of Korea, Japan, Nepal and Viet Nam are all set to see output negatively affected by excess rains or cloudy conditions, whereas reductions in the Democratic People’s Republic of Korea and <!-- text, from page 1 (l=0.504,t=0.070,r=0.916,b=0.173), with ID dc741991-39ba-42d1-a5e9-cfe723239e36 -->\n\nSri Lanka would be linked to abnormal dryness. A sequence of floods also dampened the outlook for Bangladesh, likely translating into a third successive season of little or negative production growth. In India, although government incentives kept Kharif crop plantings at above-normal levels, the uneven distribution of the rains caused main-crop acreage to decline by 0.9 percent year-on-year. The monsoon also left behind a mixed water supply situation that could preclude a sizeable increase in secondary crop plantings. As a result, FAO anticipates 2017 output in India to fall 1 percent below the 2016 all-time high to 109.5 million tonnes. In China (Mainland), even though this year’s cut in the government purchasing prices reduced Indica plantings, most of the area contraction is likely to be compensated by yield improvements and a shift away from maize cultivation in favour of still profitable Japonica rice. Thus, the country’s 2017 output is seen little changed year-to-year, at 141.8 million tonnes. Among the countries that have benefitted from more favourable weather, particularly positive results are expected in Indonesia, where the sector continues to draw support from the Government, but also in Thailand, where improved price prospects and ample water supplies are likely to allow another output expansion. Record-breaking crops are also anticipated in Cambodia, Pakistan and the Philippines, with the Islamic Republic of Iran, Iraq, the Lao People’s Democratic Republic, Malaysia, Myanmar and Turkey all set to gather larger crops. <!-- text, from page 1 (l=0.504,t=0.174,r=0.923,b=0.619), with ID 56071bc9-734d-4ca4-918a-3b9393cc818c -->\n\nSummary : This bar chart compares paddy (rice) production in Asia across six country/region categories for the years 2016 and the 2017 forecast, measured in million tonnes.\n\nbar chart:\n# Title & Axes :\n  • Title: \"Figure 4. Paddy production in Asia\"\n  • Y-axis: \"million tonnes\" (range: 0 to 210, tick marks at 0, 35, 70, 105, 140, 175, 210)\n  • X-axis: Categories: China, India, Indonesia, Bangladesh, Viet Nam, Others\n\n# Data Points :\n  • Series: 2016 (green bars), 2017 forecast (blue bars)\n  • China: 2016 ≈ 210, 2017 forecast ≈ 210\n  • India: 2016 ≈ 170, 2017 forecast ≈ 170\n  • Indonesia: 2016 ≈ 75, 2017 forecast ≈ 80\n  • Bangladesh: 2016 ≈ 50, 2017 forecast ≈ 50\n  • Viet Nam: 2016 ≈ 45, 2017 forecast ≈ 45\n  • Others: 2016 ≈ 140, 2017 forecast ≈ 140\n\n# Design Encodings :\n  • 2016 data: green bars\n  • 2017 forecast: blue bars\n  • Side-by-side bar arrangement for each category\n\n# Distribution & Trends :\n  • China and India have the highest paddy production, both far exceeding other categories.\n  • Indonesia, Bangladesh, and Viet Nam have much lower production, with Indonesia slightly higher than the other two.\n  • \"Others\" category is substantial, similar to India.\n  • Minimal change between 2016 and 2017 forecast for all categories except a slight increase for Indonesia.\n\n# Analysis :\n  • Paddy production in Asia is dominated by China and India, each producing over 170 million tonnes.\n  • The \"Others\" category also contributes significantly, matching India's output.\n  • Indonesia shows a small increase in the 2017 forecast compared to 2016, while other categories remain stable.\n  • Bangladesh and Viet Nam have the lowest production among the listed countries.\n  • Overall, the data suggests stable paddy production across Asia from 2016 to 2017, with only minor changes. <!-- figure, from page 1 (l=0.507,t=0.637,r=0.922,b=0.918), with ID 857e8e62-cbc6-4842-9063-825a1ea78ad0 -->\n\nFOOD OUTLOOK  \nNOVEMBER 2017 <!-- marginalia, from page 1 (l=0.782,t=0.960,r=0.891,b=0.987), with ID 627dc4fd-5ac4-44df-9b97-4f1239fef871 -->\n\n29 <!-- marginalia, from page 1 (l=0.901,t=0.960,r=0.930,b=0.983), with ID c4f62d6c-2477-4f07-b5f5-47580e78649b -->\n\nRICE <!-- marginalia, from page 1 (l=0.961,t=0.133,r=0.996,b=0.184), with ID c9c2de40-f96d-4b13-a869-50688a7a7647 -->\n\nTable 1. World rice market at a glance\n<table><thead><tr><th colspan=\"5\">Table 1. World rice market at a glance</th></tr><tr><th></th><th>2015/16</th><th>2016/17 estim.</th><th>2017/18 f'cast</th><th>Change: 2017/18 over 2016/17</th></tr><tr><th colspan=\"4\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\">WORLD BALANCE</td></tr><tr><td>Production</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr><tr><td>Trade ¹</td><td>41.5</td><td>45.0</td><td>45.4</td><td>1.0</td></tr><tr><td>Total utilization</td><td>492.6</td><td>497.8</td><td>503.2</td><td>1.1</td></tr><tr><td>Food</td><td>395.8</td><td>400.9</td><td>406.6</td><td>1.4</td></tr><tr><td>Ending stocks²</td><td>166.5</td><td>168.5</td><td>169.2</td><td>0.4</td></tr><tr><td colspan=\"5\">SUPPLY AND DEMAND INDICATORS</td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>53.6</td><td>53.7</td><td>53.8</td><td>0.2</td></tr><tr><td>LIFDC (kg/yr)</td><td>55.1</td><td>55.1</td><td>55.2</td><td>0.2</td></tr><tr><td>World stock-to-use ratio (%)</td><td>33.4</td><td>33.5</td><td>33.1</td><td></td></tr><tr><td>Major exporters stock-to-disappearance ratio³ (%)</td><td>19.3</td><td>18.5</td><td>16.9</td><td></td></tr><tr><td colspan=\"5\">FAO RICE PRICE INDEX (2002-2004=100)</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>2015</td><td>2016</td><td>2017 Jan-Oct</td><td>Change: Jan-Oct 2017 over Jan-Oct 2016 %</td></tr><tr><td></td><td>211</td><td>194</td><td>204</td><td>4.5</td></tr></tbody></table>\n¹ Calendar year exports (second year shown).\n² May not equal the difference between supply (defined as production plus carryover stocks) due to differences in individual country marketing years.\n³ Major exporters include India, Pakistan, Thailand, the United States and Viet Nam. <!-- table, from page 2 (l=0.073,t=0.067,r=0.494,b=0.510), with ID dbb18f8e-923a-436c-b239-b04dff4b059f -->\n\nTable 2. Rice Production: leading producers *\n<table><thead><tr><th colspan=\"5\">Table 2. Rice Production: leading producers *</th></tr><tr><th></th><th>2015</th><th>2016<br>estim.</th><th>2017<br>f.cast</th><th>Change:<br>2017 over<br>2016</th></tr><tr><th></th><th colspan=\"3\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td>China (Mainland)</td><td>142.6</td><td>141.7</td><td>141.8</td><td>0.0</td></tr><tr><td>India</td><td>104.4</td><td>110.2</td><td>109.5</td><td>-0.6</td></tr><tr><td>Indonesia</td><td>45.8</td><td>45.6</td><td>46.6</td><td>2.1</td></tr><tr><td>Bangladesh</td><td>35.0</td><td>34.7</td><td>34.1</td><td>-1.7</td></tr><tr><td>Viet Nam</td><td>29.3</td><td>28.3</td><td>28.2</td><td>-0.6</td></tr><tr><td>Thailand</td><td>18.2</td><td>21.6</td><td>22.3</td><td>3.2</td></tr><tr><td>Myanmar</td><td>16.5</td><td>17.1</td><td>17.3</td><td>1.2</td></tr><tr><td>Philippines</td><td>11.4</td><td>12.1</td><td>12.6</td><td>3.7</td></tr><tr><td>Brazil</td><td>8.5</td><td>7.2</td><td>8.4</td><td>16.3</td></tr><tr><td>Japan</td><td>7.6</td><td>7.7</td><td>7.6</td><td>-1.8</td></tr><tr><td>Pakistan</td><td>6.8</td><td>6.8</td><td>7.2</td><td>4.9</td></tr><tr><td>United States</td><td>6.1</td><td>7.1</td><td>5.7</td><td>-20.3</td></tr><tr><td>Cambodia</td><td>5.6</td><td>6.0</td><td>6.1</td><td>1.9</td></tr><tr><td>Egypt</td><td>4.1</td><td>4.3</td><td>4.4</td><td>1.3</td></tr><tr><td>Korea Rep. of</td><td>4.3</td><td>4.2</td><td>4.0</td><td>-5.8</td></tr><tr><td>World</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr></tbody></table>\n* Countries listed according to their position in global production (average 2015-2017). <!-- table, from page 2 (l=0.074,t=0.541,r=0.491,b=0.921), with ID 44eef55c-6ddf-49f0-b9c6-a0c92f1a058b -->\n\nAggregate output in Africa is forecast to reach\n20.3 million tonnes in 2017, 1 percent more than the 2016\nall-time high. Most of the region’s growth is predicted to\nconcentrate in West Africa, as generally plentiful rains have\nenabled producers in the subregion to respond to attractive\nprices and government assistance programmes by expanding\nplantings. With the exception of Burkina Faso, Guinea <!-- text, from page 2 (l=0.505,t=0.071,r=0.921,b=0.189), with ID 6e6c3be5-cca8-42d0-a1e0-5aa3776da7d8 -->\n\nBissau and Mauritania, most West African countries are anticipated to end the season with positive results. Particularly strong gains are likely in Ghana, Nigeria, Mali and Senegal. After two successive years of unseasonable dryness, more normal rainfall patterns allowed output to recover in Malawi, <!-- text, from page 2 (l=0.506,t=0.190,r=0.924,b=0.272), with ID 5fa65d24-a530-495c-9d20-2b9e982ea221 -->\n\n**Mozambique** and **Zambia**, while better yields are expected to be behind a small expansion in **Egypt**. The outlook is more downcast elsewhere in the continent. This would be namely the case of **Madagascar**, where production is seen falling to a 13-year low of 2.2 million tonnes as a result of severe dryness and damages caused by cyclone Enawo. Crops in the **United Republic of Tanzania** were similarly marred by erratic rains early in the season, fueling expectations of output falling to 2.0 million tonnes, 10 percent short of heights attained in 2016. <!-- text, from page 2 (l=0.506,t=0.272,r=0.924,b=0.438), with ID 6941eb73-d668-4003-9e30-4e57a5d2c26a -->\n\nIn *Latin America and the Caribbean*, 2017 production is predicted to reach a record level of 19.2 million tonnes, 7 percent more than the 2016 level. In South America, where most countries have already concluded the season, generally favourable growing conditions boosted yields, more than offsetting area cuts instigated by tight profit margins. In **Brazil**, production rebounded by 16 percent to 8.4 million tonnes. Output also expanded in **Colombia**, <!-- text, from page 2 (l=0.506,t=0.438,r=0.917,b=0.571), with ID a0babf1e-7b7b-4cde-b064-2f02ef059d13 -->\n\nGuyana and Uruguay, more than compensating for reductions in Argentina, Chile, Ecuador and Peru. The outlook is also positive for countries located in Central American and the Caribbean, especially for Haiti, Mexico and the Dominican Republic, even if an intense Atlantic hurricane season has caused crop damages in several countries in the subregion. <!-- text, from page 2 (l=0.506,t=0.572,r=0.915,b=0.687), with ID caef4976-b29c-4fcf-84f9-53c034569932 -->\n\nIn **Australia**, notwithstanding some initial setbacks associated with untimely rains, production staged a three-fold recovery to 543 000 tonnes, as ample water supplies and attractive producer margins permitted plantings to rebound. By contrast, in the **United States** the 2017 season is likely to end with a 20 percent reduction in output to total 5.7 million tonnes, as competition with other crops caused plantings to contract sharply and extensive flooding problems led to additional area losses. Growth prospects for the **EU** and the **Russian Federation** were similarly dampened by area cuts in response to unattractive prices, although yield improvements may help stabilize the 2017 output in the EU at around 1.8 million tonnes. <!-- text, from page 2 (l=0.507,t=0.688,r=0.925,b=0.905), with ID eab3266f-77e8-4362-8969-964c15e6b4af -->\n\n30 <!-- marginalia, from page 2 (l=0.068,t=0.960,r=0.097,b=0.983), with ID bf051adf-f19c-4795-b267-4f9e12e375fd -->\n\nFOOD OUTLOOK  \nNOVEMBER 2017 <!-- text, from page 2 (l=0.112,t=0.959,r=0.220,b=0.988), with ID 637642c2-3a74-418b-9bf1-31566a4eff30 -->\n\nMarket assessments <!-- marginalia, from page 2 (l=0.005,t=0.058,r=0.043,b=0.242), with ID b2f58092-500d-46a4-a158-ecb9e1a8e616 -->",
+        "extracted_schema": null,
+        "extraction_metadata": null,
+        "chunks": [
+            {
+                "text": "RICE",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.4403889775276184,
+                            "t": 0.06757548451423645,
+                            "r": 0.5601940751075745,
+                            "b": 0.10778884589672089
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "18abc756-ed90-428c-b813-a8c9b332b8b9",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Summary : This map displays the major rice exporting and importing countries worldwide, using color coding to distinguish between exporters and importers.\n\nmap:\nScope & Reference :\n  • World map with a Robinson projection.\n  • All continents are visible; latitude and longitude grid lines are present.\n  • No explicit scale bar or north arrow, but standard map orientation (north up).\n\nKeys & Annotations :\n  • Title: \"Major Rice Exporters and Importers\".\n  • Legend at the bottom center:\n    – Yellow: Major Exporters\n    – Orange: Major Importers\n  • No country names or additional annotations on the map itself.\n\nOrdering :\n  • Countries are color-coded:\n    – Major Exporters (yellow): United States, Brazil, India, Thailand, Vietnam.\n    – Major Importers (orange): China, Indonesia, Bangladesh, Saudi Arabia, Iran, Iraq, Nigeria, South Africa, several European countries, and others.\n  • Most other countries are left in the default map color (blue), indicating they are neither major exporters nor importers.\n\nAnalysis :\n  • Major rice exporters are concentrated in Asia (India, Thailand, Vietnam), the Americas (United States, Brazil), and are relatively few in number.\n  • Major importers are more widely distributed, including large parts of Asia (China, Indonesia, Bangladesh), the Middle East, Africa, and Europe.\n  • The map visually emphasizes the global trade flow of rice, with production concentrated in a few countries and consumption/import spread across many regions.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.2062860131263733,
+                            "t": 0.1533387452363968,
+                            "r": 0.7818362712860107,
+                            "b": 0.38246768712997437
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "figure",
+                "chunk_id": "3fe9a839-f40d-404b-a73c-3335d056ab1f",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "PRICES",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07563652098178864,
+                            "t": 0.43364807963371277,
+                            "r": 0.15075868368148804,
+                            "b": 0.45515117049217224
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "7c8ba706-8181-476d-b8b5-ee328ddf0bfc",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "**Generally firm, although patterns vary across market segments**\nInternational rice prices have made moderate increases in the past five months, as depicted by the FAO All Rice Price Index (2002–2004=100), rising from a June value of 209 points to 216 points in October. Despite this general firmness, quotations have not followed consistent patterns across the various rice market segments. After a prolonged period of weakness, Japonica prices have",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07449036836624146,
+                            "t": 0.4687580466270447,
+                            "r": 0.4815250039100647,
+                            "b": 0.6225761771202087
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "98531fdb-74ff-47f0-81fc-63ce5dc935f4",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Summary : This figure presents a multi-series line chart comparing export prices for higher-quality Indica rice in selected countries from October 2015 to October 2017, measured in USD per tonne.\n\nline chart:\n# Title & Axes :\n  • Title: \"Figure 1. Export prices for higher-quality Indica rice in selected countries\"\n  • Y-axis: \"USD per tonne\" (range: 280 to 520, tick marks at 280, 340, 400, 460, 520)\n  • X-axis: Date (monthly intervals from Oct 15 to Oct 17; tick labels: Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17)\n\n# Data Points :\n  • US 2/4% L.G. (purple solid line): \n      – Starts near 500 USD/tonne in Oct 15, declines to ~400 by Oct 16, then rises sharply to ~520 by Oct 17.\n  • Thailand 100% B (orange solid line): \n      – Starts near 380 USD/tonne, fluctuates between 380–460, peaks near 460 in Jun 17, then declines to ~400 by Oct 17.\n  • Viet Nam 5% (blue solid line): \n      – Starts near 350 USD/tonne, fluctuates between 340–400, with a peak near 400 in Jun 17.\n  • Pakistan 5% (green dashed line): \n      – Starts near 300 USD/tonne, rises to ~380 by Jun 16, then fluctuates between 340–400, ending near 360 in Oct 17.\n  • India IR 5% (light blue solid line): \n      – Starts near 340 USD/tonne, remains relatively stable between 340–380, with a small peak near 400 in Jun 17.\n\n# Design Encodings :\n  • US 2/4% L.G.: purple solid line\n  • Thailand 100% B: orange solid line\n  • Viet Nam 5%: blue solid line\n  • Pakistan 5%: green dashed line\n  • India IR 5%: light blue solid line\n  • All series plotted on the same axes; no log-scale, error bars, or confidence bands.\n\n# Distribution & Trends :\n  • US 2/4% L.G. shows a pronounced decline followed by a sharp increase.\n  • Thailand 100% B and Viet Nam 5% both show moderate fluctuations and a peak around mid-2017.\n  • Pakistan 5% starts lower, rises, then stabilises.\n  • India IR 5% remains the most stable, with minor fluctuations.\n\n# Analysis :\n  • US 2/4% L.G. consistently commands the highest price, with a notable dip and subsequent surge.\n  • Thailand 100% B and Viet Nam 5% prices are closely matched, peaking in mid-2017.\n  • Pakistan 5% starts as the lowest but converges with other series by mid-2016.\n  • India IR 5% is the most stable, with the least volatility.\n  • All series show a general upward trend from early 2017 to mid-2017, followed by some divergence.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07777734100818634,
+                            "t": 0.630532443523407,
+                            "r": 0.49360179901123047,
+                            "b": 0.9180460572242737
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "figure",
+                "chunk_id": "75e94e6c-9f95-4c03-a92f-7246b8ec4733",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "regained momentum, as prospects of a smaller US harvest\nhave amplified the support lent by seasonal tightness and\nthe resumption of trading activities in the Far East. In the\nfragrant market, the strength manifested by Basmati prices\nearlier in the year spread to Thai Hom Mali rice values,\ncausing aromatic prices to reach multi-year highs.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5056589841842651,
+                            "t": 0.4383692443370819,
+                            "r": 0.9185823202133179,
+                            "b": 0.538140594959259
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "4cc4ec44-1a24-4219-9013-3ccbc3c2d1cf",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "However, in the Indica market, price firmness during the first half of the year was followed by considerably weaker patterns. This was especially the case in Asia, where prices fell amid signs that ample exportable availabilities existed to meet reviving demand from African buyers and the",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5068534016609192,
+                            "t": 0.5382018089294434,
+                            "r": 0.922422468662262,
+                            "b": 0.621809720993042
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "87f7ad0c-b192-4f56-8fca-e67b0556bafa",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Summary : This figure presents a multi-series line chart comparing export prices (USD per tonne) for aromatic and Japonica rice varieties in selected countries from October 2015 to October 2017.\n\nline chart:\nTitle & Axes :\n  • Title: \"Figure 2. Export prices for Aromatic and Japonica rice in selected countries\".\n  • Y-axis: \"USD per tonne\", with tick marks at 500, 650, 800, 950, 1100, 1250, 1400.\n  • X-axis: Date range from \"Oct 15\" to \"Oct 17\", with tick marks at approximately 6-month intervals (Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17).\n\nData Points :\n  • Pakistan Basmati (solid blue line): \n      – Starts near 650 USD/tonne in Oct 15, fluctuates, rises sharply after Oct 16, peaks above 1250 USD/tonne around Jun 17, then declines to about 1100 USD/tonne by Oct 17.\n  • Thai Fragrant 100% B (solid orange line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, remains flat until early 2017, then rises steadily to peak near 1100 USD/tonne by Oct 17.\n  • India Pusa Basmati (dashed blue line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 800 USD/tonne by Oct 16, then rises sharply, peaking above 1350 USD/tonne around Jun 17, and ends near 1100 USD/tonne by Oct 17.\n  • US 1/4% M.G. (dashed green line): \n      – Starts near 800 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, then gradually rises to about 850 USD/tonne by Oct 17.\n\nDesign Encodings :\n  • Pakistan Basmati: solid blue line.\n  • Thai Fragrant 100% B: solid orange line.\n  • India Pusa Basmati: dashed blue line.\n  • US 1/4% M.G.: dashed green line.\n  • All lines are continuous, no markers; legend is present for series identification.\n\nDistribution & Trends :\n  • Pakistan Basmati and India Pusa Basmati show similar trends: initial decline, then sharp increase peaking mid-2017, followed by a slight decrease.\n  • Thai Fragrant 100% B shows a decline, plateau, then steady increase.\n  • US 1/4% M.G. shows a gradual decline followed by a slow, steady increase.\n\nAnalysis :\n  • All rice varieties experienced a price decline from Oct 15 to Oct 16.\n  • Pakistan Basmati and India Pusa Basmati had the most pronounced price surge from late 2016 to mid-2017, peaking above 1250 and 1350 USD/tonne, respectively.\n  • Thai Fragrant 100% B and US 1/4% M.G. had less dramatic increases, with Thai Fragrant peaking near 1100 USD/tonne and US 1/4% M.G. ending near 850 USD/tonne.\n  • The data suggests a global upward trend in aromatic rice export prices from late 2016 to mid-2017, with some decline or plateauing by Oct 17.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5074678659439087,
+                            "t": 0.630500853061676,
+                            "r": 0.9229432344436646,
+                            "b": 0.9191201329231262
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "figure",
+                "chunk_id": "53016d07-32f9-433d-86f2-b3a1391f4e3c",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "28",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.06697598844766617,
+                            "t": 0.9601237177848816,
+                            "r": 0.0967988595366478,
+                            "b": 0.9833747744560242
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "4eb77624-ccfa-4c2f-8a6f-658d11fcf237",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "FOOD OUTLOOK  \nNOVEMBER 2017",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.11069446802139282,
+                            "t": 0.9599356651306152,
+                            "r": 0.22000598907470703,
+                            "b": 0.9874470233917236
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "83f7060d-052d-4f0f-8921-091c3ae25196",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Market assessments",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.005617775022983551,
+                            "t": 0.05971390753984451,
+                            "r": 0.04164856672286987,
+                            "b": 0.23935994505882263
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "9aa0c892-0c9c-4d4d-b2c1-f9dbef765466",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "surge in orders from South Asian countries affected by\npoor weather. In Thailand, the price of benchmark 100%\nB white rice dropped by 12 percent below its June value to\narrive at USD 411 per tonne in October, notwithstanding a\ngeneral strengthening of the Thai baht. Among the major\nrice exporters, only the United States saw long-grain prices\ncontinue their upward trajectory, sustained primarily by\nexpectations of a steep production decline and an upbeat\npace of foreign sales.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07364977896213531,
+                            "t": 0.0706397071480751,
+                            "r": 0.4877411127090454,
+                            "b": 0.22198182344436646
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "5b79e935-cafc-43c8-976a-0de1c424e836",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "On an annual basis, these tendencies brought the January–October average of the FAO All Rice Price Index to 204 points, up 4 percent from its value in the corresponding period of 2016. Most of this increase was the result of a 32 percent surge in aromatic quotations, although lower quality Indica values also posted a 3 percent increase. Prices in the other rice market segments remained slightly below their corresponding levels in the previous year.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07495979964733124,
+                            "t": 0.2222205400466919,
+                            "r": 0.4929237961769104,
+                            "b": 0.37437957525253296
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "53815369-7bcc-4de6-b49b-fc9d588a239b",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "PRODUCTION\n\nGrowth prospects undermined by weather setbacks\nSince the previous Food Outlook report, a series of unfavourable climate-related events have affected main paddy crops in the Northern Hemisphere, which have now reached the harvesting stage. This has been the case in Asia, where, unlike 2016, the critical Northern Hemisphere summer months were characterized by mixed growing conditions that inhibited planting expansions. As a result, FAO’s latest forecast of world rice production in 2017 points to a broadly stable output level of 500.8 million tonnes (milled basis).",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07467450201511383,
+                            "t": 0.3840208947658539,
+                            "r": 0.4939197301864624,
+                            "b": 0.6223949193954468
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "a0e62e6f-eded-4682-b14b-2c604117d063",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Summary : This figure presents global paddy (rice) production in million tonnes and the area harvested in million hectares from 2009 to 2017, showing both annual production (bar chart) and area (line chart) trends.\n\nbar and line chart:\n# Title & Axes :\n  • Title: \"Figure 3. Global paddy production and area\".\n  • Left Y-axis: \"million tonnes\" (range: 500 to 780, tick marks at 556, 612, 668, 724, 780).\n  • Right Y-axis: \"million ha\" (range: 130 to 165, tick marks at 137, 144, 151, 158, 165).\n  • X-axis: Years (labels: 2009, 2011, 2013, 2015, 2016 estim., 2017 f'cast).\n\n# Data Points :\n  • Production (bar chart, blue):\n    – 2009: ~668 million tonnes\n    – 2010: ~680 million tonnes\n    – 2011: ~710 million tonnes\n    – 2012: ~720 million tonnes\n    – 2013: ~730 million tonnes\n    – 2014: ~735 million tonnes\n    – 2015: ~735 million tonnes\n    – 2016 (estim.): ~750 million tonnes\n    – 2017 (f'cast): ~760 million tonnes\n  • Area (line chart, orange):\n    – 2009: ~158 million ha\n    – 2010: ~160 million ha\n    – 2011: ~162 million ha\n    – 2012: ~163 million ha\n    – 2013: ~164 million ha\n    – 2014: ~162 million ha\n    – 2015: ~160 million ha\n    – 2016 (estim.): ~161 million ha\n    – 2017 (f'cast): ~161 million ha\n\n# Design Encodings :\n  • Production: Blue vertical bars.\n  • Area: Orange line with slight undulations.\n  • Dual Y-axes: Left for production, right for area.\n  • X-axis: Years, with some years omitted for spacing.\n  • Legend: Blue for \"Production\", orange for \"Area\".\n\n# Distribution & Trends :\n  • Production shows a steady increase from 2009 to 2017.\n  • Area increases from 2009 to 2013, peaks, then slightly declines and stabilizes from 2015 onward.\n\n# Analysis :\n  • Global paddy production has consistently increased over the period, rising from about 668 million tonnes in 2009 to a forecast of about 760 million tonnes in 2017.\n  • The area harvested increased until 2013, peaking at about 164 million ha, then declined slightly and stabilized around 160–161 million ha.\n  • The increase in production outpaces the increase in area, suggesting improvements in yield or efficiency.\n  • No major anomalies; both series show smooth trends with no abrupt changes.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07721063494682312,
+                            "t": 0.6367580890655518,
+                            "r": 0.4935968816280365,
+                            "b": 0.9186848402023315
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "figure",
+                "chunk_id": "5eb6ec74-0ec0-4dc6-add4-d60c7ca1adac",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Production in Asia is now forecast to fall 550 000 tonnes below the 2016 bumper harvest to 452.5 million tonnes. Within the region, the Republic of Korea, Japan, Nepal and Viet Nam are all set to see output negatively affected by excess rains or cloudy conditions, whereas reductions in the Democratic People’s Republic of Korea and",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5035964250564575,
+                            "t": 0.07017338275909424,
+                            "r": 0.9160968065261841,
+                            "b": 0.1727745682001114
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "dc741991-39ba-42d1-a5e9-cfe723239e36",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Sri Lanka would be linked to abnormal dryness. A sequence of floods also dampened the outlook for Bangladesh, likely translating into a third successive season of little or negative production growth. In India, although government incentives kept Kharif crop plantings at above-normal levels, the uneven distribution of the rains caused main-crop acreage to decline by 0.9 percent year-on-year. The monsoon also left behind a mixed water supply situation that could preclude a sizeable increase in secondary crop plantings. As a result, FAO anticipates 2017 output in India to fall 1 percent below the 2016 all-time high to 109.5 million tonnes. In China (Mainland), even though this year’s cut in the government purchasing prices reduced Indica plantings, most of the area contraction is likely to be compensated by yield improvements and a shift away from maize cultivation in favour of still profitable Japonica rice. Thus, the country’s 2017 output is seen little changed year-to-year, at 141.8 million tonnes. Among the countries that have benefitted from more favourable weather, particularly positive results are expected in Indonesia, where the sector continues to draw support from the Government, but also in Thailand, where improved price prospects and ample water supplies are likely to allow another output expansion. Record-breaking crops are also anticipated in Cambodia, Pakistan and the Philippines, with the Islamic Republic of Iran, Iraq, the Lao People’s Democratic Republic, Malaysia, Myanmar and Turkey all set to gather larger crops.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5042782425880432,
+                            "t": 0.17352356016635895,
+                            "r": 0.9234561324119568,
+                            "b": 0.6194344758987427
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "56071bc9-734d-4ca4-918a-3b9393cc818c",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Summary : This bar chart compares paddy (rice) production in Asia across six country/region categories for the years 2016 and the 2017 forecast, measured in million tonnes.\n\nbar chart:\n# Title & Axes :\n  • Title: \"Figure 4. Paddy production in Asia\"\n  • Y-axis: \"million tonnes\" (range: 0 to 210, tick marks at 0, 35, 70, 105, 140, 175, 210)\n  • X-axis: Categories: China, India, Indonesia, Bangladesh, Viet Nam, Others\n\n# Data Points :\n  • Series: 2016 (green bars), 2017 forecast (blue bars)\n  • China: 2016 ≈ 210, 2017 forecast ≈ 210\n  • India: 2016 ≈ 170, 2017 forecast ≈ 170\n  • Indonesia: 2016 ≈ 75, 2017 forecast ≈ 80\n  • Bangladesh: 2016 ≈ 50, 2017 forecast ≈ 50\n  • Viet Nam: 2016 ≈ 45, 2017 forecast ≈ 45\n  • Others: 2016 ≈ 140, 2017 forecast ≈ 140\n\n# Design Encodings :\n  • 2016 data: green bars\n  • 2017 forecast: blue bars\n  • Side-by-side bar arrangement for each category\n\n# Distribution & Trends :\n  • China and India have the highest paddy production, both far exceeding other categories.\n  • Indonesia, Bangladesh, and Viet Nam have much lower production, with Indonesia slightly higher than the other two.\n  • \"Others\" category is substantial, similar to India.\n  • Minimal change between 2016 and 2017 forecast for all categories except a slight increase for Indonesia.\n\n# Analysis :\n  • Paddy production in Asia is dominated by China and India, each producing over 170 million tonnes.\n  • The \"Others\" category also contributes significantly, matching India's output.\n  • Indonesia shows a small increase in the 2017 forecast compared to 2016, while other categories remain stable.\n  • Bangladesh and Viet Nam have the lowest production among the listed countries.\n  • Overall, the data suggests stable paddy production across Asia from 2016 to 2017, with only minor changes.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5065310001373291,
+                            "t": 0.6370900869369507,
+                            "r": 0.922210693359375,
+                            "b": 0.9177464246749878
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "figure",
+                "chunk_id": "857e8e62-cbc6-4842-9063-825a1ea78ad0",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "FOOD OUTLOOK  \nNOVEMBER 2017",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.7822579145431519,
+                            "t": 0.9596671462059021,
+                            "r": 0.8911412954330444,
+                            "b": 0.9866921305656433
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "627dc4fd-5ac4-44df-9b97-4f1239fef871",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "29",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.9013041257858276,
+                            "t": 0.9604241847991943,
+                            "r": 0.9303048849105835,
+                            "b": 0.9826452732086182
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "c4f62d6c-2477-4f07-b5f5-47580e78649b",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "RICE",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.9610653519630432,
+                            "t": 0.13319721817970276,
+                            "r": 0.9960147738456726,
+                            "b": 0.1836772859096527
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "c9c2de40-f96d-4b13-a869-50688a7a7647",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Table 1. World rice market at a glance\n<table><thead><tr><th colspan=\"5\">Table 1. World rice market at a glance</th></tr><tr><th></th><th>2015/16</th><th>2016/17 estim.</th><th>2017/18 f'cast</th><th>Change: 2017/18 over 2016/17</th></tr><tr><th colspan=\"4\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\">WORLD BALANCE</td></tr><tr><td>Production</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr><tr><td>Trade ¹</td><td>41.5</td><td>45.0</td><td>45.4</td><td>1.0</td></tr><tr><td>Total utilization</td><td>492.6</td><td>497.8</td><td>503.2</td><td>1.1</td></tr><tr><td>Food</td><td>395.8</td><td>400.9</td><td>406.6</td><td>1.4</td></tr><tr><td>Ending stocks²</td><td>166.5</td><td>168.5</td><td>169.2</td><td>0.4</td></tr><tr><td colspan=\"5\">SUPPLY AND DEMAND INDICATORS</td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>53.6</td><td>53.7</td><td>53.8</td><td>0.2</td></tr><tr><td>LIFDC (kg/yr)</td><td>55.1</td><td>55.1</td><td>55.2</td><td>0.2</td></tr><tr><td>World stock-to-use ratio (%)</td><td>33.4</td><td>33.5</td><td>33.1</td><td></td></tr><tr><td>Major exporters stock-to-disappearance ratio³ (%)</td><td>19.3</td><td>18.5</td><td>16.9</td><td></td></tr><tr><td colspan=\"5\">FAO RICE PRICE INDEX (2002-2004=100)</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>2015</td><td>2016</td><td>2017 Jan-Oct</td><td>Change: Jan-Oct 2017 over Jan-Oct 2016 %</td></tr><tr><td></td><td>211</td><td>194</td><td>204</td><td>4.5</td></tr></tbody></table>\n¹ Calendar year exports (second year shown).\n² May not equal the difference between supply (defined as production plus carryover stocks) due to differences in individual country marketing years.\n³ Major exporters include India, Pakistan, Thailand, the United States and Viet Nam.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07320858538150787,
+                            "t": 0.06704464554786682,
+                            "r": 0.49354398250579834,
+                            "b": 0.509925365447998
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "table",
+                "chunk_id": "dbb18f8e-923a-436c-b239-b04dff4b059f",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Table 2. Rice Production: leading producers *\n<table><thead><tr><th colspan=\"5\">Table 2. Rice Production: leading producers *</th></tr><tr><th></th><th>2015</th><th>2016<br>estim.</th><th>2017<br>f.cast</th><th>Change:<br>2017 over<br>2016</th></tr><tr><th></th><th colspan=\"3\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td>China (Mainland)</td><td>142.6</td><td>141.7</td><td>141.8</td><td>0.0</td></tr><tr><td>India</td><td>104.4</td><td>110.2</td><td>109.5</td><td>-0.6</td></tr><tr><td>Indonesia</td><td>45.8</td><td>45.6</td><td>46.6</td><td>2.1</td></tr><tr><td>Bangladesh</td><td>35.0</td><td>34.7</td><td>34.1</td><td>-1.7</td></tr><tr><td>Viet Nam</td><td>29.3</td><td>28.3</td><td>28.2</td><td>-0.6</td></tr><tr><td>Thailand</td><td>18.2</td><td>21.6</td><td>22.3</td><td>3.2</td></tr><tr><td>Myanmar</td><td>16.5</td><td>17.1</td><td>17.3</td><td>1.2</td></tr><tr><td>Philippines</td><td>11.4</td><td>12.1</td><td>12.6</td><td>3.7</td></tr><tr><td>Brazil</td><td>8.5</td><td>7.2</td><td>8.4</td><td>16.3</td></tr><tr><td>Japan</td><td>7.6</td><td>7.7</td><td>7.6</td><td>-1.8</td></tr><tr><td>Pakistan</td><td>6.8</td><td>6.8</td><td>7.2</td><td>4.9</td></tr><tr><td>United States</td><td>6.1</td><td>7.1</td><td>5.7</td><td>-20.3</td></tr><tr><td>Cambodia</td><td>5.6</td><td>6.0</td><td>6.1</td><td>1.9</td></tr><tr><td>Egypt</td><td>4.1</td><td>4.3</td><td>4.4</td><td>1.3</td></tr><tr><td>Korea Rep. of</td><td>4.3</td><td>4.2</td><td>4.0</td><td>-5.8</td></tr><tr><td>World</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr></tbody></table>\n* Countries listed according to their position in global production (average 2015-2017).",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07439446449279785,
+                            "t": 0.540828287601471,
+                            "r": 0.4909403324127197,
+                            "b": 0.9206538796424866
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "table",
+                "chunk_id": "44eef55c-6ddf-49f0-b9c6-a0c92f1a058b",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Aggregate output in Africa is forecast to reach\n20.3 million tonnes in 2017, 1 percent more than the 2016\nall-time high. Most of the region’s growth is predicted to\nconcentrate in West Africa, as generally plentiful rains have\nenabled producers in the subregion to respond to attractive\nprices and government assistance programmes by expanding\nplantings. With the exception of Burkina Faso, Guinea",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5052148103713989,
+                            "t": 0.07065964490175247,
+                            "r": 0.920814037322998,
+                            "b": 0.1893152892589569
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "6e6c3be5-cca8-42d0-a1e0-5aa3776da7d8",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Bissau and Mauritania, most West African countries are anticipated to end the season with positive results. Particularly strong gains are likely in Ghana, Nigeria, Mali and Senegal. After two successive years of unseasonable dryness, more normal rainfall patterns allowed output to recover in Malawi,",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5055158734321594,
+                            "t": 0.18961825966835022,
+                            "r": 0.924105703830719,
+                            "b": 0.2717425525188446
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "5fa65d24-a530-495c-9d20-2b9e982ea221",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "**Mozambique** and **Zambia**, while better yields are expected to be behind a small expansion in **Egypt**. The outlook is more downcast elsewhere in the continent. This would be namely the case of **Madagascar**, where production is seen falling to a 13-year low of 2.2 million tonnes as a result of severe dryness and damages caused by cyclone Enawo. Crops in the **United Republic of Tanzania** were similarly marred by erratic rains early in the season, fueling expectations of output falling to 2.0 million tonnes, 10 percent short of heights attained in 2016.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5057817697525024,
+                            "t": 0.27236923575401306,
+                            "r": 0.9240565299987793,
+                            "b": 0.43775680661201477
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "6941eb73-d668-4003-9e30-4e57a5d2c26a",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "In *Latin America and the Caribbean*, 2017 production is predicted to reach a record level of 19.2 million tonnes, 7 percent more than the 2016 level. In South America, where most countries have already concluded the season, generally favourable growing conditions boosted yields, more than offsetting area cuts instigated by tight profit margins. In **Brazil**, production rebounded by 16 percent to 8.4 million tonnes. Output also expanded in **Colombia**,",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.50583815574646,
+                            "t": 0.4384894073009491,
+                            "r": 0.9167824983596802,
+                            "b": 0.5713973045349121
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "a0babf1e-7b7b-4cde-b064-2f02ef059d13",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Guyana and Uruguay, more than compensating for reductions in Argentina, Chile, Ecuador and Peru. The outlook is also positive for countries located in Central American and the Caribbean, especially for Haiti, Mexico and the Dominican Republic, even if an intense Atlantic hurricane season has caused crop damages in several countries in the subregion.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5059596300125122,
+                            "t": 0.5716571807861328,
+                            "r": 0.9150753021240234,
+                            "b": 0.6870918273925781
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "caef4976-b29c-4fcf-84f9-53c034569932",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "In **Australia**, notwithstanding some initial setbacks associated with untimely rains, production staged a three-fold recovery to 543 000 tonnes, as ample water supplies and attractive producer margins permitted plantings to rebound. By contrast, in the **United States** the 2017 season is likely to end with a 20 percent reduction in output to total 5.7 million tonnes, as competition with other crops caused plantings to contract sharply and extensive flooding problems led to additional area losses. Growth prospects for the **EU** and the **Russian Federation** were similarly dampened by area cuts in response to unattractive prices, although yield improvements may help stabilize the 2017 output in the EU at around 1.8 million tonnes.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5068607330322266,
+                            "t": 0.6878734827041626,
+                            "r": 0.925129771232605,
+                            "b": 0.9053202867507935
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "eab3266f-77e8-4362-8969-964c15e6b4af",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "30",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.06768780946731567,
+                            "t": 0.959835410118103,
+                            "r": 0.09655481576919556,
+                            "b": 0.9834755659103394
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "bf051adf-f19c-4795-b267-4f9e12e375fd",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "FOOD OUTLOOK  \nNOVEMBER 2017",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.11219009011983871,
+                            "t": 0.9594470262527466,
+                            "r": 0.21988442540168762,
+                            "b": 0.987549901008606
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "637642c2-3a74-418b-9bf1-31566a4eff30",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Market assessments",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.005079088732600212,
+                            "t": 0.05844644457101822,
+                            "r": 0.04289623349905014,
+                            "b": 0.24232512712478638
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "b2f58092-500d-46a4-a158-ecb9e1a8e616",
+                "rotation_angle": 0.0
+            }
+        ]
+    },
+    "errors": [],
+    "extraction_error": null,
+    "metadata": {
+        "parse_id": "bzzl62anihq77hhfcldh2odio",
+        "page_count": 3,
+        "processed_at": "2025-10-06T16:02:08.682684+00:00",
+        "pages_processed": 3,
+        "processing_time_ms": 30088,
+        "filename": "2017 34-36.pdf",
+        "user_id": "xstlzlfa739z",
+        "pages_rotation_angles": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0
+        }
+    }
+}

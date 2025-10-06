@@ -1,0 +1,671 @@
+{
+    "data": {
+        "markdown": "Cereals <!-- text, from page 0 (l=0.079,t=0.052,r=0.922,b=0.099), with ID d10a028b-a2f0-4453-846f-59e045ba219c -->\n\nForecast at 2 911 million tonnes, world cereal production (including rice in milled equivalent) is expected to reach a record level in 2025, surpassing the 2024 output by 2.1 percent. Production of all major cereals is anticipated to rise, with the largest year-on-year increase (in percentage terms) forecast for maize and the smallest for wheat. Maize, rice and sorghum outputs are all predicted to reach new record highs. <!-- text, from page 0 (l=0.076,t=0.129,r=0.495,b=0.246), with ID baa30ce1-46df-4293-ae51-af62f59ab538 -->\n\nWorld cereal utilization is forecast to increase by 0.8 percent in 2025/26, reaching 2 898 million tonnes. Global food consumption of cereals is predicted to grow by 0.9 percent from 2024/25, while feed use is forecast to expand by 0.5 percent, with increases expected for all major cereals. Other uses of cereals are projected to rise by 1.0 percent, led by increased uses of wheat and rice. <!-- text, from page 0 (l=0.076,t=0.246,r=0.491,b=0.346), with ID 7dd91e33-8ce5-4692-b1f3-eb7eaad13780 -->\n\nWith world cereal production expected to exceed utilization in 2025/26, world cereal stocks are predicted to expand by 1.0 percent (8.4 million tonnes) above their opening levels to 873.6 million tonnes. This would mark a partial recovery from the contraction recorded in 2024/25. The bulk of the anticipated increase is due to higher inventories expected for coarse grains, while a smaller rise is expected for rice. By contrast, wheat stocks are forecast to decline. Based on the current forecasts, the global cereal stock-to-use ratio should remain close to the 2024/25 level, around 29.8 percent. <!-- text, from page 0 (l=0.076,t=0.345,r=0.487,b=0.502), with ID f5f7b5e5-06ec-4a97-9654-cd7830370dd8 -->\n\nAfter contracting by nearly 7.0 percent in 2024/25, global cereal trade is predicted to partially recover in 2025/26, rising by 1.9 percent to 487.1 million tonnes. The rebound is expected to be led by a 3.8 percent growth in global wheat trade, supported by a modest 0.9 percent increase in coarse grain trade. By contrast, international trade in rice is predicted to contract by 0.7 percent. <!-- text, from page 0 (l=0.076,t=0.502,r=0.490,b=0.602), with ID 7a6e70bb-7ef8-470b-bfee-57a71969fcfc -->\n\nIn May 2025, the FAO Cereal Price Index averaged 109.0 points, down 8.2 percent from its value one year earlier and 37.2 percent below its peak level reached in May 2022. The year-on-year decline was primarily driven by a drop in international rice prices, which fell by 22.6 percent below their May 2024 level. By contrast, world wheat prices remained significantly below their May 2024 level, while coarse grain prices were higher than their year-earlier value. <!-- text, from page 0 (l=0.076,t=0.602,r=0.490,b=0.731), with ID 62f49311-a406-4e23-80cd-e46418e74cbc -->\n\nSummary : This figure presents global cereal production, utilization, and stocks from 2017/18 to a 2025/26 forecast, showing trends in million tonnes over time.\n\nline and bar chart:\n# Title & Axes :\n  • Title: \"Figure 1.1 Cereal production, utilization and stocks\"\n  • X-axis: Years (2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2025/26 fcast)\n  • Left Y-axis: million tonnes (tick marks at 1800, 2200, 2600, 3000)\n  • Right Y-axis: million tonnes (tick marks at 250, 500, 750, 1000)\n\n# Data Points :\n  • Production (orange line, left axis): \n      – Rises from just above 2600 million tonnes in 2017/18 to nearly 2900 million tonnes in 2025/26 (forecast).\n  • Utilization (blue dashed line, left axis): \n      – Starts slightly below production in 2017/18, closely tracks production, and slightly surpasses it by 2025/26.\n  • Stocks (green bars, right axis): \n      – Remain relatively stable, ranging from just above 750 million tonnes to just below 900 million tonnes across the years.\n\n# Design Encodings :\n  • Production: solid orange line.\n  • Utilization: blue dashed line.\n  • Stocks: vertical green bars.\n  • Dual y-axes: left for production/utilization, right for stocks.\n  • Forecast year (2025/26) indicated as \"fcast\".\n\n# Distribution & Trends :\n  • Production and utilization both show a steady upward trend.\n  • Stocks remain relatively stable with minor fluctuations, not following the same upward trend as production/utilization.\n\n# Analysis :\n  • Both cereal production and utilization have increased steadily from 2017/18 to the 2025/26 forecast, with utilization slightly overtaking production in the forecast year.\n  • Cereal stocks have not increased in parallel, remaining relatively flat, suggesting that most of the increased production is being utilized rather than stored.\n  • The close tracking of utilization and production indicates a tight balance between supply and demand in global cereal markets. <!-- figure, from page 0 (l=0.508,t=0.124,r=0.922,b=0.435), with ID b6e7d49f-f13f-40fb-99eb-8c5f97a3c43b -->\n\nTable 1.1 World cereal market at a glance<sup>a</sup>\n<table><thead><tr><th></th><th>2023/24</th><th>2024/25 estim.</th><th>2025/26 f'cast</th><th>Change 2025/26 over 2024/25</th></tr><tr><th></th><th colspan=\"3\">million tonnes</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\"><strong>WORLD BALANCE</strong></td></tr><tr><td>Production</td><td>2 855.5</td><td>2 852.7</td><td>2 911.4</td><td>2.1</td></tr><tr><td>Trade<sup>b</sup></td><td>513.4</td><td>478.2</td><td>487.1</td><td>1.9</td></tr><tr><td>Total utilization</td><td>2 842.7</td><td>2 875.5</td><td>2 898.2</td><td>0.8</td></tr><tr><td>Food</td><td>1 197.4</td><td>1 209.9</td><td>1 220.8</td><td>0.9</td></tr><tr><td>Feed</td><td>1 070.5</td><td>1 081.5</td><td>1 087.1</td><td>0.5</td></tr><tr><td>Other uses</td><td>574.7</td><td>584.1</td><td>590.3</td><td>1.0</td></tr><tr><td>Ending stocks<sup>c</sup></td><td>883.3</td><td>865.3</td><td>873.6</td><td>1.0</td></tr><tr><td colspan=\"5\"><strong>SUPPLY AND DEMAND INDICATORS</strong></td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>148.0</td><td>148.2</td><td>148.3</td><td>0.1</td></tr><tr><td>LIFDC (kg/yr)<sup>d</sup></td><td>143.1</td><td>143.1</td><td>141.1</td><td>-1.4</td></tr><tr><td>World stocks-to-use ratio (%)</td><td>30.7</td><td>29.9</td><td>29.8</td><td></td></tr><tr><td>Major exporters stocks-to-disap-pearance ratio (%)</td><td>20.9</td><td>20.4</td><td>19.6</td><td></td></tr><tr><td colspan=\"5\"><strong>FAO CEREAL PRICE INDEX (2014–2016=100)</strong></td></tr><tr><td></td><td>2023</td><td>2024</td><td>2025 Jan–May</td><td>% Change Jan/May 2025 over Jan/May 2024</td></tr><tr><td></td><td>155</td><td>131</td><td>113</td><td>-8.0%</td></tr></tbody></table> <!-- table, from page 0 (l=0.508,t=0.437,r=0.926,b=0.859), with ID 2365d0c6-339c-4128-886f-38c80c46eac9 -->\n\nContact:\nErin Collier\nJonathan Pound (Production) <!-- text, from page 0 (l=0.079,t=0.869,r=0.383,b=0.929), with ID 2dc3d358-2c9d-4598-96dd-e7b1f4ca2fdd -->\n\n- Notes:\n  - a Rice in milled equivalent.\n  - b Trade refers to exports based on a July/June marketing season for wheat and coarse grains and on a January/December marketing season for rice.\n  - c May not equal the difference between supply (defined as production plus opening stocks) and utilization due to differences in individual countries’ marketing years.\n  - d Low-Income Food-Deficit countries marketing years. <!-- text, from page 0 (l=0.508,t=0.859,r=0.923,b=0.925), with ID 00140f3e-fd6e-4888-bfc4-3620b58f0ae6 -->\n\nFood Outlook\nJune 2025 <!-- marginalia, from page 0 (l=0.786,t=0.960,r=0.870,b=0.986), with ID 34027080-960f-4aae-aeef-e1447352cf3c -->\n\n1 <!-- marginalia, from page 0 (l=0.908,t=0.960,r=0.924,b=0.979), with ID 9179f3a6-69b2-4204-9ae8-94d23d0d5c94 -->\n\n1. Markets at a glance <!-- marginalia, from page 0 (l=0.956,t=0.040,r=0.997,b=0.244), with ID 297a84d9-545f-4780-bfdf-18f725ca74b4 -->\n\nWheat <!-- text, from page 1 (l=0.084,t=0.060,r=0.206,b=0.096), with ID 2a093157-adc0-4e76-b122-4e1e4952c9c9 -->\n\nGlobal wheat production in 2025 is forecast at 800.1 million tonnes, representing a marginal 0.3 percent increase from the previous season. Most of the forecasted increase is expected in the European Union, with smaller upturns anticipated in Argentina, India and the United Kingdom of Great Britain and Northern Ireland. These increases are expected to offset production declines foreseen in several other major producing countries, including Australia, the Islamic Republic of Iran, Kazakhstan, Pakistan, Ukraine and the United States of America. <!-- text, from page 1 (l=0.073,t=0.128,r=0.489,b=0.288), with ID ddadff6a-6192-40c8-b42b-20aa8a5eb726 -->\n\nGlobal wheat utilization is anticipated to rise in 2025/26 by 1.3 percent to 805.4 million tonnes. The strongest growth is foreseen in the feed use and other non-food uses, mostly in China (mainland) and the United States, respectively. Global food consumption of wheat is also anticipated to rise in line with population growth. <!-- text, from page 1 (l=0.072,t=0.288,r=0.491,b=0.374), with ID f3f2ad88-1822-49fd-9a4c-b78bea728a12 -->\n\nWorld wheat stocks are predicted to contract by 2.2 percent from their opening levels, down to 310.0 million tonnes by the close of the seasons in 2026. Based on current production and utilization forecasts, the world wheat stocks-to-use ratio is expected to fall to 38.1 percent, down from 39.3 percent in 2024/25, yet still indicative of an overall comfortable supply situation. The largest stock drawdowns are anticipated in the Russian Federation, with smaller declines expected in Argentina, the European Union, Pakistan, and several other countries. <!-- text, from page 1 (l=0.073,t=0.374,r=0.486,b=0.531), with ID 5e41ecd1-6d83-4676-acbe-0375a81dafd1 -->\n\nAfter a sharp decline in 2024/25, world trade in wheat is forecast to partially recover in 2025/26 (July/June) to 200.6 million tonnes. The anticipated rebound is anticipated to be driven by stronger import demand from Asia, mainly from China and Türkiye, along with increased exports from Argentina, the European Union and the Russian Federation. <!-- text, from page 1 (l=0.074,t=0.531,r=0.490,b=0.631), with ID a804328c-dd2c-4feb-b544-3b09d8ead0de -->\n\nWorld wheat prices are starting the 2025/26 season below their year-earlier and past five-year average levels. An anticipated increase in import demand, coupled with stock drawdowns expected in several major exporting countries, could lend some support to wheat prices in 2025/26 amid an overall bearish market tone. However, much will depend on trade policy developments that have affected market sentiment at the close of 2024/25. <!-- text, from page 1 (l=0.073,t=0.631,r=0.491,b=0.746), with ID 41e8f4b5-44aa-46f1-bd2a-732e97257ade -->\n\nContact:\n\nErin Collier\nJonathan Pound (Production) <!-- text, from page 1 (l=0.078,t=0.855,r=0.386,b=0.918), with ID 66ff7374-4645-43ac-95b0-a8e8832d7dcd -->\n\nSummary : This figure presents annual global wheat production, utilization, and stocks from 2017/18 to a forecast for 2025/26, measured in million tonnes.\n\nline and bar chart:\n# Title & Axes :\n  • Title: \"Figure 1.2 Wheat production, utilization and stocks\"\n  • X-axis: Years (17/18, 18/19, 19/20, 20/21, 21/22, 22/23, 23/24, 24/25, 25/26 F'cast)\n  • Left Y-axis: Million tonnes (600 to 850)\n  • Right Y-axis: Million tonnes (100 to 350)\n\n# Data Points :\n  • Production (orange line, left axis): \n    – Values range from just above 750 to just above 800 million tonnes across the years.\n    – Notable dip in 18/19, then steady increase.\n  • Utilization (blue dashed line, left axis): \n    – Starts below production in 17/18, dips in 18/19, then rises to match or slightly exceed production by 25/26.\n  • Stocks (green bars, right axis): \n    – Bars range from about 260 to 300 million tonnes.\n    – Stocks decrease in 18/19, then gradually increase, peaking around 23/24, and slightly declining in the forecast.\n\n# Design Encodings :\n  • Production: solid orange line.\n  • Utilization: blue dashed line.\n  • Stocks: vertical green bars.\n  • Dual y-axes: left for production/utilization, right for stocks.\n  • Forecast year (25/26) indicated with \"F'cast\".\n\n# Distribution & Trends :\n  • Production and utilization both dip in 18/19, then rise steadily.\n  • Stocks decrease in 18/19, then increase, peaking in 23/24, with a slight decline in the forecast.\n  • By 25/26, production and utilization are nearly equal.\n\n# Analysis :\n  • Wheat production and utilization closely track each other, with utilization catching up to production by the forecast year.\n  • Stocks show a dip in 18/19, followed by a period of accumulation, peaking in 23/24, then a slight projected decrease.\n  • The data suggests tightening balance between production and utilization, with stocks stabilizing after earlier fluctuations. <!-- figure, from page 1 (l=0.504,t=0.126,r=0.921,b=0.430), with ID 20ccfb14-36d8-4199-82fc-2af03948bf9f -->\n\nTable 1.2 World wheat market at a glance\n<table><thead><tr><th></th><th>2023/24</th><th>2024/25 estim.</th><th>2025/26 f'cast</th><th>Change 2025/26 over 2024/25</th></tr><tr><th></th><th colspan=\"3\">million tonnes</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\">WORLD BALANCE</td></tr><tr><td>Production</td><td>791.9</td><td>797.7</td><td>800.1</td><td>0.3</td></tr><tr><td>Trade<sup>a</sup></td><td>209.6</td><td>193.3</td><td>200.6</td><td>3.8</td></tr><tr><td>Total utilization</td><td>796.8</td><td>795.4</td><td>805.4</td><td>1.3</td></tr><tr><td>Food</td><td>540.6</td><td>544.4</td><td>548.3</td><td>0.7</td></tr><tr><td>Feed</td><td>162.8</td><td>158.1</td><td>161.7</td><td>2.3</td></tr><tr><td>Other uses</td><td>93.4</td><td>92.8</td><td>95.3</td><td>2.7</td></tr><tr><td>Ending stocks<sup>b</sup></td><td>315.4</td><td>316.8</td><td>310.0</td><td>-2.2</td></tr><tr><td colspan=\"5\">SUPPLY AND DEMAND INDICATORS</td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>66.8</td><td>66.7</td><td>66.6</td><td>-0.1</td></tr><tr><td>LIFDC (kg/yr)</td><td>41.5</td><td>41.2</td><td>40.6</td><td>-1.5</td></tr><tr><td>World stocks-to-use ratio (%)</td><td>39.7</td><td>39.3</td><td>38.1</td><td></td></tr><tr><td>Major exporters stocks-to-disap-pearance ratio<sup>c</sup> (%)</td><td>20.1</td><td>20.4</td><td>17.0</td><td></td></tr><tr><td colspan=\"5\">FAO WHEAT PRICE INDEX<sup>d</sup> (2014-2016=100)</td></tr><tr><td></td><td>2023</td><td>2024</td><td>2025 Jan-May</td><td>%Change Jan/May 2025 over Jan/May 2024</td></tr><tr><td></td><td>165</td><td>127</td><td>107</td><td>-4.4</td></tr></tbody></table> <!-- table, from page 1 (l=0.506,t=0.431,r=0.921,b=0.852), with ID ee47e1ed-9583-47b5-b434-d02b371abf8c -->\n\n- • Trade refers to exports based on a common July/June marketing season.\n- • May not equal the difference between supply (defined as production plus carryover stocks) and total utilization due to differences in individual country marketing years.\n- • Major exporters include Argentina, Australia, Canada, the European Union, Kazakhstan, the Russian Federation, Ukraine and the United States of America.\n- • Derived from the International Grains Council (IGC) wheat index. <!-- text, from page 1 (l=0.505,t=0.855,r=0.920,b=0.920), with ID 4cb1dbef-77f0-4ed0-8a9b-22f78ee603db -->\n\n2 <!-- marginalia, from page 1 (l=0.075,t=0.958,r=0.095,b=0.979), with ID a49f44a6-430a-4ddd-bc59-521754acc42e -->\n\nFood Outlook\nJune 2025 <!-- marginalia, from page 1 (l=0.114,t=0.959,r=0.199,b=0.985), with ID 7ee30410-42de-4e02-8189-d3c4cd7dfbe1 -->\n\n1. Markets at a glance <!-- marginalia, from page 1 (l=0.004,t=0.051,r=0.041,b=0.250), with ID c9c66870-e617-46b8-b3a7-1db5e67b5d36 -->\n\nCoarse grains <!-- text, from page 2 (l=0.081,t=0.054,r=0.911,b=0.100), with ID d4460749-4a29-44d6-acd1-fa0ad3c05164 -->\n\nFAO’s forecast for coarse grain production in 2025 points to a 3.4 percent (51.5 million tonnes) recovery from the reduced level of 2024/25 to a record 1 560 million tonnes. The bulk of this increase rests on an anticipated 3.8 percent rise in global maize output, owing to good production prospects in several countries, including Brazil, the European Union and especially the United States of America. World outputs of barley and sorghum are also forecast to rise, by 1.5 percent and 1.0 percent, respectively. <!-- text, from page 2 (l=0.075,t=0.129,r=0.490,b=0.274), with ID a423c1d9-8d47-4ccc-8e47-a72923efa104 -->\n\nGlobal trade in coarse grains is forecast at 226.4 million tonnes in 2025/26 (July/June), marking a modest increase of 0.9 percent following a sharp fall of 8.1 percent in 2024/25. The growth is driven primarily by expected increased trade in barley and sorghum, while global maize trade will likely decline slightly in 2025/26. Stronger import demand from China (mainland) for all three major coarse grains underpins the anticipated global increase, along with larger barley sales by the European Union and the Russian Federation and increased sorghum exports by the United States. <!-- text, from page 2 (l=0.076,t=0.274,r=0.492,b=0.431), with ID 72134e84-7275-447f-99df-e63e7e06c07a -->\n\nWorld utilization of coarse grains is forecast to increase marginally in 2025/26, up 0.2 percent (3.6 million tonnes) from 2024/25 to 1 544 million tonnes. This expected modest increase rests on anticipated growth in maize utilization, especially for feed, while uses of both barley and sorghum are anticipated to contract. <!-- text, from page 2 (l=0.076,t=0.432,r=0.491,b=0.517), with ID 1fb7789c-7d1e-4a6b-a833-96b43015fd18 -->\n\nAfter a sharp decline of 7.7 percent in 2024/25, world stocks of coarse grains are expected to partially recover by the close of the seasons in 2025/26, up 4.1 percent to 354.2 million tonnes. The anticipated rebound stems largely from an expected rise in maize inventories (up 4.6 percent), with a smaller increase in barley stocks (up 2.8 percent), while sorghum stocks are forecast to decline by 10.8 percent. The anticipated increase in coarse grain stocks should result in a higher world stocks-to-use ratio and an improved ratio of major exporters’ closing stocks to total disappearance, indicating an increase in supply availabilities in 2025/26. As the 2024/25 season concludes, international coarse grain prices are above their year-earlier value but below their five-year-average levels. The forecast increase in global supplies is likely to put downward pressure on coarse grain prices in the 2025/26 season. <!-- text, from page 2 (l=0.075,t=0.518,r=0.488,b=0.760), with ID ef07f48f-ddca-4716-a96b-5dc52e6d7e94 -->\n\nContact:\nErin Collier\nJonathan Pound (Production) <!-- text, from page 2 (l=0.080,t=0.870,r=0.382,b=0.931), with ID 07c2ecfb-9b54-4fe1-8eec-55c9b365ce77 -->\n\nSummary : This figure presents the trends in global coarse grain production, utilization, and stocks from 2017/18 to a forecast for 2025/26, using a combination of bar and line plots with dual axes.\n\nbar and line chart:\n# Title & Axes :\n  • Title: \"Figure 1.3 Coarse grain production, utilization and stocks\"\n  • X-axis: Years (from 17/18 to 25/26 f'cast)\n  • Left Y-axis: \"million tonnes\" (range: 980 to 1560)\n  • Right Y-axis: \"million tonnes\" (range: 0 to 400)\n  • Tick labels: Years are shown as 17/18, 18/19, 19/20, 20/21, 21/22, 22/23, 23/24, 24/25, 25/26 f'cast; Y-axis ticks at 980, 1125, 1270, 1415, 1560 (left), and 0, 75, 175, 250, 325, 400 (right).\n\n# Data Points :\n  • Production (orange line, left axis): annual values for each year, generally increasing with some fluctuations.\n  • Utilization (blue dashed line, left axis): annual values for each year, closely tracking production, also generally increasing.\n  • Stocks (green bars, right axis): annual values for each year, showing a slight decline over the period.\n\n# Design Encodings :\n  • Production: solid orange line.\n  • Utilization: blue dashed line.\n  • Stocks: vertical green bars.\n  • Dual Y-axes: left for production/utilization, right for stocks.\n  • Forecast year (25/26) is labeled as \"f'cast\".\n\n# Distribution & Trends :\n  • Production and utilization both show a general upward trend from 17/18 to 25/26 f'cast, with utilization closely following production.\n  • Stocks (green bars) show a gradual decline over the same period, with the lowest values in the most recent years.\n\n# Analysis :\n  • The figure demonstrates that while both production and utilization of coarse grains are increasing over time, stocks are decreasing, indicating that utilization is keeping pace with or slightly exceeding production in recent years. The close tracking of the orange and blue lines suggests a tight balance between supply and demand, while the declining green bars highlight a drawdown in stocks. <!-- figure, from page 2 (l=0.510,t=0.126,r=0.922,b=0.436), with ID 3c1cc84f-f80a-423a-b2fb-80be3802ce34 -->\n\nTable 1.3 World coarse grain market at a glance\n<table><thead><tr><th colspan=\"5\">Table 1.3 World coarse grain market at a glance</th></tr><tr><th></th><th>2023/24</th><th>2024/25 estim.</th><th>2025/26 f'cast</th><th>Change 2025/26 over 2024/25</th></tr><tr><th></th><th colspan=\"3\">million tonnes</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\">WORLD BALANCE</td></tr><tr><td>Production</td><td>1 528.4</td><td>1 508.4</td><td>1 559.8</td><td>3.4</td></tr><tr><td>Trade<sup>a</sup></td><td>244.1</td><td>224.4</td><td>226.4</td><td>0.9</td></tr><tr><td>Total utilization</td><td>1 517.0</td><td>1 540.1</td><td>1 543.7</td><td>0.2</td></tr><tr><td>Food</td><td>228.5</td><td>231.4</td><td>232.6</td><td>0.5</td></tr><tr><td>Feed</td><td>889.1</td><td>905.8</td><td>907.7</td><td>0.2</td></tr><tr><td>Other uses</td><td>399.3</td><td>402.9</td><td>403.4</td><td>0.1</td></tr><tr><td>Ending stocks<sup>b</sup></td><td>368.9</td><td>340.3</td><td>354.2</td><td>4.1</td></tr><tr><td colspan=\"5\">SUPPLY AND DEMAND INDICATORS</td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>28.2</td><td>28.3</td><td>28.3</td><td>0.0</td></tr><tr><td>LIFDC (kg/yr)</td><td>73.1</td><td>72.8</td><td>70.7</td><td>-2.9</td></tr><tr><td>World stocks-to-use ratio (%)</td><td>24.0</td><td>22.0</td><td>22.6</td><td></td></tr><tr><td>Major exporters stocks-to-disap-pearance ratio<sup>c</sup> (%)</td><td>11.7</td><td>10.1</td><td>12.0</td><td></td></tr><tr><td colspan=\"5\">FAO COARSE GRAIN PRICE INDEX (2014–2016=100)</td><td></td></tr><tr><td></td><td>2023</td><td>2024</td><td>2025 Jan–May</td><td>%Change Jan/May 2025 over Jan/May 2024</td></tr><tr><td></td><td>169</td><td>134</td><td>109</td><td>11.8</td></tr></tbody></table> <!-- table, from page 2 (l=0.509,t=0.438,r=0.924,b=0.855), with ID a5055e33-f925-4df6-82dd-96d6890e333f -->\n\nNotes:\n- • Trade refers to exports based on a common July/June marketing season.\n- b May not equal the difference between supply (defined as production plus carryover stocks) and total utilization due to differences in individual country marketing years.\n- c Major exporters include Argentina, Australia, Brazil, Canada, the European Union, the Russian Federation, Ukraine and the United States of America. <!-- text, from page 2 (l=0.508,t=0.855,r=0.912,b=0.913), with ID 301dbf30-720e-4d96-a32a-4b0d8a6940f5 -->\n\nFood Outlook  \nJune 2025 <!-- marginalia, from page 2 (l=0.785,t=0.958,r=0.871,b=0.986), with ID 9dceb859-dba7-4b4a-aa2f-1a6fe09b98dd -->\n\n3 <!-- marginalia, from page 2 (l=0.904,t=0.958,r=0.927,b=0.982), with ID 701456db-8769-4782-a637-4d65112c7411 -->\n\n1. Markets at a glance <!-- marginalia, from page 2 (l=0.957,t=0.040,r=0.994,b=0.242), with ID c5ae7f82-1c29-4f73-b9ee-ff5610136d3f -->",
+        "extracted_schema": null,
+        "extraction_metadata": null,
+        "chunks": [
+            {
+                "text": "Cereals",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07929813861846924,
+                            "t": 0.051651209592819214,
+                            "r": 0.9221879243850708,
+                            "b": 0.09865923225879669
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "d10a028b-a2f0-4453-846f-59e045ba219c",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Forecast at 2 911 million tonnes, world cereal production (including rice in milled equivalent) is expected to reach a record level in 2025, surpassing the 2024 output by 2.1 percent. Production of all major cereals is anticipated to rise, with the largest year-on-year increase (in percentage terms) forecast for maize and the smallest for wheat. Maize, rice and sorghum outputs are all predicted to reach new record highs.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07584799826145172,
+                            "t": 0.1289791315793991,
+                            "r": 0.494556725025177,
+                            "b": 0.2459280639886856
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "baa30ce1-46df-4293-ae51-af62f59ab538",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "World cereal utilization is forecast to increase by 0.8 percent in 2025/26, reaching 2 898 million tonnes. Global food consumption of cereals is predicted to grow by 0.9 percent from 2024/25, while feed use is forecast to expand by 0.5 percent, with increases expected for all major cereals. Other uses of cereals are projected to rise by 1.0 percent, led by increased uses of wheat and rice.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07604265213012695,
+                            "t": 0.24567511677742004,
+                            "r": 0.4914463758468628,
+                            "b": 0.34574171900749207
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "7dd91e33-8ce5-4692-b1f3-eb7eaad13780",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "With world cereal production expected to exceed utilization in 2025/26, world cereal stocks are predicted to expand by 1.0 percent (8.4 million tonnes) above their opening levels to 873.6 million tonnes. This would mark a partial recovery from the contraction recorded in 2024/25. The bulk of the anticipated increase is due to higher inventories expected for coarse grains, while a smaller rise is expected for rice. By contrast, wheat stocks are forecast to decline. Based on the current forecasts, the global cereal stock-to-use ratio should remain close to the 2024/25 level, around 29.8 percent.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07602158188819885,
+                            "t": 0.34505635499954224,
+                            "r": 0.48719993233680725,
+                            "b": 0.5016555190086365
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "f5f7b5e5-06ec-4a97-9654-cd7830370dd8",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "After contracting by nearly 7.0 percent in 2024/25, global cereal trade is predicted to partially recover in 2025/26, rising by 1.9 percent to 487.1 million tonnes. The rebound is expected to be led by a 3.8 percent growth in global wheat trade, supported by a modest 0.9 percent increase in coarse grain trade. By contrast, international trade in rice is predicted to contract by 0.7 percent.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07622125744819641,
+                            "t": 0.5024959444999695,
+                            "r": 0.49016401171684265,
+                            "b": 0.6015215516090393
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "7a6e70bb-7ef8-470b-bfee-57a71969fcfc",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "In May 2025, the FAO Cereal Price Index averaged 109.0 points, down 8.2 percent from its value one year earlier and 37.2 percent below its peak level reached in May 2022. The year-on-year decline was primarily driven by a drop in international rice prices, which fell by 22.6 percent below their May 2024 level. By contrast, world wheat prices remained significantly below their May 2024 level, while coarse grain prices were higher than their year-earlier value.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07579696178436279,
+                            "t": 0.6018143892288208,
+                            "r": 0.48956388235092163,
+                            "b": 0.7310452461242676
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "62f49311-a406-4e23-80cd-e46418e74cbc",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Summary : This figure presents global cereal production, utilization, and stocks from 2017/18 to a 2025/26 forecast, showing trends in million tonnes over time.\n\nline and bar chart:\n# Title & Axes :\n  • Title: \"Figure 1.1 Cereal production, utilization and stocks\"\n  • X-axis: Years (2017/18, 2018/19, 2019/20, 2020/21, 2021/22, 2022/23, 2023/24, 2025/26 fcast)\n  • Left Y-axis: million tonnes (tick marks at 1800, 2200, 2600, 3000)\n  • Right Y-axis: million tonnes (tick marks at 250, 500, 750, 1000)\n\n# Data Points :\n  • Production (orange line, left axis): \n      – Rises from just above 2600 million tonnes in 2017/18 to nearly 2900 million tonnes in 2025/26 (forecast).\n  • Utilization (blue dashed line, left axis): \n      – Starts slightly below production in 2017/18, closely tracks production, and slightly surpasses it by 2025/26.\n  • Stocks (green bars, right axis): \n      – Remain relatively stable, ranging from just above 750 million tonnes to just below 900 million tonnes across the years.\n\n# Design Encodings :\n  • Production: solid orange line.\n  • Utilization: blue dashed line.\n  • Stocks: vertical green bars.\n  • Dual y-axes: left for production/utilization, right for stocks.\n  • Forecast year (2025/26) indicated as \"fcast\".\n\n# Distribution & Trends :\n  • Production and utilization both show a steady upward trend.\n  • Stocks remain relatively stable with minor fluctuations, not following the same upward trend as production/utilization.\n\n# Analysis :\n  • Both cereal production and utilization have increased steadily from 2017/18 to the 2025/26 forecast, with utilization slightly overtaking production in the forecast year.\n  • Cereal stocks have not increased in parallel, remaining relatively flat, suggesting that most of the increased production is being utilized rather than stored.\n  • The close tracking of utilization and production indicates a tight balance between supply and demand in global cereal markets.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5084892511367798,
+                            "t": 0.12445905804634094,
+                            "r": 0.9220403432846069,
+                            "b": 0.4346471130847931
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "figure",
+                "chunk_id": "b6e7d49f-f13f-40fb-99eb-8c5f97a3c43b",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Table 1.1 World cereal market at a glance<sup>a</sup>\n<table><thead><tr><th></th><th>2023/24</th><th>2024/25 estim.</th><th>2025/26 f'cast</th><th>Change 2025/26 over 2024/25</th></tr><tr><th></th><th colspan=\"3\">million tonnes</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\"><strong>WORLD BALANCE</strong></td></tr><tr><td>Production</td><td>2 855.5</td><td>2 852.7</td><td>2 911.4</td><td>2.1</td></tr><tr><td>Trade<sup>b</sup></td><td>513.4</td><td>478.2</td><td>487.1</td><td>1.9</td></tr><tr><td>Total utilization</td><td>2 842.7</td><td>2 875.5</td><td>2 898.2</td><td>0.8</td></tr><tr><td>Food</td><td>1 197.4</td><td>1 209.9</td><td>1 220.8</td><td>0.9</td></tr><tr><td>Feed</td><td>1 070.5</td><td>1 081.5</td><td>1 087.1</td><td>0.5</td></tr><tr><td>Other uses</td><td>574.7</td><td>584.1</td><td>590.3</td><td>1.0</td></tr><tr><td>Ending stocks<sup>c</sup></td><td>883.3</td><td>865.3</td><td>873.6</td><td>1.0</td></tr><tr><td colspan=\"5\"><strong>SUPPLY AND DEMAND INDICATORS</strong></td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>148.0</td><td>148.2</td><td>148.3</td><td>0.1</td></tr><tr><td>LIFDC (kg/yr)<sup>d</sup></td><td>143.1</td><td>143.1</td><td>141.1</td><td>-1.4</td></tr><tr><td>World stocks-to-use ratio (%)</td><td>30.7</td><td>29.9</td><td>29.8</td><td></td></tr><tr><td>Major exporters stocks-to-disap-pearance ratio (%)</td><td>20.9</td><td>20.4</td><td>19.6</td><td></td></tr><tr><td colspan=\"5\"><strong>FAO CEREAL PRICE INDEX (2014–2016=100)</strong></td></tr><tr><td></td><td>2023</td><td>2024</td><td>2025 Jan–May</td><td>% Change Jan/May 2025 over Jan/May 2024</td></tr><tr><td></td><td>155</td><td>131</td><td>113</td><td>-8.0%</td></tr></tbody></table>",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5076424479484558,
+                            "t": 0.4366532564163208,
+                            "r": 0.9259108901023865,
+                            "b": 0.8589721918106079
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "table",
+                "chunk_id": "2365d0c6-339c-4128-886f-38c80c46eac9",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Contact:\nErin Collier\nJonathan Pound (Production)",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.0792517364025116,
+                            "t": 0.8687548041343689,
+                            "r": 0.3830949664115906,
+                            "b": 0.9288368821144104
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "2dc3d358-2c9d-4598-96dd-e7b1f4ca2fdd",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "- Notes:\n  - a Rice in milled equivalent.\n  - b Trade refers to exports based on a July/June marketing season for wheat and coarse grains and on a January/December marketing season for rice.\n  - c May not equal the difference between supply (defined as production plus opening stocks) and utilization due to differences in individual countries’ marketing years.\n  - d Low-Income Food-Deficit countries marketing years.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5078458786010742,
+                            "t": 0.8590601682662964,
+                            "r": 0.9228583574295044,
+                            "b": 0.9253208637237549
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "00140f3e-fd6e-4888-bfc4-3620b58f0ae6",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Food Outlook\nJune 2025",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.7863041162490845,
+                            "t": 0.9596899747848511,
+                            "r": 0.869701623916626,
+                            "b": 0.9859133958816528
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "34027080-960f-4aae-aeef-e1447352cf3c",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "1",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.9075697064399719,
+                            "t": 0.9599882960319519,
+                            "r": 0.9236196875572205,
+                            "b": 0.9792781472206116
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "9179f3a6-69b2-4204-9ae8-94d23d0d5c94",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "1. Markets at a glance",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.9560055136680603,
+                            "t": 0.039507292211055756,
+                            "r": 0.9965397715568542,
+                            "b": 0.2440398931503296
+                        },
+                        "page": 0
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "297a84d9-545f-4780-bfdf-18f725ca74b4",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Wheat",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.08440874516963959,
+                            "t": 0.05952267348766327,
+                            "r": 0.20625068247318268,
+                            "b": 0.09586010873317719
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "2a093157-adc0-4e76-b122-4e1e4952c9c9",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Global wheat production in 2025 is forecast at 800.1 million tonnes, representing a marginal 0.3 percent increase from the previous season. Most of the forecasted increase is expected in the European Union, with smaller upturns anticipated in Argentina, India and the United Kingdom of Great Britain and Northern Ireland. These increases are expected to offset production declines foreseen in several other major producing countries, including Australia, the Islamic Republic of Iran, Kazakhstan, Pakistan, Ukraine and the United States of America.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07329809665679932,
+                            "t": 0.12794610857963562,
+                            "r": 0.48901301622390747,
+                            "b": 0.2879599928855896
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "ddadff6a-6192-40c8-b42b-20aa8a5eb726",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Global wheat utilization is anticipated to rise in 2025/26 by 1.3 percent to 805.4 million tonnes. The strongest growth is foreseen in the feed use and other non-food uses, mostly in China (mainland) and the United States, respectively. Global food consumption of wheat is also anticipated to rise in line with population growth.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07247656583786011,
+                            "t": 0.28849560022354126,
+                            "r": 0.4909195303916931,
+                            "b": 0.37440890073776245
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "f3f2ad88-1822-49fd-9a4c-b78bea728a12",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "World wheat stocks are predicted to contract by 2.2 percent from their opening levels, down to 310.0 million tonnes by the close of the seasons in 2026. Based on current production and utilization forecasts, the world wheat stocks-to-use ratio is expected to fall to 38.1 percent, down from 39.3 percent in 2024/25, yet still indicative of an overall comfortable supply situation. The largest stock drawdowns are anticipated in the Russian Federation, with smaller declines expected in Argentina, the European Union, Pakistan, and several other countries.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07268576323986053,
+                            "t": 0.37398868799209595,
+                            "r": 0.48605382442474365,
+                            "b": 0.5307027101516724
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "5e41ecd1-6d83-4676-acbe-0375a81dafd1",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "After a sharp decline in 2024/25, world trade in wheat is forecast to partially recover in 2025/26 (July/June) to 200.6 million tonnes. The anticipated rebound is anticipated to be driven by stronger import demand from Asia, mainly from China and Türkiye, along with increased exports from Argentina, the European Union and the Russian Federation.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07377772033214569,
+                            "t": 0.5308364033699036,
+                            "r": 0.49043333530426025,
+                            "b": 0.6312126517295837
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "a804328c-dd2c-4feb-b544-3b09d8ead0de",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "World wheat prices are starting the 2025/26 season below their year-earlier and past five-year average levels. An anticipated increase in import demand, coupled with stock drawdowns expected in several major exporting countries, could lend some support to wheat prices in 2025/26 amid an overall bearish market tone. However, much will depend on trade policy developments that have affected market sentiment at the close of 2024/25.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07338130474090576,
+                            "t": 0.6308552622795105,
+                            "r": 0.4905879497528076,
+                            "b": 0.7464866042137146
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "41e8f4b5-44aa-46f1-bd2a-732e97257ade",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Contact:\n\nErin Collier\nJonathan Pound (Production)",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07773365080356598,
+                            "t": 0.8546242713928223,
+                            "r": 0.38600045442581177,
+                            "b": 0.9179388284683228
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "66ff7374-4645-43ac-95b0-a8e8832d7dcd",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Summary : This figure presents annual global wheat production, utilization, and stocks from 2017/18 to a forecast for 2025/26, measured in million tonnes.\n\nline and bar chart:\n# Title & Axes :\n  • Title: \"Figure 1.2 Wheat production, utilization and stocks\"\n  • X-axis: Years (17/18, 18/19, 19/20, 20/21, 21/22, 22/23, 23/24, 24/25, 25/26 F'cast)\n  • Left Y-axis: Million tonnes (600 to 850)\n  • Right Y-axis: Million tonnes (100 to 350)\n\n# Data Points :\n  • Production (orange line, left axis): \n    – Values range from just above 750 to just above 800 million tonnes across the years.\n    – Notable dip in 18/19, then steady increase.\n  • Utilization (blue dashed line, left axis): \n    – Starts below production in 17/18, dips in 18/19, then rises to match or slightly exceed production by 25/26.\n  • Stocks (green bars, right axis): \n    – Bars range from about 260 to 300 million tonnes.\n    – Stocks decrease in 18/19, then gradually increase, peaking around 23/24, and slightly declining in the forecast.\n\n# Design Encodings :\n  • Production: solid orange line.\n  • Utilization: blue dashed line.\n  • Stocks: vertical green bars.\n  • Dual y-axes: left for production/utilization, right for stocks.\n  • Forecast year (25/26) indicated with \"F'cast\".\n\n# Distribution & Trends :\n  • Production and utilization both dip in 18/19, then rise steadily.\n  • Stocks decrease in 18/19, then increase, peaking in 23/24, with a slight decline in the forecast.\n  • By 25/26, production and utilization are nearly equal.\n\n# Analysis :\n  • Wheat production and utilization closely track each other, with utilization catching up to production by the forecast year.\n  • Stocks show a dip in 18/19, followed by a period of accumulation, peaking in 23/24, then a slight projected decrease.\n  • The data suggests tightening balance between production and utilization, with stocks stabilizing after earlier fluctuations.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5043174028396606,
+                            "t": 0.12607474625110626,
+                            "r": 0.9214768409729004,
+                            "b": 0.430214524269104
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "figure",
+                "chunk_id": "20ccfb14-36d8-4199-82fc-2af03948bf9f",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Table 1.2 World wheat market at a glance\n<table><thead><tr><th></th><th>2023/24</th><th>2024/25 estim.</th><th>2025/26 f'cast</th><th>Change 2025/26 over 2024/25</th></tr><tr><th></th><th colspan=\"3\">million tonnes</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\">WORLD BALANCE</td></tr><tr><td>Production</td><td>791.9</td><td>797.7</td><td>800.1</td><td>0.3</td></tr><tr><td>Trade<sup>a</sup></td><td>209.6</td><td>193.3</td><td>200.6</td><td>3.8</td></tr><tr><td>Total utilization</td><td>796.8</td><td>795.4</td><td>805.4</td><td>1.3</td></tr><tr><td>Food</td><td>540.6</td><td>544.4</td><td>548.3</td><td>0.7</td></tr><tr><td>Feed</td><td>162.8</td><td>158.1</td><td>161.7</td><td>2.3</td></tr><tr><td>Other uses</td><td>93.4</td><td>92.8</td><td>95.3</td><td>2.7</td></tr><tr><td>Ending stocks<sup>b</sup></td><td>315.4</td><td>316.8</td><td>310.0</td><td>-2.2</td></tr><tr><td colspan=\"5\">SUPPLY AND DEMAND INDICATORS</td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>66.8</td><td>66.7</td><td>66.6</td><td>-0.1</td></tr><tr><td>LIFDC (kg/yr)</td><td>41.5</td><td>41.2</td><td>40.6</td><td>-1.5</td></tr><tr><td>World stocks-to-use ratio (%)</td><td>39.7</td><td>39.3</td><td>38.1</td><td></td></tr><tr><td>Major exporters stocks-to-disap-pearance ratio<sup>c</sup> (%)</td><td>20.1</td><td>20.4</td><td>17.0</td><td></td></tr><tr><td colspan=\"5\">FAO WHEAT PRICE INDEX<sup>d</sup> (2014-2016=100)</td></tr><tr><td></td><td>2023</td><td>2024</td><td>2025 Jan-May</td><td>%Change Jan/May 2025 over Jan/May 2024</td></tr><tr><td></td><td>165</td><td>127</td><td>107</td><td>-4.4</td></tr></tbody></table>",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5056768655776978,
+                            "t": 0.4310687780380249,
+                            "r": 0.9214074611663818,
+                            "b": 0.8519448041915894
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "table",
+                "chunk_id": "ee47e1ed-9583-47b5-b434-d02b371abf8c",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "- • Trade refers to exports based on a common July/June marketing season.\n- • May not equal the difference between supply (defined as production plus carryover stocks) and total utilization due to differences in individual country marketing years.\n- • Major exporters include Argentina, Australia, Canada, the European Union, Kazakhstan, the Russian Federation, Ukraine and the United States of America.\n- • Derived from the International Grains Council (IGC) wheat index.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5050867795944214,
+                            "t": 0.854727566242218,
+                            "r": 0.9197467565536499,
+                            "b": 0.9199524521827698
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "4cb1dbef-77f0-4ed0-8a9b-22f78ee603db",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "2",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07481668144464493,
+                            "t": 0.958465576171875,
+                            "r": 0.0947730615735054,
+                            "b": 0.9794189929962158
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "a49f44a6-430a-4ddd-bc59-521754acc42e",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Food Outlook\nJune 2025",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.11353176832199097,
+                            "t": 0.9591238498687744,
+                            "r": 0.19883209466934204,
+                            "b": 0.9846011400222778
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "7ee30410-42de-4e02-8189-d3c4cd7dfbe1",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "1. Markets at a glance",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.004045397043228149,
+                            "t": 0.050715088844299316,
+                            "r": 0.04085799306631088,
+                            "b": 0.24976754188537598
+                        },
+                        "page": 1
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "c9c66870-e617-46b8-b3a7-1db5e67b5d36",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Coarse grains",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.08061632513999939,
+                            "t": 0.054064713418483734,
+                            "r": 0.9112699031829834,
+                            "b": 0.09961903840303421
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "d4460749-4a29-44d6-acd1-fa0ad3c05164",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "FAO’s forecast for coarse grain production in 2025 points to a 3.4 percent (51.5 million tonnes) recovery from the reduced level of 2024/25 to a record 1 560 million tonnes. The bulk of this increase rests on an anticipated 3.8 percent rise in global maize output, owing to good production prospects in several countries, including Brazil, the European Union and especially the United States of America. World outputs of barley and sorghum are also forecast to rise, by 1.5 percent and 1.0 percent, respectively.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.0749642550945282,
+                            "t": 0.12938930094242096,
+                            "r": 0.4900151193141937,
+                            "b": 0.2743181586265564
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "a423c1d9-8d47-4ccc-8e47-a72923efa104",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Global trade in coarse grains is forecast at 226.4 million tonnes in 2025/26 (July/June), marking a modest increase of 0.9 percent following a sharp fall of 8.1 percent in 2024/25. The growth is driven primarily by expected increased trade in barley and sorghum, while global maize trade will likely decline slightly in 2025/26. Stronger import demand from China (mainland) for all three major coarse grains underpins the anticipated global increase, along with larger barley sales by the European Union and the Russian Federation and increased sorghum exports by the United States.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07555095851421356,
+                            "t": 0.2744908332824707,
+                            "r": 0.49240005016326904,
+                            "b": 0.4312359690666199
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "72134e84-7275-447f-99df-e63e7e06c07a",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "World utilization of coarse grains is forecast to increase marginally in 2025/26, up 0.2 percent (3.6 million tonnes) from 2024/25 to 1 544 million tonnes. This expected modest increase rests on anticipated growth in maize utilization, especially for feed, while uses of both barley and sorghum are anticipated to contract.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07584579288959503,
+                            "t": 0.4323408305644989,
+                            "r": 0.49142134189605713,
+                            "b": 0.5169061422348022
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "1fb7789c-7d1e-4a6b-a833-96b43015fd18",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "After a sharp decline of 7.7 percent in 2024/25, world stocks of coarse grains are expected to partially recover by the close of the seasons in 2025/26, up 4.1 percent to 354.2 million tonnes. The anticipated rebound stems largely from an expected rise in maize inventories (up 4.6 percent), with a smaller increase in barley stocks (up 2.8 percent), while sorghum stocks are forecast to decline by 10.8 percent. The anticipated increase in coarse grain stocks should result in a higher world stocks-to-use ratio and an improved ratio of major exporters’ closing stocks to total disappearance, indicating an increase in supply availabilities in 2025/26. As the 2024/25 season concludes, international coarse grain prices are above their year-earlier value but below their five-year-average levels. The forecast increase in global supplies is likely to put downward pressure on coarse grain prices in the 2025/26 season.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07496081292629242,
+                            "t": 0.5175265073776245,
+                            "r": 0.487515389919281,
+                            "b": 0.7602850198745728
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "ef07f48f-ddca-4716-a96b-5dc52e6d7e94",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Contact:\nErin Collier\nJonathan Pound (Production)",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07986725866794586,
+                            "t": 0.8699781894683838,
+                            "r": 0.3818672299385071,
+                            "b": 0.9311419725418091
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "07c2ecfb-9b54-4fe1-8eec-55c9b365ce77",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Summary : This figure presents the trends in global coarse grain production, utilization, and stocks from 2017/18 to a forecast for 2025/26, using a combination of bar and line plots with dual axes.\n\nbar and line chart:\n# Title & Axes :\n  • Title: \"Figure 1.3 Coarse grain production, utilization and stocks\"\n  • X-axis: Years (from 17/18 to 25/26 f'cast)\n  • Left Y-axis: \"million tonnes\" (range: 980 to 1560)\n  • Right Y-axis: \"million tonnes\" (range: 0 to 400)\n  • Tick labels: Years are shown as 17/18, 18/19, 19/20, 20/21, 21/22, 22/23, 23/24, 24/25, 25/26 f'cast; Y-axis ticks at 980, 1125, 1270, 1415, 1560 (left), and 0, 75, 175, 250, 325, 400 (right).\n\n# Data Points :\n  • Production (orange line, left axis): annual values for each year, generally increasing with some fluctuations.\n  • Utilization (blue dashed line, left axis): annual values for each year, closely tracking production, also generally increasing.\n  • Stocks (green bars, right axis): annual values for each year, showing a slight decline over the period.\n\n# Design Encodings :\n  • Production: solid orange line.\n  • Utilization: blue dashed line.\n  • Stocks: vertical green bars.\n  • Dual Y-axes: left for production/utilization, right for stocks.\n  • Forecast year (25/26) is labeled as \"f'cast\".\n\n# Distribution & Trends :\n  • Production and utilization both show a general upward trend from 17/18 to 25/26 f'cast, with utilization closely following production.\n  • Stocks (green bars) show a gradual decline over the same period, with the lowest values in the most recent years.\n\n# Analysis :\n  • The figure demonstrates that while both production and utilization of coarse grains are increasing over time, stocks are decreasing, indicating that utilization is keeping pace with or slightly exceeding production in recent years. The close tracking of the orange and blue lines suggests a tight balance between supply and demand, while the declining green bars highlight a drawdown in stocks.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.510080099105835,
+                            "t": 0.12643590569496155,
+                            "r": 0.9216369390487671,
+                            "b": 0.4358387887477875
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "figure",
+                "chunk_id": "3c1cc84f-f80a-423a-b2fb-80be3802ce34",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Table 1.3 World coarse grain market at a glance\n<table><thead><tr><th colspan=\"5\">Table 1.3 World coarse grain market at a glance</th></tr><tr><th></th><th>2023/24</th><th>2024/25 estim.</th><th>2025/26 f'cast</th><th>Change 2025/26 over 2024/25</th></tr><tr><th></th><th colspan=\"3\">million tonnes</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\">WORLD BALANCE</td></tr><tr><td>Production</td><td>1 528.4</td><td>1 508.4</td><td>1 559.8</td><td>3.4</td></tr><tr><td>Trade<sup>a</sup></td><td>244.1</td><td>224.4</td><td>226.4</td><td>0.9</td></tr><tr><td>Total utilization</td><td>1 517.0</td><td>1 540.1</td><td>1 543.7</td><td>0.2</td></tr><tr><td>Food</td><td>228.5</td><td>231.4</td><td>232.6</td><td>0.5</td></tr><tr><td>Feed</td><td>889.1</td><td>905.8</td><td>907.7</td><td>0.2</td></tr><tr><td>Other uses</td><td>399.3</td><td>402.9</td><td>403.4</td><td>0.1</td></tr><tr><td>Ending stocks<sup>b</sup></td><td>368.9</td><td>340.3</td><td>354.2</td><td>4.1</td></tr><tr><td colspan=\"5\">SUPPLY AND DEMAND INDICATORS</td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>28.2</td><td>28.3</td><td>28.3</td><td>0.0</td></tr><tr><td>LIFDC (kg/yr)</td><td>73.1</td><td>72.8</td><td>70.7</td><td>-2.9</td></tr><tr><td>World stocks-to-use ratio (%)</td><td>24.0</td><td>22.0</td><td>22.6</td><td></td></tr><tr><td>Major exporters stocks-to-disap-pearance ratio<sup>c</sup> (%)</td><td>11.7</td><td>10.1</td><td>12.0</td><td></td></tr><tr><td colspan=\"5\">FAO COARSE GRAIN PRICE INDEX (2014–2016=100)</td><td></td></tr><tr><td></td><td>2023</td><td>2024</td><td>2025 Jan–May</td><td>%Change Jan/May 2025 over Jan/May 2024</td></tr><tr><td></td><td>169</td><td>134</td><td>109</td><td>11.8</td></tr></tbody></table>",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5087382197380066,
+                            "t": 0.43773967027664185,
+                            "r": 0.9242281317710876,
+                            "b": 0.8549343943595886
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "table",
+                "chunk_id": "a5055e33-f925-4df6-82dd-96d6890e333f",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Notes:\n- • Trade refers to exports based on a common July/June marketing season.\n- b May not equal the difference between supply (defined as production plus carryover stocks) and total utilization due to differences in individual country marketing years.\n- c Major exporters include Argentina, Australia, Brazil, Canada, the European Union, the Russian Federation, Ukraine and the United States of America.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5084294080734253,
+                            "t": 0.8554432392120361,
+                            "r": 0.9116145372390747,
+                            "b": 0.9130223989486694
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "text",
+                "chunk_id": "301dbf30-720e-4d96-a32a-4b0d8a6940f5",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "Food Outlook  \nJune 2025",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.7845162749290466,
+                            "t": 0.9583065509796143,
+                            "r": 0.8705659508705139,
+                            "b": 0.9864411354064941
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "9dceb859-dba7-4b4a-aa2f-1a6fe09b98dd",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "3",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.9041121602058411,
+                            "t": 0.9580039978027344,
+                            "r": 0.9271751046180725,
+                            "b": 0.9817664623260498
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "701456db-8769-4782-a637-4d65112c7411",
+                "rotation_angle": 0.0
+            },
+            {
+                "text": "1. Markets at a glance",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.9573853611946106,
+                            "t": 0.040185168385505676,
+                            "r": 0.9940599799156189,
+                            "b": 0.24239496886730194
+                        },
+                        "page": 2
+                    }
+                ],
+                "chunk_type": "marginalia",
+                "chunk_id": "c5ae7f82-1c29-4f73-b9ee-ff5610136d3f",
+                "rotation_angle": 0.0
+            }
+        ]
+    },
+    "errors": [],
+    "extraction_error": null,
+    "metadata": {
+        "parse_id": "r3q23dc0ld8215bah85ycyl79",
+        "page_count": 3,
+        "processed_at": "2025-10-06T13:43:39.037062+00:00",
+        "pages_processed": 3,
+        "processing_time_ms": 28768,
+        "filename": "FAO test-15-17.pdf",
+        "user_id": "xstlzlfa739z",
+        "pages_rotation_angles": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0
+        }
+    }
+}

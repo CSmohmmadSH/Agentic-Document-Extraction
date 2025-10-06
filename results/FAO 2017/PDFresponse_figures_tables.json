@@ -1,0 +1,147 @@
+{
+    "metadata": {
+        "parse_id": "bzzl62anihq77hhfcldh2odio",
+        "page_count": 3,
+        "processed_at": "2025-10-06T16:02:08.682684+00:00",
+        "pages_processed": 3,
+        "processing_time_ms": 30088,
+        "filename": "2017 34-36.pdf",
+        "user_id": "xstlzlfa739z",
+        "pages_rotation_angles": {
+            "0": 0.0,
+            "1": 0.0,
+            "2": 0.0
+        }
+    },
+    "errors": [],
+    "data": {
+        "figures_tables_only": true,
+        "kept_types": [
+            "figure",
+            "table"
+        ],
+        "total_chunks": 32,
+        "kept_count": 7,
+        "chunks": [
+            {
+                "chunk_id": "3fe9a839-f40d-404b-a73c-3335d056ab1f",
+                "chunk_type": "figure",
+                "text": "Summary : This map displays the major rice exporting and importing countries worldwide, using color coding to distinguish between exporters and importers.\n\nmap:\nScope & Reference :\n  • World map with a Robinson projection.\n  • All continents are visible; latitude and longitude grid lines are present.\n  • No explicit scale bar or north arrow, but standard map orientation (north up).\n\nKeys & Annotations :\n  • Title: \"Major Rice Exporters and Importers\".\n  • Legend at the bottom center:\n    – Yellow: Major Exporters\n    – Orange: Major Importers\n  • No country names or additional annotations on the map itself.\n\nOrdering :\n  • Countries are color-coded:\n    – Major Exporters (yellow): United States, Brazil, India, Thailand, Vietnam.\n    – Major Importers (orange): China, Indonesia, Bangladesh, Saudi Arabia, Iran, Iraq, Nigeria, South Africa, several European countries, and others.\n  • Most other countries are left in the default map color (blue), indicating they are neither major exporters nor importers.\n\nAnalysis :\n  • Major rice exporters are concentrated in Asia (India, Thailand, Vietnam), the Americas (United States, Brazil), and are relatively few in number.\n  • Major importers are more widely distributed, including large parts of Asia (China, Indonesia, Bangladesh), the Middle East, Africa, and Europe.\n  • The map visually emphasizes the global trade flow of rice, with production concentrated in a few countries and consumption/import spread across many regions.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.2062860131263733,
+                            "t": 0.1533387452363968,
+                            "r": 0.7818362712860107,
+                            "b": 0.38246768712997437
+                        },
+                        "page": 0
+                    }
+                ],
+                "page": 0
+            },
+            {
+                "chunk_id": "75e94e6c-9f95-4c03-a92f-7246b8ec4733",
+                "chunk_type": "figure",
+                "text": "Summary : This figure presents a multi-series line chart comparing export prices for higher-quality Indica rice in selected countries from October 2015 to October 2017, measured in USD per tonne.\n\nline chart:\n# Title & Axes :\n  • Title: \"Figure 1. Export prices for higher-quality Indica rice in selected countries\"\n  • Y-axis: \"USD per tonne\" (range: 280 to 520, tick marks at 280, 340, 400, 460, 520)\n  • X-axis: Date (monthly intervals from Oct 15 to Oct 17; tick labels: Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17)\n\n# Data Points :\n  • US 2/4% L.G. (purple solid line): \n      – Starts near 500 USD/tonne in Oct 15, declines to ~400 by Oct 16, then rises sharply to ~520 by Oct 17.\n  • Thailand 100% B (orange solid line): \n      – Starts near 380 USD/tonne, fluctuates between 380–460, peaks near 460 in Jun 17, then declines to ~400 by Oct 17.\n  • Viet Nam 5% (blue solid line): \n      – Starts near 350 USD/tonne, fluctuates between 340–400, with a peak near 400 in Jun 17.\n  • Pakistan 5% (green dashed line): \n      – Starts near 300 USD/tonne, rises to ~380 by Jun 16, then fluctuates between 340–400, ending near 360 in Oct 17.\n  • India IR 5% (light blue solid line): \n      – Starts near 340 USD/tonne, remains relatively stable between 340–380, with a small peak near 400 in Jun 17.\n\n# Design Encodings :\n  • US 2/4% L.G.: purple solid line\n  • Thailand 100% B: orange solid line\n  • Viet Nam 5%: blue solid line\n  • Pakistan 5%: green dashed line\n  • India IR 5%: light blue solid line\n  • All series plotted on the same axes; no log-scale, error bars, or confidence bands.\n\n# Distribution & Trends :\n  • US 2/4% L.G. shows a pronounced decline followed by a sharp increase.\n  • Thailand 100% B and Viet Nam 5% both show moderate fluctuations and a peak around mid-2017.\n  • Pakistan 5% starts lower, rises, then stabilises.\n  • India IR 5% remains the most stable, with minor fluctuations.\n\n# Analysis :\n  • US 2/4% L.G. consistently commands the highest price, with a notable dip and subsequent surge.\n  • Thailand 100% B and Viet Nam 5% prices are closely matched, peaking in mid-2017.\n  • Pakistan 5% starts as the lowest but converges with other series by mid-2016.\n  • India IR 5% is the most stable, with the least volatility.\n  • All series show a general upward trend from early 2017 to mid-2017, followed by some divergence.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07777734100818634,
+                            "t": 0.630532443523407,
+                            "r": 0.49360179901123047,
+                            "b": 0.9180460572242737
+                        },
+                        "page": 0
+                    }
+                ],
+                "page": 0
+            },
+            {
+                "chunk_id": "53016d07-32f9-433d-86f2-b3a1391f4e3c",
+                "chunk_type": "figure",
+                "text": "Summary : This figure presents a multi-series line chart comparing export prices (USD per tonne) for aromatic and Japonica rice varieties in selected countries from October 2015 to October 2017.\n\nline chart:\nTitle & Axes :\n  • Title: \"Figure 2. Export prices for Aromatic and Japonica rice in selected countries\".\n  • Y-axis: \"USD per tonne\", with tick marks at 500, 650, 800, 950, 1100, 1250, 1400.\n  • X-axis: Date range from \"Oct 15\" to \"Oct 17\", with tick marks at approximately 6-month intervals (Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17).\n\nData Points :\n  • Pakistan Basmati (solid blue line): \n      – Starts near 650 USD/tonne in Oct 15, fluctuates, rises sharply after Oct 16, peaks above 1250 USD/tonne around Jun 17, then declines to about 1100 USD/tonne by Oct 17.\n  • Thai Fragrant 100% B (solid orange line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, remains flat until early 2017, then rises steadily to peak near 1100 USD/tonne by Oct 17.\n  • India Pusa Basmati (dashed blue line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 800 USD/tonne by Oct 16, then rises sharply, peaking above 1350 USD/tonne around Jun 17, and ends near 1100 USD/tonne by Oct 17.\n  • US 1/4% M.G. (dashed green line): \n      – Starts near 800 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, then gradually rises to about 850 USD/tonne by Oct 17.\n\nDesign Encodings :\n  • Pakistan Basmati: solid blue line.\n  • Thai Fragrant 100% B: solid orange line.\n  • India Pusa Basmati: dashed blue line.\n  • US 1/4% M.G.: dashed green line.\n  • All lines are continuous, no markers; legend is present for series identification.\n\nDistribution & Trends :\n  • Pakistan Basmati and India Pusa Basmati show similar trends: initial decline, then sharp increase peaking mid-2017, followed by a slight decrease.\n  • Thai Fragrant 100% B shows a decline, plateau, then steady increase.\n  • US 1/4% M.G. shows a gradual decline followed by a slow, steady increase.\n\nAnalysis :\n  • All rice varieties experienced a price decline from Oct 15 to Oct 16.\n  • Pakistan Basmati and India Pusa Basmati had the most pronounced price surge from late 2016 to mid-2017, peaking above 1250 and 1350 USD/tonne, respectively.\n  • Thai Fragrant 100% B and US 1/4% M.G. had less dramatic increases, with Thai Fragrant peaking near 1100 USD/tonne and US 1/4% M.G. ending near 850 USD/tonne.\n  • The data suggests a global upward trend in aromatic rice export prices from late 2016 to mid-2017, with some decline or plateauing by Oct 17.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5074678659439087,
+                            "t": 0.630500853061676,
+                            "r": 0.9229432344436646,
+                            "b": 0.9191201329231262
+                        },
+                        "page": 0
+                    }
+                ],
+                "page": 0
+            },
+            {
+                "chunk_id": "5eb6ec74-0ec0-4dc6-add4-d60c7ca1adac",
+                "chunk_type": "figure",
+                "text": "Summary : This figure presents global paddy (rice) production in million tonnes and the area harvested in million hectares from 2009 to 2017, showing both annual production (bar chart) and area (line chart) trends.\n\nbar and line chart:\n# Title & Axes :\n  • Title: \"Figure 3. Global paddy production and area\".\n  • Left Y-axis: \"million tonnes\" (range: 500 to 780, tick marks at 556, 612, 668, 724, 780).\n  • Right Y-axis: \"million ha\" (range: 130 to 165, tick marks at 137, 144, 151, 158, 165).\n  • X-axis: Years (labels: 2009, 2011, 2013, 2015, 2016 estim., 2017 f'cast).\n\n# Data Points :\n  • Production (bar chart, blue):\n    – 2009: ~668 million tonnes\n    – 2010: ~680 million tonnes\n    – 2011: ~710 million tonnes\n    – 2012: ~720 million tonnes\n    – 2013: ~730 million tonnes\n    – 2014: ~735 million tonnes\n    – 2015: ~735 million tonnes\n    – 2016 (estim.): ~750 million tonnes\n    – 2017 (f'cast): ~760 million tonnes\n  • Area (line chart, orange):\n    – 2009: ~158 million ha\n    – 2010: ~160 million ha\n    – 2011: ~162 million ha\n    – 2012: ~163 million ha\n    – 2013: ~164 million ha\n    – 2014: ~162 million ha\n    – 2015: ~160 million ha\n    – 2016 (estim.): ~161 million ha\n    – 2017 (f'cast): ~161 million ha\n\n# Design Encodings :\n  • Production: Blue vertical bars.\n  • Area: Orange line with slight undulations.\n  • Dual Y-axes: Left for production, right for area.\n  • X-axis: Years, with some years omitted for spacing.\n  • Legend: Blue for \"Production\", orange for \"Area\".\n\n# Distribution & Trends :\n  • Production shows a steady increase from 2009 to 2017.\n  • Area increases from 2009 to 2013, peaks, then slightly declines and stabilizes from 2015 onward.\n\n# Analysis :\n  • Global paddy production has consistently increased over the period, rising from about 668 million tonnes in 2009 to a forecast of about 760 million tonnes in 2017.\n  • The area harvested increased until 2013, peaking at about 164 million ha, then declined slightly and stabilized around 160–161 million ha.\n  • The increase in production outpaces the increase in area, suggesting improvements in yield or efficiency.\n  • No major anomalies; both series show smooth trends with no abrupt changes.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07721063494682312,
+                            "t": 0.6367580890655518,
+                            "r": 0.4935968816280365,
+                            "b": 0.9186848402023315
+                        },
+                        "page": 1
+                    }
+                ],
+                "page": 1
+            },
+            {
+                "chunk_id": "857e8e62-cbc6-4842-9063-825a1ea78ad0",
+                "chunk_type": "figure",
+                "text": "Summary : This bar chart compares paddy (rice) production in Asia across six country/region categories for the years 2016 and the 2017 forecast, measured in million tonnes.\n\nbar chart:\n# Title & Axes :\n  • Title: \"Figure 4. Paddy production in Asia\"\n  • Y-axis: \"million tonnes\" (range: 0 to 210, tick marks at 0, 35, 70, 105, 140, 175, 210)\n  • X-axis: Categories: China, India, Indonesia, Bangladesh, Viet Nam, Others\n\n# Data Points :\n  • Series: 2016 (green bars), 2017 forecast (blue bars)\n  • China: 2016 ≈ 210, 2017 forecast ≈ 210\n  • India: 2016 ≈ 170, 2017 forecast ≈ 170\n  • Indonesia: 2016 ≈ 75, 2017 forecast ≈ 80\n  • Bangladesh: 2016 ≈ 50, 2017 forecast ≈ 50\n  • Viet Nam: 2016 ≈ 45, 2017 forecast ≈ 45\n  • Others: 2016 ≈ 140, 2017 forecast ≈ 140\n\n# Design Encodings :\n  • 2016 data: green bars\n  • 2017 forecast: blue bars\n  • Side-by-side bar arrangement for each category\n\n# Distribution & Trends :\n  • China and India have the highest paddy production, both far exceeding other categories.\n  • Indonesia, Bangladesh, and Viet Nam have much lower production, with Indonesia slightly higher than the other two.\n  • \"Others\" category is substantial, similar to India.\n  • Minimal change between 2016 and 2017 forecast for all categories except a slight increase for Indonesia.\n\n# Analysis :\n  • Paddy production in Asia is dominated by China and India, each producing over 170 million tonnes.\n  • The \"Others\" category also contributes significantly, matching India's output.\n  • Indonesia shows a small increase in the 2017 forecast compared to 2016, while other categories remain stable.\n  • Bangladesh and Viet Nam have the lowest production among the listed countries.\n  • Overall, the data suggests stable paddy production across Asia from 2016 to 2017, with only minor changes.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.5065310001373291,
+                            "t": 0.6370900869369507,
+                            "r": 0.922210693359375,
+                            "b": 0.9177464246749878
+                        },
+                        "page": 1
+                    }
+                ],
+                "page": 1
+            },
+            {
+                "chunk_id": "dbb18f8e-923a-436c-b239-b04dff4b059f",
+                "chunk_type": "table",
+                "text": "Table 1. World rice market at a glance\n<table><thead><tr><th colspan=\"5\">Table 1. World rice market at a glance</th></tr><tr><th></th><th>2015/16</th><th>2016/17 estim.</th><th>2017/18 f'cast</th><th>Change: 2017/18 over 2016/17</th></tr><tr><th colspan=\"4\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\">WORLD BALANCE</td></tr><tr><td>Production</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr><tr><td>Trade ¹</td><td>41.5</td><td>45.0</td><td>45.4</td><td>1.0</td></tr><tr><td>Total utilization</td><td>492.6</td><td>497.8</td><td>503.2</td><td>1.1</td></tr><tr><td>Food</td><td>395.8</td><td>400.9</td><td>406.6</td><td>1.4</td></tr><tr><td>Ending stocks²</td><td>166.5</td><td>168.5</td><td>169.2</td><td>0.4</td></tr><tr><td colspan=\"5\">SUPPLY AND DEMAND INDICATORS</td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>53.6</td><td>53.7</td><td>53.8</td><td>0.2</td></tr><tr><td>LIFDC (kg/yr)</td><td>55.1</td><td>55.1</td><td>55.2</td><td>0.2</td></tr><tr><td>World stock-to-use ratio (%)</td><td>33.4</td><td>33.5</td><td>33.1</td><td></td></tr><tr><td>Major exporters stock-to-disappearance ratio³ (%)</td><td>19.3</td><td>18.5</td><td>16.9</td><td></td></tr><tr><td colspan=\"5\">FAO RICE PRICE INDEX (2002-2004=100)</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>2015</td><td>2016</td><td>2017 Jan-Oct</td><td>Change: Jan-Oct 2017 over Jan-Oct 2016 %</td></tr><tr><td></td><td>211</td><td>194</td><td>204</td><td>4.5</td></tr></tbody></table>\n¹ Calendar year exports (second year shown).\n² May not equal the difference between supply (defined as production plus carryover stocks) due to differences in individual country marketing years.\n³ Major exporters include India, Pakistan, Thailand, the United States and Viet Nam.",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07320858538150787,
+                            "t": 0.06704464554786682,
+                            "r": 0.49354398250579834,
+                            "b": 0.509925365447998
+                        },
+                        "page": 2
+                    }
+                ],
+                "page": 2
+            },
+            {
+                "chunk_id": "44eef55c-6ddf-49f0-b9c6-a0c92f1a058b",
+                "chunk_type": "table",
+                "text": "Table 2. Rice Production: leading producers *\n<table><thead><tr><th colspan=\"5\">Table 2. Rice Production: leading producers *</th></tr><tr><th></th><th>2015</th><th>2016<br>estim.</th><th>2017<br>f.cast</th><th>Change:<br>2017 over<br>2016</th></tr><tr><th></th><th colspan=\"3\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td>China (Mainland)</td><td>142.6</td><td>141.7</td><td>141.8</td><td>0.0</td></tr><tr><td>India</td><td>104.4</td><td>110.2</td><td>109.5</td><td>-0.6</td></tr><tr><td>Indonesia</td><td>45.8</td><td>45.6</td><td>46.6</td><td>2.1</td></tr><tr><td>Bangladesh</td><td>35.0</td><td>34.7</td><td>34.1</td><td>-1.7</td></tr><tr><td>Viet Nam</td><td>29.3</td><td>28.3</td><td>28.2</td><td>-0.6</td></tr><tr><td>Thailand</td><td>18.2</td><td>21.6</td><td>22.3</td><td>3.2</td></tr><tr><td>Myanmar</td><td>16.5</td><td>17.1</td><td>17.3</td><td>1.2</td></tr><tr><td>Philippines</td><td>11.4</td><td>12.1</td><td>12.6</td><td>3.7</td></tr><tr><td>Brazil</td><td>8.5</td><td>7.2</td><td>8.4</td><td>16.3</td></tr><tr><td>Japan</td><td>7.6</td><td>7.7</td><td>7.6</td><td>-1.8</td></tr><tr><td>Pakistan</td><td>6.8</td><td>6.8</td><td>7.2</td><td>4.9</td></tr><tr><td>United States</td><td>6.1</td><td>7.1</td><td>5.7</td><td>-20.3</td></tr><tr><td>Cambodia</td><td>5.6</td><td>6.0</td><td>6.1</td><td>1.9</td></tr><tr><td>Egypt</td><td>4.1</td><td>4.3</td><td>4.4</td><td>1.3</td></tr><tr><td>Korea Rep. of</td><td>4.3</td><td>4.2</td><td>4.0</td><td>-5.8</td></tr><tr><td>World</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr></tbody></table>\n* Countries listed according to their position in global production (average 2015-2017).",
+                "grounding": [
+                    {
+                        "box": {
+                            "l": 0.07439446449279785,
+                            "t": 0.540828287601471,
+                            "r": 0.4909403324127197,
+                            "b": 0.9206538796424866
+                        },
+                        "page": 2
+                    }
+                ],
+                "page": 2
+            }
+        ]
+    }
+}
