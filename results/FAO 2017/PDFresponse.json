@@ -1,569 +1,2450 @@
 {
-    "data": {
-        "markdown": "RICE <!-- text, from page 0 (l=0.440,t=0.068,r=0.560,b=0.108), with ID 18abc756-ed90-428c-b813-a8c9b332b8b9 -->\n\nSummary : This map displays the major rice exporting and importing countries worldwide, using color coding to distinguish between exporters and importers.\n\nmap:\nScope & Reference :\n  • World map with a Robinson projection.\n  • All continents are visible; latitude and longitude grid lines are present.\n  • No explicit scale bar or north arrow, but standard map orientation (north up).\n\nKeys & Annotations :\n  • Title: \"Major Rice Exporters and Importers\".\n  • Legend at the bottom center:\n    – Yellow: Major Exporters\n    – Orange: Major Importers\n  • No country names or additional annotations on the map itself.\n\nOrdering :\n  • Countries are color-coded:\n    – Major Exporters (yellow): United States, Brazil, India, Thailand, Vietnam.\n    – Major Importers (orange): China, Indonesia, Bangladesh, Saudi Arabia, Iran, Iraq, Nigeria, South Africa, several European countries, and others.\n  • Most other countries are left in the default map color (blue), indicating they are neither major exporters nor importers.\n\nAnalysis :\n  • Major rice exporters are concentrated in Asia (India, Thailand, Vietnam), the Americas (United States, Brazil), and are relatively few in number.\n  • Major importers are more widely distributed, including large parts of Asia (China, Indonesia, Bangladesh), the Middle East, Africa, and Europe.\n  • The map visually emphasizes the global trade flow of rice, with production concentrated in a few countries and consumption/import spread across many regions. <!-- figure, from page 0 (l=0.206,t=0.153,r=0.782,b=0.382), with ID 3fe9a839-f40d-404b-a73c-3335d056ab1f -->\n\nPRICES <!-- text, from page 0 (l=0.076,t=0.434,r=0.151,b=0.455), with ID 7c8ba706-8181-476d-b8b5-ee328ddf0bfc -->\n\n**Generally firm, although patterns vary across market segments**\nInternational rice prices have made moderate increases in the past five months, as depicted by the FAO All Rice Price Index (2002–2004=100), rising from a June value of 209 points to 216 points in October. Despite this general firmness, quotations have not followed consistent patterns across the various rice market segments. After a prolonged period of weakness, Japonica prices have <!-- text, from page 0 (l=0.074,t=0.469,r=0.482,b=0.623), with ID 98531fdb-74ff-47f0-81fc-63ce5dc935f4 -->\n\nSummary : This figure presents a multi-series line chart comparing export prices for higher-quality Indica rice in selected countries from October 2015 to October 2017, measured in USD per tonne.\n\nline chart:\n# Title & Axes :\n  • Title: \"Figure 1. Export prices for higher-quality Indica rice in selected countries\"\n  • Y-axis: \"USD per tonne\" (range: 280 to 520, tick marks at 280, 340, 400, 460, 520)\n  • X-axis: Date (monthly intervals from Oct 15 to Oct 17; tick labels: Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17)\n\n# Data Points :\n  • US 2/4% L.G. (purple solid line): \n      – Starts near 500 USD/tonne in Oct 15, declines to ~400 by Oct 16, then rises sharply to ~520 by Oct 17.\n  • Thailand 100% B (orange solid line): \n      – Starts near 380 USD/tonne, fluctuates between 380–460, peaks near 460 in Jun 17, then declines to ~400 by Oct 17.\n  • Viet Nam 5% (blue solid line): \n      – Starts near 350 USD/tonne, fluctuates between 340–400, with a peak near 400 in Jun 17.\n  • Pakistan 5% (green dashed line): \n      – Starts near 300 USD/tonne, rises to ~380 by Jun 16, then fluctuates between 340–400, ending near 360 in Oct 17.\n  • India IR 5% (light blue solid line): \n      – Starts near 340 USD/tonne, remains relatively stable between 340–380, with a small peak near 400 in Jun 17.\n\n# Design Encodings :\n  • US 2/4% L.G.: purple solid line\n  • Thailand 100% B: orange solid line\n  • Viet Nam 5%: blue solid line\n  • Pakistan 5%: green dashed line\n  • India IR 5%: light blue solid line\n  • All series plotted on the same axes; no log-scale, error bars, or confidence bands.\n\n# Distribution & Trends :\n  • US 2/4% L.G. shows a pronounced decline followed by a sharp increase.\n  • Thailand 100% B and Viet Nam 5% both show moderate fluctuations and a peak around mid-2017.\n  • Pakistan 5% starts lower, rises, then stabilises.\n  • India IR 5% remains the most stable, with minor fluctuations.\n\n# Analysis :\n  • US 2/4% L.G. consistently commands the highest price, with a notable dip and subsequent surge.\n  • Thailand 100% B and Viet Nam 5% prices are closely matched, peaking in mid-2017.\n  • Pakistan 5% starts as the lowest but converges with other series by mid-2016.\n  • India IR 5% is the most stable, with the least volatility.\n  • All series show a general upward trend from early 2017 to mid-2017, followed by some divergence. <!-- figure, from page 0 (l=0.078,t=0.631,r=0.494,b=0.918), with ID 75e94e6c-9f95-4c03-a92f-7246b8ec4733 -->\n\nregained momentum, as prospects of a smaller US harvest\nhave amplified the support lent by seasonal tightness and\nthe resumption of trading activities in the Far East. In the\nfragrant market, the strength manifested by Basmati prices\nearlier in the year spread to Thai Hom Mali rice values,\ncausing aromatic prices to reach multi-year highs. <!-- text, from page 0 (l=0.506,t=0.438,r=0.919,b=0.538), with ID 4cc4ec44-1a24-4219-9013-3ccbc3c2d1cf -->\n\nHowever, in the Indica market, price firmness during the first half of the year was followed by considerably weaker patterns. This was especially the case in Asia, where prices fell amid signs that ample exportable availabilities existed to meet reviving demand from African buyers and the <!-- text, from page 0 (l=0.507,t=0.538,r=0.922,b=0.622), with ID 87f7ad0c-b192-4f56-8fca-e67b0556bafa -->\n\nSummary : This figure presents a multi-series line chart comparing export prices (USD per tonne) for aromatic and Japonica rice varieties in selected countries from October 2015 to October 2017.\n\nline chart:\nTitle & Axes :\n  • Title: \"Figure 2. Export prices for Aromatic and Japonica rice in selected countries\".\n  • Y-axis: \"USD per tonne\", with tick marks at 500, 650, 800, 950, 1100, 1250, 1400.\n  • X-axis: Date range from \"Oct 15\" to \"Oct 17\", with tick marks at approximately 6-month intervals (Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17).\n\nData Points :\n  • Pakistan Basmati (solid blue line): \n      – Starts near 650 USD/tonne in Oct 15, fluctuates, rises sharply after Oct 16, peaks above 1250 USD/tonne around Jun 17, then declines to about 1100 USD/tonne by Oct 17.\n  • Thai Fragrant 100% B (solid orange line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, remains flat until early 2017, then rises steadily to peak near 1100 USD/tonne by Oct 17.\n  • India Pusa Basmati (dashed blue line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 800 USD/tonne by Oct 16, then rises sharply, peaking above 1350 USD/tonne around Jun 17, and ends near 1100 USD/tonne by Oct 17.\n  • US 1/4% M.G. (dashed green line): \n      – Starts near 800 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, then gradually rises to about 850 USD/tonne by Oct 17.\n\nDesign Encodings :\n  • Pakistan Basmati: solid blue line.\n  • Thai Fragrant 100% B: solid orange line.\n  • India Pusa Basmati: dashed blue line.\n  • US 1/4% M.G.: dashed green line.\n  • All lines are continuous, no markers; legend is present for series identification.\n\nDistribution & Trends :\n  • Pakistan Basmati and India Pusa Basmati show similar trends: initial decline, then sharp increase peaking mid-2017, followed by a slight decrease.\n  • Thai Fragrant 100% B shows a decline, plateau, then steady increase.\n  • US 1/4% M.G. shows a gradual decline followed by a slow, steady increase.\n\nAnalysis :\n  • All rice varieties experienced a price decline from Oct 15 to Oct 16.\n  • Pakistan Basmati and India Pusa Basmati had the most pronounced price surge from late 2016 to mid-2017, peaking above 1250 and 1350 USD/tonne, respectively.\n  • Thai Fragrant 100% B and US 1/4% M.G. had less dramatic increases, with Thai Fragrant peaking near 1100 USD/tonne and US 1/4% M.G. ending near 850 USD/tonne.\n  • The data suggests a global upward trend in aromatic rice export prices from late 2016 to mid-2017, with some decline or plateauing by Oct 17. <!-- figure, from page 0 (l=0.507,t=0.631,r=0.923,b=0.919), with ID 53016d07-32f9-433d-86f2-b3a1391f4e3c -->\n\n28 <!-- marginalia, from page 0 (l=0.067,t=0.960,r=0.097,b=0.983), with ID 4eb77624-ccfa-4c2f-8a6f-658d11fcf237 -->\n\nFOOD OUTLOOK  \nNOVEMBER 2017 <!-- marginalia, from page 0 (l=0.111,t=0.960,r=0.220,b=0.987), with ID 83f7060d-052d-4f0f-8921-091c3ae25196 -->\n\nMarket assessments <!-- marginalia, from page 0 (l=0.006,t=0.060,r=0.042,b=0.239), with ID 9aa0c892-0c9c-4d4d-b2c1-f9dbef765466 -->\n\nsurge in orders from South Asian countries affected by\npoor weather. In Thailand, the price of benchmark 100%\nB white rice dropped by 12 percent below its June value to\narrive at USD 411 per tonne in October, notwithstanding a\ngeneral strengthening of the Thai baht. Among the major\nrice exporters, only the United States saw long-grain prices\ncontinue their upward trajectory, sustained primarily by\nexpectations of a steep production decline and an upbeat\npace of foreign sales. <!-- text, from page 1 (l=0.074,t=0.071,r=0.488,b=0.222), with ID 5b79e935-cafc-43c8-976a-0de1c424e836 -->\n\nOn an annual basis, these tendencies brought the January–October average of the FAO All Rice Price Index to 204 points, up 4 percent from its value in the corresponding period of 2016. Most of this increase was the result of a 32 percent surge in aromatic quotations, although lower quality Indica values also posted a 3 percent increase. Prices in the other rice market segments remained slightly below their corresponding levels in the previous year. <!-- text, from page 1 (l=0.075,t=0.222,r=0.493,b=0.374), with ID 53815369-7bcc-4de6-b49b-fc9d588a239b -->\n\nPRODUCTION\n\nGrowth prospects undermined by weather setbacks\nSince the previous Food Outlook report, a series of unfavourable climate-related events have affected main paddy crops in the Northern Hemisphere, which have now reached the harvesting stage. This has been the case in Asia, where, unlike 2016, the critical Northern Hemisphere summer months were characterized by mixed growing conditions that inhibited planting expansions. As a result, FAO’s latest forecast of world rice production in 2017 points to a broadly stable output level of 500.8 million tonnes (milled basis). <!-- text, from page 1 (l=0.075,t=0.384,r=0.494,b=0.622), with ID a0e62e6f-eded-4682-b14b-2c604117d063 -->\n\nSummary : This figure presents global paddy (rice) production in million tonnes and the area harvested in million hectares from 2009 to 2017, showing both annual production (bar chart) and area (line chart) trends.\n\nbar and line chart:\n# Title & Axes :\n  • Title: \"Figure 3. Global paddy production and area\".\n  • Left Y-axis: \"million tonnes\" (range: 500 to 780, tick marks at 556, 612, 668, 724, 780).\n  • Right Y-axis: \"million ha\" (range: 130 to 165, tick marks at 137, 144, 151, 158, 165).\n  • X-axis: Years (labels: 2009, 2011, 2013, 2015, 2016 estim., 2017 f'cast).\n\n# Data Points :\n  • Production (bar chart, blue):\n    – 2009: ~668 million tonnes\n    – 2010: ~680 million tonnes\n    – 2011: ~710 million tonnes\n    – 2012: ~720 million tonnes\n    – 2013: ~730 million tonnes\n    – 2014: ~735 million tonnes\n    – 2015: ~735 million tonnes\n    – 2016 (estim.): ~750 million tonnes\n    – 2017 (f'cast): ~760 million tonnes\n  • Area (line chart, orange):\n    – 2009: ~158 million ha\n    – 2010: ~160 million ha\n    – 2011: ~162 million ha\n    – 2012: ~163 million ha\n    – 2013: ~164 million ha\n    – 2014: ~162 million ha\n    – 2015: ~160 million ha\n    – 2016 (estim.): ~161 million ha\n    – 2017 (f'cast): ~161 million ha\n\n# Design Encodings :\n  • Production: Blue vertical bars.\n  • Area: Orange line with slight undulations.\n  • Dual Y-axes: Left for production, right for area.\n  • X-axis: Years, with some years omitted for spacing.\n  • Legend: Blue for \"Production\", orange for \"Area\".\n\n# Distribution & Trends :\n  • Production shows a steady increase from 2009 to 2017.\n  • Area increases from 2009 to 2013, peaks, then slightly declines and stabilizes from 2015 onward.\n\n# Analysis :\n  • Global paddy production has consistently increased over the period, rising from about 668 million tonnes in 2009 to a forecast of about 760 million tonnes in 2017.\n  • The area harvested increased until 2013, peaking at about 164 million ha, then declined slightly and stabilized around 160–161 million ha.\n  • The increase in production outpaces the increase in area, suggesting improvements in yield or efficiency.\n  • No major anomalies; both series show smooth trends with no abrupt changes. <!-- figure, from page 1 (l=0.077,t=0.637,r=0.494,b=0.919), with ID 5eb6ec74-0ec0-4dc6-add4-d60c7ca1adac -->\n\nProduction in Asia is now forecast to fall 550 000 tonnes below the 2016 bumper harvest to 452.5 million tonnes. Within the region, the Republic of Korea, Japan, Nepal and Viet Nam are all set to see output negatively affected by excess rains or cloudy conditions, whereas reductions in the Democratic People’s Republic of Korea and <!-- text, from page 1 (l=0.504,t=0.070,r=0.916,b=0.173), with ID dc741991-39ba-42d1-a5e9-cfe723239e36 -->\n\nSri Lanka would be linked to abnormal dryness. A sequence of floods also dampened the outlook for Bangladesh, likely translating into a third successive season of little or negative production growth. In India, although government incentives kept Kharif crop plantings at above-normal levels, the uneven distribution of the rains caused main-crop acreage to decline by 0.9 percent year-on-year. The monsoon also left behind a mixed water supply situation that could preclude a sizeable increase in secondary crop plantings. As a result, FAO anticipates 2017 output in India to fall 1 percent below the 2016 all-time high to 109.5 million tonnes. In China (Mainland), even though this year’s cut in the government purchasing prices reduced Indica plantings, most of the area contraction is likely to be compensated by yield improvements and a shift away from maize cultivation in favour of still profitable Japonica rice. Thus, the country’s 2017 output is seen little changed year-to-year, at 141.8 million tonnes. Among the countries that have benefitted from more favourable weather, particularly positive results are expected in Indonesia, where the sector continues to draw support from the Government, but also in Thailand, where improved price prospects and ample water supplies are likely to allow another output expansion. Record-breaking crops are also anticipated in Cambodia, Pakistan and the Philippines, with the Islamic Republic of Iran, Iraq, the Lao People’s Democratic Republic, Malaysia, Myanmar and Turkey all set to gather larger crops. <!-- text, from page 1 (l=0.504,t=0.174,r=0.923,b=0.619), with ID 56071bc9-734d-4ca4-918a-3b9393cc818c -->\n\nSummary : This bar chart compares paddy (rice) production in Asia across six country/region categories for the years 2016 and the 2017 forecast, measured in million tonnes.\n\nbar chart:\n# Title & Axes :\n  • Title: \"Figure 4. Paddy production in Asia\"\n  • Y-axis: \"million tonnes\" (range: 0 to 210, tick marks at 0, 35, 70, 105, 140, 175, 210)\n  • X-axis: Categories: China, India, Indonesia, Bangladesh, Viet Nam, Others\n\n# Data Points :\n  • Series: 2016 (green bars), 2017 forecast (blue bars)\n  • China: 2016 ≈ 210, 2017 forecast ≈ 210\n  • India: 2016 ≈ 170, 2017 forecast ≈ 170\n  • Indonesia: 2016 ≈ 75, 2017 forecast ≈ 80\n  • Bangladesh: 2016 ≈ 50, 2017 forecast ≈ 50\n  • Viet Nam: 2016 ≈ 45, 2017 forecast ≈ 45\n  • Others: 2016 ≈ 140, 2017 forecast ≈ 140\n\n# Design Encodings :\n  • 2016 data: green bars\n  • 2017 forecast: blue bars\n  • Side-by-side bar arrangement for each category\n\n# Distribution & Trends :\n  • China and India have the highest paddy production, both far exceeding other categories.\n  • Indonesia, Bangladesh, and Viet Nam have much lower production, with Indonesia slightly higher than the other two.\n  • \"Others\" category is substantial, similar to India.\n  • Minimal change between 2016 and 2017 forecast for all categories except a slight increase for Indonesia.\n\n# Analysis :\n  • Paddy production in Asia is dominated by China and India, each producing over 170 million tonnes.\n  • The \"Others\" category also contributes significantly, matching India's output.\n  • Indonesia shows a small increase in the 2017 forecast compared to 2016, while other categories remain stable.\n  • Bangladesh and Viet Nam have the lowest production among the listed countries.\n  • Overall, the data suggests stable paddy production across Asia from 2016 to 2017, with only minor changes. <!-- figure, from page 1 (l=0.507,t=0.637,r=0.922,b=0.918), with ID 857e8e62-cbc6-4842-9063-825a1ea78ad0 -->\n\nFOOD OUTLOOK  \nNOVEMBER 2017 <!-- marginalia, from page 1 (l=0.782,t=0.960,r=0.891,b=0.987), with ID 627dc4fd-5ac4-44df-9b97-4f1239fef871 -->\n\n29 <!-- marginalia, from page 1 (l=0.901,t=0.960,r=0.930,b=0.983), with ID c4f62d6c-2477-4f07-b5f5-47580e78649b -->\n\nRICE <!-- marginalia, from page 1 (l=0.961,t=0.133,r=0.996,b=0.184), with ID c9c2de40-f96d-4b13-a869-50688a7a7647 -->\n\nTable 1. World rice market at a glance\n<table><thead><tr><th colspan=\"5\">Table 1. World rice market at a glance</th></tr><tr><th></th><th>2015/16</th><th>2016/17 estim.</th><th>2017/18 f'cast</th><th>Change: 2017/18 over 2016/17</th></tr><tr><th colspan=\"4\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\">WORLD BALANCE</td></tr><tr><td>Production</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr><tr><td>Trade ¹</td><td>41.5</td><td>45.0</td><td>45.4</td><td>1.0</td></tr><tr><td>Total utilization</td><td>492.6</td><td>497.8</td><td>503.2</td><td>1.1</td></tr><tr><td>Food</td><td>395.8</td><td>400.9</td><td>406.6</td><td>1.4</td></tr><tr><td>Ending stocks²</td><td>166.5</td><td>168.5</td><td>169.2</td><td>0.4</td></tr><tr><td colspan=\"5\">SUPPLY AND DEMAND INDICATORS</td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>53.6</td><td>53.7</td><td>53.8</td><td>0.2</td></tr><tr><td>LIFDC (kg/yr)</td><td>55.1</td><td>55.1</td><td>55.2</td><td>0.2</td></tr><tr><td>World stock-to-use ratio (%)</td><td>33.4</td><td>33.5</td><td>33.1</td><td></td></tr><tr><td>Major exporters stock-to-disappearance ratio³ (%)</td><td>19.3</td><td>18.5</td><td>16.9</td><td></td></tr><tr><td colspan=\"5\">FAO RICE PRICE INDEX (2002-2004=100)</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>2015</td><td>2016</td><td>2017 Jan-Oct</td><td>Change: Jan-Oct 2017 over Jan-Oct 2016 %</td></tr><tr><td></td><td>211</td><td>194</td><td>204</td><td>4.5</td></tr></tbody></table>\n¹ Calendar year exports (second year shown).\n² May not equal the difference between supply (defined as production plus carryover stocks) due to differences in individual country marketing years.\n³ Major exporters include India, Pakistan, Thailand, the United States and Viet Nam. <!-- table, from page 2 (l=0.073,t=0.067,r=0.494,b=0.510), with ID dbb18f8e-923a-436c-b239-b04dff4b059f -->\n\nTable 2. Rice Production: leading producers *\n<table><thead><tr><th colspan=\"5\">Table 2. Rice Production: leading producers *</th></tr><tr><th></th><th>2015</th><th>2016<br>estim.</th><th>2017<br>f.cast</th><th>Change:<br>2017 over<br>2016</th></tr><tr><th></th><th colspan=\"3\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td>China (Mainland)</td><td>142.6</td><td>141.7</td><td>141.8</td><td>0.0</td></tr><tr><td>India</td><td>104.4</td><td>110.2</td><td>109.5</td><td>-0.6</td></tr><tr><td>Indonesia</td><td>45.8</td><td>45.6</td><td>46.6</td><td>2.1</td></tr><tr><td>Bangladesh</td><td>35.0</td><td>34.7</td><td>34.1</td><td>-1.7</td></tr><tr><td>Viet Nam</td><td>29.3</td><td>28.3</td><td>28.2</td><td>-0.6</td></tr><tr><td>Thailand</td><td>18.2</td><td>21.6</td><td>22.3</td><td>3.2</td></tr><tr><td>Myanmar</td><td>16.5</td><td>17.1</td><td>17.3</td><td>1.2</td></tr><tr><td>Philippines</td><td>11.4</td><td>12.1</td><td>12.6</td><td>3.7</td></tr><tr><td>Brazil</td><td>8.5</td><td>7.2</td><td>8.4</td><td>16.3</td></tr><tr><td>Japan</td><td>7.6</td><td>7.7</td><td>7.6</td><td>-1.8</td></tr><tr><td>Pakistan</td><td>6.8</td><td>6.8</td><td>7.2</td><td>4.9</td></tr><tr><td>United States</td><td>6.1</td><td>7.1</td><td>5.7</td><td>-20.3</td></tr><tr><td>Cambodia</td><td>5.6</td><td>6.0</td><td>6.1</td><td>1.9</td></tr><tr><td>Egypt</td><td>4.1</td><td>4.3</td><td>4.4</td><td>1.3</td></tr><tr><td>Korea Rep. of</td><td>4.3</td><td>4.2</td><td>4.0</td><td>-5.8</td></tr><tr><td>World</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr></tbody></table>\n* Countries listed according to their position in global production (average 2015-2017). <!-- table, from page 2 (l=0.074,t=0.541,r=0.491,b=0.921), with ID 44eef55c-6ddf-49f0-b9c6-a0c92f1a058b -->\n\nAggregate output in Africa is forecast to reach\n20.3 million tonnes in 2017, 1 percent more than the 2016\nall-time high. Most of the region’s growth is predicted to\nconcentrate in West Africa, as generally plentiful rains have\nenabled producers in the subregion to respond to attractive\nprices and government assistance programmes by expanding\nplantings. With the exception of Burkina Faso, Guinea <!-- text, from page 2 (l=0.505,t=0.071,r=0.921,b=0.189), with ID 6e6c3be5-cca8-42d0-a1e0-5aa3776da7d8 -->\n\nBissau and Mauritania, most West African countries are anticipated to end the season with positive results. Particularly strong gains are likely in Ghana, Nigeria, Mali and Senegal. After two successive years of unseasonable dryness, more normal rainfall patterns allowed output to recover in Malawi, <!-- text, from page 2 (l=0.506,t=0.190,r=0.924,b=0.272), with ID 5fa65d24-a530-495c-9d20-2b9e982ea221 -->\n\n**Mozambique** and **Zambia**, while better yields are expected to be behind a small expansion in **Egypt**. The outlook is more downcast elsewhere in the continent. This would be namely the case of **Madagascar**, where production is seen falling to a 13-year low of 2.2 million tonnes as a result of severe dryness and damages caused by cyclone Enawo. Crops in the **United Republic of Tanzania** were similarly marred by erratic rains early in the season, fueling expectations of output falling to 2.0 million tonnes, 10 percent short of heights attained in 2016. <!-- text, from page 2 (l=0.506,t=0.272,r=0.924,b=0.438), with ID 6941eb73-d668-4003-9e30-4e57a5d2c26a -->\n\nIn *Latin America and the Caribbean*, 2017 production is predicted to reach a record level of 19.2 million tonnes, 7 percent more than the 2016 level. In South America, where most countries have already concluded the season, generally favourable growing conditions boosted yields, more than offsetting area cuts instigated by tight profit margins. In **Brazil**, production rebounded by 16 percent to 8.4 million tonnes. Output also expanded in **Colombia**, <!-- text, from page 2 (l=0.506,t=0.438,r=0.917,b=0.571), with ID a0babf1e-7b7b-4cde-b064-2f02ef059d13 -->\n\nGuyana and Uruguay, more than compensating for reductions in Argentina, Chile, Ecuador and Peru. The outlook is also positive for countries located in Central American and the Caribbean, especially for Haiti, Mexico and the Dominican Republic, even if an intense Atlantic hurricane season has caused crop damages in several countries in the subregion. <!-- text, from page 2 (l=0.506,t=0.572,r=0.915,b=0.687), with ID caef4976-b29c-4fcf-84f9-53c034569932 -->\n\nIn **Australia**, notwithstanding some initial setbacks associated with untimely rains, production staged a three-fold recovery to 543 000 tonnes, as ample water supplies and attractive producer margins permitted plantings to rebound. By contrast, in the **United States** the 2017 season is likely to end with a 20 percent reduction in output to total 5.7 million tonnes, as competition with other crops caused plantings to contract sharply and extensive flooding problems led to additional area losses. Growth prospects for the **EU** and the **Russian Federation** were similarly dampened by area cuts in response to unattractive prices, although yield improvements may help stabilize the 2017 output in the EU at around 1.8 million tonnes. <!-- text, from page 2 (l=0.507,t=0.688,r=0.925,b=0.905), with ID eab3266f-77e8-4362-8969-964c15e6b4af -->\n\n30 <!-- marginalia, from page 2 (l=0.068,t=0.960,r=0.097,b=0.983), with ID bf051adf-f19c-4795-b267-4f9e12e375fd -->\n\nFOOD OUTLOOK  \nNOVEMBER 2017 <!-- text, from page 2 (l=0.112,t=0.959,r=0.220,b=0.988), with ID 637642c2-3a74-418b-9bf1-31566a4eff30 -->\n\nMarket assessments <!-- marginalia, from page 2 (l=0.005,t=0.058,r=0.043,b=0.242), with ID b2f58092-500d-46a4-a158-ecb9e1a8e616 -->",
-        "extracted_schema": null,
-        "extraction_metadata": null,
-        "chunks": [
-            {
-                "text": "RICE",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.4403889775276184,
-                            "t": 0.06757548451423645,
-                            "r": 0.5601940751075745,
-                            "b": 0.10778884589672089
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "18abc756-ed90-428c-b813-a8c9b332b8b9",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Summary : This map displays the major rice exporting and importing countries worldwide, using color coding to distinguish between exporters and importers.\n\nmap:\nScope & Reference :\n  • World map with a Robinson projection.\n  • All continents are visible; latitude and longitude grid lines are present.\n  • No explicit scale bar or north arrow, but standard map orientation (north up).\n\nKeys & Annotations :\n  • Title: \"Major Rice Exporters and Importers\".\n  • Legend at the bottom center:\n    – Yellow: Major Exporters\n    – Orange: Major Importers\n  • No country names or additional annotations on the map itself.\n\nOrdering :\n  • Countries are color-coded:\n    – Major Exporters (yellow): United States, Brazil, India, Thailand, Vietnam.\n    – Major Importers (orange): China, Indonesia, Bangladesh, Saudi Arabia, Iran, Iraq, Nigeria, South Africa, several European countries, and others.\n  • Most other countries are left in the default map color (blue), indicating they are neither major exporters nor importers.\n\nAnalysis :\n  • Major rice exporters are concentrated in Asia (India, Thailand, Vietnam), the Americas (United States, Brazil), and are relatively few in number.\n  • Major importers are more widely distributed, including large parts of Asia (China, Indonesia, Bangladesh), the Middle East, Africa, and Europe.\n  • The map visually emphasizes the global trade flow of rice, with production concentrated in a few countries and consumption/import spread across many regions.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.2062860131263733,
-                            "t": 0.1533387452363968,
-                            "r": 0.7818362712860107,
-                            "b": 0.38246768712997437
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "figure",
-                "chunk_id": "3fe9a839-f40d-404b-a73c-3335d056ab1f",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "PRICES",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07563652098178864,
-                            "t": 0.43364807963371277,
-                            "r": 0.15075868368148804,
-                            "b": 0.45515117049217224
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "7c8ba706-8181-476d-b8b5-ee328ddf0bfc",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "**Generally firm, although patterns vary across market segments**\nInternational rice prices have made moderate increases in the past five months, as depicted by the FAO All Rice Price Index (2002–2004=100), rising from a June value of 209 points to 216 points in October. Despite this general firmness, quotations have not followed consistent patterns across the various rice market segments. After a prolonged period of weakness, Japonica prices have",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07449036836624146,
-                            "t": 0.4687580466270447,
-                            "r": 0.4815250039100647,
-                            "b": 0.6225761771202087
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "98531fdb-74ff-47f0-81fc-63ce5dc935f4",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Summary : This figure presents a multi-series line chart comparing export prices for higher-quality Indica rice in selected countries from October 2015 to October 2017, measured in USD per tonne.\n\nline chart:\n# Title & Axes :\n  • Title: \"Figure 1. Export prices for higher-quality Indica rice in selected countries\"\n  • Y-axis: \"USD per tonne\" (range: 280 to 520, tick marks at 280, 340, 400, 460, 520)\n  • X-axis: Date (monthly intervals from Oct 15 to Oct 17; tick labels: Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17)\n\n# Data Points :\n  • US 2/4% L.G. (purple solid line): \n      – Starts near 500 USD/tonne in Oct 15, declines to ~400 by Oct 16, then rises sharply to ~520 by Oct 17.\n  • Thailand 100% B (orange solid line): \n      – Starts near 380 USD/tonne, fluctuates between 380–460, peaks near 460 in Jun 17, then declines to ~400 by Oct 17.\n  • Viet Nam 5% (blue solid line): \n      – Starts near 350 USD/tonne, fluctuates between 340–400, with a peak near 400 in Jun 17.\n  • Pakistan 5% (green dashed line): \n      – Starts near 300 USD/tonne, rises to ~380 by Jun 16, then fluctuates between 340–400, ending near 360 in Oct 17.\n  • India IR 5% (light blue solid line): \n      – Starts near 340 USD/tonne, remains relatively stable between 340–380, with a small peak near 400 in Jun 17.\n\n# Design Encodings :\n  • US 2/4% L.G.: purple solid line\n  • Thailand 100% B: orange solid line\n  • Viet Nam 5%: blue solid line\n  • Pakistan 5%: green dashed line\n  • India IR 5%: light blue solid line\n  • All series plotted on the same axes; no log-scale, error bars, or confidence bands.\n\n# Distribution & Trends :\n  • US 2/4% L.G. shows a pronounced decline followed by a sharp increase.\n  • Thailand 100% B and Viet Nam 5% both show moderate fluctuations and a peak around mid-2017.\n  • Pakistan 5% starts lower, rises, then stabilises.\n  • India IR 5% remains the most stable, with minor fluctuations.\n\n# Analysis :\n  • US 2/4% L.G. consistently commands the highest price, with a notable dip and subsequent surge.\n  • Thailand 100% B and Viet Nam 5% prices are closely matched, peaking in mid-2017.\n  • Pakistan 5% starts as the lowest but converges with other series by mid-2016.\n  • India IR 5% is the most stable, with the least volatility.\n  • All series show a general upward trend from early 2017 to mid-2017, followed by some divergence.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07777734100818634,
-                            "t": 0.630532443523407,
-                            "r": 0.49360179901123047,
-                            "b": 0.9180460572242737
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "figure",
-                "chunk_id": "75e94e6c-9f95-4c03-a92f-7246b8ec4733",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "regained momentum, as prospects of a smaller US harvest\nhave amplified the support lent by seasonal tightness and\nthe resumption of trading activities in the Far East. In the\nfragrant market, the strength manifested by Basmati prices\nearlier in the year spread to Thai Hom Mali rice values,\ncausing aromatic prices to reach multi-year highs.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5056589841842651,
-                            "t": 0.4383692443370819,
-                            "r": 0.9185823202133179,
-                            "b": 0.538140594959259
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "4cc4ec44-1a24-4219-9013-3ccbc3c2d1cf",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "However, in the Indica market, price firmness during the first half of the year was followed by considerably weaker patterns. This was especially the case in Asia, where prices fell amid signs that ample exportable availabilities existed to meet reviving demand from African buyers and the",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5068534016609192,
-                            "t": 0.5382018089294434,
-                            "r": 0.922422468662262,
-                            "b": 0.621809720993042
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "87f7ad0c-b192-4f56-8fca-e67b0556bafa",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Summary : This figure presents a multi-series line chart comparing export prices (USD per tonne) for aromatic and Japonica rice varieties in selected countries from October 2015 to October 2017.\n\nline chart:\nTitle & Axes :\n  • Title: \"Figure 2. Export prices for Aromatic and Japonica rice in selected countries\".\n  • Y-axis: \"USD per tonne\", with tick marks at 500, 650, 800, 950, 1100, 1250, 1400.\n  • X-axis: Date range from \"Oct 15\" to \"Oct 17\", with tick marks at approximately 6-month intervals (Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17).\n\nData Points :\n  • Pakistan Basmati (solid blue line): \n      – Starts near 650 USD/tonne in Oct 15, fluctuates, rises sharply after Oct 16, peaks above 1250 USD/tonne around Jun 17, then declines to about 1100 USD/tonne by Oct 17.\n  • Thai Fragrant 100% B (solid orange line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, remains flat until early 2017, then rises steadily to peak near 1100 USD/tonne by Oct 17.\n  • India Pusa Basmati (dashed blue line): \n      – Starts near 950 USD/tonne in Oct 15, declines to about 800 USD/tonne by Oct 16, then rises sharply, peaking above 1350 USD/tonne around Jun 17, and ends near 1100 USD/tonne by Oct 17.\n  • US 1/4% M.G. (dashed green line): \n      – Starts near 800 USD/tonne in Oct 15, declines to about 650 USD/tonne by Oct 16, then gradually rises to about 850 USD/tonne by Oct 17.\n\nDesign Encodings :\n  • Pakistan Basmati: solid blue line.\n  • Thai Fragrant 100% B: solid orange line.\n  • India Pusa Basmati: dashed blue line.\n  • US 1/4% M.G.: dashed green line.\n  • All lines are continuous, no markers; legend is present for series identification.\n\nDistribution & Trends :\n  • Pakistan Basmati and India Pusa Basmati show similar trends: initial decline, then sharp increase peaking mid-2017, followed by a slight decrease.\n  • Thai Fragrant 100% B shows a decline, plateau, then steady increase.\n  • US 1/4% M.G. shows a gradual decline followed by a slow, steady increase.\n\nAnalysis :\n  • All rice varieties experienced a price decline from Oct 15 to Oct 16.\n  • Pakistan Basmati and India Pusa Basmati had the most pronounced price surge from late 2016 to mid-2017, peaking above 1250 and 1350 USD/tonne, respectively.\n  • Thai Fragrant 100% B and US 1/4% M.G. had less dramatic increases, with Thai Fragrant peaking near 1100 USD/tonne and US 1/4% M.G. ending near 850 USD/tonne.\n  • The data suggests a global upward trend in aromatic rice export prices from late 2016 to mid-2017, with some decline or plateauing by Oct 17.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5074678659439087,
-                            "t": 0.630500853061676,
-                            "r": 0.9229432344436646,
-                            "b": 0.9191201329231262
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "figure",
-                "chunk_id": "53016d07-32f9-433d-86f2-b3a1391f4e3c",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "28",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.06697598844766617,
-                            "t": 0.9601237177848816,
-                            "r": 0.0967988595366478,
-                            "b": 0.9833747744560242
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "marginalia",
-                "chunk_id": "4eb77624-ccfa-4c2f-8a6f-658d11fcf237",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "FOOD OUTLOOK  \nNOVEMBER 2017",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.11069446802139282,
-                            "t": 0.9599356651306152,
-                            "r": 0.22000598907470703,
-                            "b": 0.9874470233917236
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "marginalia",
-                "chunk_id": "83f7060d-052d-4f0f-8921-091c3ae25196",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Market assessments",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.005617775022983551,
-                            "t": 0.05971390753984451,
-                            "r": 0.04164856672286987,
-                            "b": 0.23935994505882263
-                        },
-                        "page": 0
-                    }
-                ],
-                "chunk_type": "marginalia",
-                "chunk_id": "9aa0c892-0c9c-4d4d-b2c1-f9dbef765466",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "surge in orders from South Asian countries affected by\npoor weather. In Thailand, the price of benchmark 100%\nB white rice dropped by 12 percent below its June value to\narrive at USD 411 per tonne in October, notwithstanding a\ngeneral strengthening of the Thai baht. Among the major\nrice exporters, only the United States saw long-grain prices\ncontinue their upward trajectory, sustained primarily by\nexpectations of a steep production decline and an upbeat\npace of foreign sales.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07364977896213531,
-                            "t": 0.0706397071480751,
-                            "r": 0.4877411127090454,
-                            "b": 0.22198182344436646
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "5b79e935-cafc-43c8-976a-0de1c424e836",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "On an annual basis, these tendencies brought the January–October average of the FAO All Rice Price Index to 204 points, up 4 percent from its value in the corresponding period of 2016. Most of this increase was the result of a 32 percent surge in aromatic quotations, although lower quality Indica values also posted a 3 percent increase. Prices in the other rice market segments remained slightly below their corresponding levels in the previous year.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07495979964733124,
-                            "t": 0.2222205400466919,
-                            "r": 0.4929237961769104,
-                            "b": 0.37437957525253296
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "53815369-7bcc-4de6-b49b-fc9d588a239b",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "PRODUCTION\n\nGrowth prospects undermined by weather setbacks\nSince the previous Food Outlook report, a series of unfavourable climate-related events have affected main paddy crops in the Northern Hemisphere, which have now reached the harvesting stage. This has been the case in Asia, where, unlike 2016, the critical Northern Hemisphere summer months were characterized by mixed growing conditions that inhibited planting expansions. As a result, FAO’s latest forecast of world rice production in 2017 points to a broadly stable output level of 500.8 million tonnes (milled basis).",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07467450201511383,
-                            "t": 0.3840208947658539,
-                            "r": 0.4939197301864624,
-                            "b": 0.6223949193954468
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "a0e62e6f-eded-4682-b14b-2c604117d063",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Summary : This figure presents global paddy (rice) production in million tonnes and the area harvested in million hectares from 2009 to 2017, showing both annual production (bar chart) and area (line chart) trends.\n\nbar and line chart:\n# Title & Axes :\n  • Title: \"Figure 3. Global paddy production and area\".\n  • Left Y-axis: \"million tonnes\" (range: 500 to 780, tick marks at 556, 612, 668, 724, 780).\n  • Right Y-axis: \"million ha\" (range: 130 to 165, tick marks at 137, 144, 151, 158, 165).\n  • X-axis: Years (labels: 2009, 2011, 2013, 2015, 2016 estim., 2017 f'cast).\n\n# Data Points :\n  • Production (bar chart, blue):\n    – 2009: ~668 million tonnes\n    – 2010: ~680 million tonnes\n    – 2011: ~710 million tonnes\n    – 2012: ~720 million tonnes\n    – 2013: ~730 million tonnes\n    – 2014: ~735 million tonnes\n    – 2015: ~735 million tonnes\n    – 2016 (estim.): ~750 million tonnes\n    – 2017 (f'cast): ~760 million tonnes\n  • Area (line chart, orange):\n    – 2009: ~158 million ha\n    – 2010: ~160 million ha\n    – 2011: ~162 million ha\n    – 2012: ~163 million ha\n    – 2013: ~164 million ha\n    – 2014: ~162 million ha\n    – 2015: ~160 million ha\n    – 2016 (estim.): ~161 million ha\n    – 2017 (f'cast): ~161 million ha\n\n# Design Encodings :\n  • Production: Blue vertical bars.\n  • Area: Orange line with slight undulations.\n  • Dual Y-axes: Left for production, right for area.\n  • X-axis: Years, with some years omitted for spacing.\n  • Legend: Blue for \"Production\", orange for \"Area\".\n\n# Distribution & Trends :\n  • Production shows a steady increase from 2009 to 2017.\n  • Area increases from 2009 to 2013, peaks, then slightly declines and stabilizes from 2015 onward.\n\n# Analysis :\n  • Global paddy production has consistently increased over the period, rising from about 668 million tonnes in 2009 to a forecast of about 760 million tonnes in 2017.\n  • The area harvested increased until 2013, peaking at about 164 million ha, then declined slightly and stabilized around 160–161 million ha.\n  • The increase in production outpaces the increase in area, suggesting improvements in yield or efficiency.\n  • No major anomalies; both series show smooth trends with no abrupt changes.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07721063494682312,
-                            "t": 0.6367580890655518,
-                            "r": 0.4935968816280365,
-                            "b": 0.9186848402023315
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "figure",
-                "chunk_id": "5eb6ec74-0ec0-4dc6-add4-d60c7ca1adac",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Production in Asia is now forecast to fall 550 000 tonnes below the 2016 bumper harvest to 452.5 million tonnes. Within the region, the Republic of Korea, Japan, Nepal and Viet Nam are all set to see output negatively affected by excess rains or cloudy conditions, whereas reductions in the Democratic People’s Republic of Korea and",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5035964250564575,
-                            "t": 0.07017338275909424,
-                            "r": 0.9160968065261841,
-                            "b": 0.1727745682001114
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "dc741991-39ba-42d1-a5e9-cfe723239e36",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Sri Lanka would be linked to abnormal dryness. A sequence of floods also dampened the outlook for Bangladesh, likely translating into a third successive season of little or negative production growth. In India, although government incentives kept Kharif crop plantings at above-normal levels, the uneven distribution of the rains caused main-crop acreage to decline by 0.9 percent year-on-year. The monsoon also left behind a mixed water supply situation that could preclude a sizeable increase in secondary crop plantings. As a result, FAO anticipates 2017 output in India to fall 1 percent below the 2016 all-time high to 109.5 million tonnes. In China (Mainland), even though this year’s cut in the government purchasing prices reduced Indica plantings, most of the area contraction is likely to be compensated by yield improvements and a shift away from maize cultivation in favour of still profitable Japonica rice. Thus, the country’s 2017 output is seen little changed year-to-year, at 141.8 million tonnes. Among the countries that have benefitted from more favourable weather, particularly positive results are expected in Indonesia, where the sector continues to draw support from the Government, but also in Thailand, where improved price prospects and ample water supplies are likely to allow another output expansion. Record-breaking crops are also anticipated in Cambodia, Pakistan and the Philippines, with the Islamic Republic of Iran, Iraq, the Lao People’s Democratic Republic, Malaysia, Myanmar and Turkey all set to gather larger crops.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5042782425880432,
-                            "t": 0.17352356016635895,
-                            "r": 0.9234561324119568,
-                            "b": 0.6194344758987427
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "56071bc9-734d-4ca4-918a-3b9393cc818c",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Summary : This bar chart compares paddy (rice) production in Asia across six country/region categories for the years 2016 and the 2017 forecast, measured in million tonnes.\n\nbar chart:\n# Title & Axes :\n  • Title: \"Figure 4. Paddy production in Asia\"\n  • Y-axis: \"million tonnes\" (range: 0 to 210, tick marks at 0, 35, 70, 105, 140, 175, 210)\n  • X-axis: Categories: China, India, Indonesia, Bangladesh, Viet Nam, Others\n\n# Data Points :\n  • Series: 2016 (green bars), 2017 forecast (blue bars)\n  • China: 2016 ≈ 210, 2017 forecast ≈ 210\n  • India: 2016 ≈ 170, 2017 forecast ≈ 170\n  • Indonesia: 2016 ≈ 75, 2017 forecast ≈ 80\n  • Bangladesh: 2016 ≈ 50, 2017 forecast ≈ 50\n  • Viet Nam: 2016 ≈ 45, 2017 forecast ≈ 45\n  • Others: 2016 ≈ 140, 2017 forecast ≈ 140\n\n# Design Encodings :\n  • 2016 data: green bars\n  • 2017 forecast: blue bars\n  • Side-by-side bar arrangement for each category\n\n# Distribution & Trends :\n  • China and India have the highest paddy production, both far exceeding other categories.\n  • Indonesia, Bangladesh, and Viet Nam have much lower production, with Indonesia slightly higher than the other two.\n  • \"Others\" category is substantial, similar to India.\n  • Minimal change between 2016 and 2017 forecast for all categories except a slight increase for Indonesia.\n\n# Analysis :\n  • Paddy production in Asia is dominated by China and India, each producing over 170 million tonnes.\n  • The \"Others\" category also contributes significantly, matching India's output.\n  • Indonesia shows a small increase in the 2017 forecast compared to 2016, while other categories remain stable.\n  • Bangladesh and Viet Nam have the lowest production among the listed countries.\n  • Overall, the data suggests stable paddy production across Asia from 2016 to 2017, with only minor changes.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5065310001373291,
-                            "t": 0.6370900869369507,
-                            "r": 0.922210693359375,
-                            "b": 0.9177464246749878
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "figure",
-                "chunk_id": "857e8e62-cbc6-4842-9063-825a1ea78ad0",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "FOOD OUTLOOK  \nNOVEMBER 2017",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.7822579145431519,
-                            "t": 0.9596671462059021,
-                            "r": 0.8911412954330444,
-                            "b": 0.9866921305656433
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "marginalia",
-                "chunk_id": "627dc4fd-5ac4-44df-9b97-4f1239fef871",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "29",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.9013041257858276,
-                            "t": 0.9604241847991943,
-                            "r": 0.9303048849105835,
-                            "b": 0.9826452732086182
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "marginalia",
-                "chunk_id": "c4f62d6c-2477-4f07-b5f5-47580e78649b",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "RICE",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.9610653519630432,
-                            "t": 0.13319721817970276,
-                            "r": 0.9960147738456726,
-                            "b": 0.1836772859096527
-                        },
-                        "page": 1
-                    }
-                ],
-                "chunk_type": "marginalia",
-                "chunk_id": "c9c2de40-f96d-4b13-a869-50688a7a7647",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Table 1. World rice market at a glance\n<table><thead><tr><th colspan=\"5\">Table 1. World rice market at a glance</th></tr><tr><th></th><th>2015/16</th><th>2016/17 estim.</th><th>2017/18 f'cast</th><th>Change: 2017/18 over 2016/17</th></tr><tr><th colspan=\"4\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td colspan=\"5\">WORLD BALANCE</td></tr><tr><td>Production</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr><tr><td>Trade ¹</td><td>41.5</td><td>45.0</td><td>45.4</td><td>1.0</td></tr><tr><td>Total utilization</td><td>492.6</td><td>497.8</td><td>503.2</td><td>1.1</td></tr><tr><td>Food</td><td>395.8</td><td>400.9</td><td>406.6</td><td>1.4</td></tr><tr><td>Ending stocks²</td><td>166.5</td><td>168.5</td><td>169.2</td><td>0.4</td></tr><tr><td colspan=\"5\">SUPPLY AND DEMAND INDICATORS</td></tr><tr><td>Per caput food consumption:</td><td></td><td></td><td></td><td></td></tr><tr><td>World (kg/yr)</td><td>53.6</td><td>53.7</td><td>53.8</td><td>0.2</td></tr><tr><td>LIFDC (kg/yr)</td><td>55.1</td><td>55.1</td><td>55.2</td><td>0.2</td></tr><tr><td>World stock-to-use ratio (%)</td><td>33.4</td><td>33.5</td><td>33.1</td><td></td></tr><tr><td>Major exporters stock-to-disappearance ratio³ (%)</td><td>19.3</td><td>18.5</td><td>16.9</td><td></td></tr><tr><td colspan=\"5\">FAO RICE PRICE INDEX (2002-2004=100)</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>2015</td><td>2016</td><td>2017 Jan-Oct</td><td>Change: Jan-Oct 2017 over Jan-Oct 2016 %</td></tr><tr><td></td><td>211</td><td>194</td><td>204</td><td>4.5</td></tr></tbody></table>\n¹ Calendar year exports (second year shown).\n² May not equal the difference between supply (defined as production plus carryover stocks) due to differences in individual country marketing years.\n³ Major exporters include India, Pakistan, Thailand, the United States and Viet Nam.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07320858538150787,
-                            "t": 0.06704464554786682,
-                            "r": 0.49354398250579834,
-                            "b": 0.509925365447998
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "table",
-                "chunk_id": "dbb18f8e-923a-436c-b239-b04dff4b059f",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Table 2. Rice Production: leading producers *\n<table><thead><tr><th colspan=\"5\">Table 2. Rice Production: leading producers *</th></tr><tr><th></th><th>2015</th><th>2016<br>estim.</th><th>2017<br>f.cast</th><th>Change:<br>2017 over<br>2016</th></tr><tr><th></th><th colspan=\"3\">million tonnes, milled equivalent</th><th>%</th></tr></thead><tbody><tr><td>China (Mainland)</td><td>142.6</td><td>141.7</td><td>141.8</td><td>0.0</td></tr><tr><td>India</td><td>104.4</td><td>110.2</td><td>109.5</td><td>-0.6</td></tr><tr><td>Indonesia</td><td>45.8</td><td>45.6</td><td>46.6</td><td>2.1</td></tr><tr><td>Bangladesh</td><td>35.0</td><td>34.7</td><td>34.1</td><td>-1.7</td></tr><tr><td>Viet Nam</td><td>29.3</td><td>28.3</td><td>28.2</td><td>-0.6</td></tr><tr><td>Thailand</td><td>18.2</td><td>21.6</td><td>22.3</td><td>3.2</td></tr><tr><td>Myanmar</td><td>16.5</td><td>17.1</td><td>17.3</td><td>1.2</td></tr><tr><td>Philippines</td><td>11.4</td><td>12.1</td><td>12.6</td><td>3.7</td></tr><tr><td>Brazil</td><td>8.5</td><td>7.2</td><td>8.4</td><td>16.3</td></tr><tr><td>Japan</td><td>7.6</td><td>7.7</td><td>7.6</td><td>-1.8</td></tr><tr><td>Pakistan</td><td>6.8</td><td>6.8</td><td>7.2</td><td>4.9</td></tr><tr><td>United States</td><td>6.1</td><td>7.1</td><td>5.7</td><td>-20.3</td></tr><tr><td>Cambodia</td><td>5.6</td><td>6.0</td><td>6.1</td><td>1.9</td></tr><tr><td>Egypt</td><td>4.1</td><td>4.3</td><td>4.4</td><td>1.3</td></tr><tr><td>Korea Rep. of</td><td>4.3</td><td>4.2</td><td>4.0</td><td>-5.8</td></tr><tr><td>World</td><td>490.9</td><td>501.0</td><td>500.8</td><td>0.0</td></tr></tbody></table>\n* Countries listed according to their position in global production (average 2015-2017).",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07439446449279785,
-                            "t": 0.540828287601471,
-                            "r": 0.4909403324127197,
-                            "b": 0.9206538796424866
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "table",
-                "chunk_id": "44eef55c-6ddf-49f0-b9c6-a0c92f1a058b",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Aggregate output in Africa is forecast to reach\n20.3 million tonnes in 2017, 1 percent more than the 2016\nall-time high. Most of the region’s growth is predicted to\nconcentrate in West Africa, as generally plentiful rains have\nenabled producers in the subregion to respond to attractive\nprices and government assistance programmes by expanding\nplantings. With the exception of Burkina Faso, Guinea",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5052148103713989,
-                            "t": 0.07065964490175247,
-                            "r": 0.920814037322998,
-                            "b": 0.1893152892589569
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "6e6c3be5-cca8-42d0-a1e0-5aa3776da7d8",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Bissau and Mauritania, most West African countries are anticipated to end the season with positive results. Particularly strong gains are likely in Ghana, Nigeria, Mali and Senegal. After two successive years of unseasonable dryness, more normal rainfall patterns allowed output to recover in Malawi,",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5055158734321594,
-                            "t": 0.18961825966835022,
-                            "r": 0.924105703830719,
-                            "b": 0.2717425525188446
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "5fa65d24-a530-495c-9d20-2b9e982ea221",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "**Mozambique** and **Zambia**, while better yields are expected to be behind a small expansion in **Egypt**. The outlook is more downcast elsewhere in the continent. This would be namely the case of **Madagascar**, where production is seen falling to a 13-year low of 2.2 million tonnes as a result of severe dryness and damages caused by cyclone Enawo. Crops in the **United Republic of Tanzania** were similarly marred by erratic rains early in the season, fueling expectations of output falling to 2.0 million tonnes, 10 percent short of heights attained in 2016.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5057817697525024,
-                            "t": 0.27236923575401306,
-                            "r": 0.9240565299987793,
-                            "b": 0.43775680661201477
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "6941eb73-d668-4003-9e30-4e57a5d2c26a",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "In *Latin America and the Caribbean*, 2017 production is predicted to reach a record level of 19.2 million tonnes, 7 percent more than the 2016 level. In South America, where most countries have already concluded the season, generally favourable growing conditions boosted yields, more than offsetting area cuts instigated by tight profit margins. In **Brazil**, production rebounded by 16 percent to 8.4 million tonnes. Output also expanded in **Colombia**,",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.50583815574646,
-                            "t": 0.4384894073009491,
-                            "r": 0.9167824983596802,
-                            "b": 0.5713973045349121
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "a0babf1e-7b7b-4cde-b064-2f02ef059d13",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Guyana and Uruguay, more than compensating for reductions in Argentina, Chile, Ecuador and Peru. The outlook is also positive for countries located in Central American and the Caribbean, especially for Haiti, Mexico and the Dominican Republic, even if an intense Atlantic hurricane season has caused crop damages in several countries in the subregion.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5059596300125122,
-                            "t": 0.5716571807861328,
-                            "r": 0.9150753021240234,
-                            "b": 0.6870918273925781
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "caef4976-b29c-4fcf-84f9-53c034569932",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "In **Australia**, notwithstanding some initial setbacks associated with untimely rains, production staged a three-fold recovery to 543 000 tonnes, as ample water supplies and attractive producer margins permitted plantings to rebound. By contrast, in the **United States** the 2017 season is likely to end with a 20 percent reduction in output to total 5.7 million tonnes, as competition with other crops caused plantings to contract sharply and extensive flooding problems led to additional area losses. Growth prospects for the **EU** and the **Russian Federation** were similarly dampened by area cuts in response to unattractive prices, although yield improvements may help stabilize the 2017 output in the EU at around 1.8 million tonnes.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5068607330322266,
-                            "t": 0.6878734827041626,
-                            "r": 0.925129771232605,
-                            "b": 0.9053202867507935
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "eab3266f-77e8-4362-8969-964c15e6b4af",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "30",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.06768780946731567,
-                            "t": 0.959835410118103,
-                            "r": 0.09655481576919556,
-                            "b": 0.9834755659103394
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "marginalia",
-                "chunk_id": "bf051adf-f19c-4795-b267-4f9e12e375fd",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "FOOD OUTLOOK  \nNOVEMBER 2017",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.11219009011983871,
-                            "t": 0.9594470262527466,
-                            "r": 0.21988442540168762,
-                            "b": 0.987549901008606
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "text",
-                "chunk_id": "637642c2-3a74-418b-9bf1-31566a4eff30",
-                "rotation_angle": 0.0
-            },
-            {
-                "text": "Market assessments",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.005079088732600212,
-                            "t": 0.05844644457101822,
-                            "r": 0.04289623349905014,
-                            "b": 0.24232512712478638
-                        },
-                        "page": 2
-                    }
-                ],
-                "chunk_type": "marginalia",
-                "chunk_id": "b2f58092-500d-46a4-a158-ecb9e1a8e616",
-                "rotation_angle": 0.0
+    "markdown": "<a id='2fd7c463-3457-4b87-b3ed-c8581a247f9b'></a>\n\nRICE\n\n<a id='8e30b96d-8fc9-4903-80c4-31ca5c6b02ce'></a>\n\n<::World map showing Major Rice Exporters and Importers.\n\nMajor Exporters (highlighted in yellow) include: United States, Brazil, Argentina, Uruguay, Paraguay, India, Thailand, Vietnam, and Pakistan.\n\nMajor Importers (highlighted in orange) include: most of Western and Central Europe (European Union countries), China, Japan, South Korea, Indonesia, Malaysia, Philippines, Saudi Arabia, Iran, Iraq, Turkey, Nigeria, Ivory Coast, and South Africa.\n: map::>\n\n<a id='b7927f8f-a560-4a85-a388-6d8aa10ede19'></a>\n\n# PRICES\n\n## Generally firm, although patterns vary across market segments\n\nInternational rice prices have made moderate increases in the past five months, as depicted by the FAO All Rice Price Index (2002-2004=100), rising from a June value of 209 points to 216 points in October. Despite this general firmness, quotations have not followed consistent patterns across the various rice market segments. After a prolonged period of weakness, Japonica prices have\n\n<a id='3265a224-5bca-44dc-a755-cae7dad6a6d1'></a>\n\n<::Figure 1. Export prices for higher-quality Indica rice in selected countries\n: chart\n  - Y-axis: USD per tonne, ranging from 280 to 520.\n  - X-axis: Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17.\n  - Legend:\n    - US 2/4% L.G.\n    - Thailand 100% B\n    - Viet Nam 5%\n    - Pakistan 5%\n    - India IR 5%::>\n\n<a id='969b7a29-ece1-48b3-a9be-07053c40e1e3'></a>\n\nregained momentum, as prospects of a smaller US harvest\nhave amplified the support lent by seasonal tightness and\nthe resumption of trading activities in the Far East. In the\nfragrant market, the strength manifested by Basmati prices\nearlier in the year spread to Thai Hom Mali rice values,\ncausing aromatic prices to reach multi-year highs.\n\n<a id='453fe53b-abf4-4ab7-87bb-6b0282b490c8'></a>\n\nHowever, in the Indica market, price firmness during the\nfirst half of the year was followed by considerably weaker\npatterns. This was especially the case in Asia, where prices\nfell amid signs that ample exportable availabilities existed\nto meet reviving demand from African buyers and the\n\n<a id='8c5fcef7-b80c-4437-bf7b-adf8d6579825'></a>\n\nFigure 2. Export prices for Aromatic and Japonica rice in selected countries\n<::chart: Line chart showing export prices in USD per tonne over time from October 2015 to October 2017 for four types of rice.\n\nY-axis: USD per tonne, with values ranging from 500 to 1400.\nX-axis: Time, with labels Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17.\n\nLegend:\n- Pakistan Basmati (solid blue line)\n- Thai Fragrant 100% B (solid orange line)\n- India Pusa Basmati (dashed blue line)\n- US 1/4% M.G. (dashed green line)\n\nTrends:\n- Pakistan Basmati prices generally increased from around 650 USD/tonne in Oct 15 to over 1100 USD/tonne by Oct 17, with a peak around Jun 17.\n- Thai Fragrant 100% B prices fluctuated, starting around 800 USD/tonne in Oct 15, dipping below 650 USD/tonne in late 2016, and then rising to around 950 USD/tonne by Oct 17.\n- India Pusa Basmati prices started around 950 USD/tonne in Oct 15, dipped to around 800 USD/tonne in early 2016, then rose significantly to a peak near 1300 USD/tonne in mid-2017, before slightly decreasing.\n- US 1/4% M.G. prices generally decreased from around 800 USD/tonne in Oct 15 to below 600 USD/tonne in late 2016, then showed a slight increase towards 800 USD/tonne by Oct 17.::>\n\n<a id='f3dfafc1-8114-444a-a268-d313ed4d6ab1'></a>\n\n28\n\n<a id='b312bc7b-b46e-40ec-9009-0c1396b77f65'></a>\n\nFOOD OUTLOOK\nNOVEMBER 2017\n\n<a id='7b209d64-558e-49e5-8f24-60c7ea084ae4'></a>\n\nMarket assessments\n\n<a id='dcd14605-c311-46ff-99ba-ee4391a86b21'></a>\n\nsurge in orders from South Asian countries affected by\npoor weather. In Thailand, the price of benchmark 100%\nB white rice dropped by 12 percent below its June value to\narrive at USD 411 per tonne in October, notwithstanding a\ngeneral strengthening of the Thai baht. Among the major\nrice exporters, only the United States saw long-grain prices\ncontinue their upward trajectory, sustained primarily by\nexpectations of a steep production decline and an upbeat\npace of foreign sales.\n\n<a id='c03786ec-29a9-4ae1-9c09-d8a17ce36cc8'></a>\n\nOn an annual basis, these tendencies brought the January–October average of the FAO All Rice Price Index to 204 points, up 4 percent from its value in the corresponding period of 2016. Most of this increase was the result of a 32 percent surge in aromatic quotations, although lower quality Indica values also posted a 3 percent increase. Prices in the other rice market segments remained slightly below their corresponding levels in the previous year.\n\n<a id='b5c8d33e-b6fa-476b-842b-ad2b60a852c9'></a>\n\nPRODUCTION\n\nGrowth prospects undermined by weather setbacks\nSince the previous Food Outlook report, a series of unfavourable climate-related events have affected main paddy crops in the Northern Hemisphere, which have now reached the harvesting stage. This has been the case in Asia, where, unlike 2016, the critical Northern Hemisphere summer months were characterized by mixed growing conditions that inhibited planting expansions. As a result, FAO's latest forecast of world rice production in 2017 points to a broadly stable output level of 500.8 million tonnes (milled basis).\n\n<a id='924904fd-44fa-4c51-8916-81bd1034bf0a'></a>\n\nFigure 3. Global paddy production and area\n<::chart: Bar chart showing global paddy production (blue bars, left Y-axis: million tonnes) and line graph showing global paddy area (orange line, right Y-axis: million ha) from 2009 to 2017.\n\n**Left Y-axis (Production in million tonnes):** 500, 556, 612, 668, 724, 780\n**Right Y-axis (Area in million ha):** 130, 137, 144, 151, 158, 165\n\n**Data:**\n| Year | Production (million tonnes) | Area (million ha) |\n|---|---|---|\n| 2009 | 675 | 156 |\n| 2011 | 705 | 162 |\n| 2013 | 730 | 164 |\n| 2015 | 720 | 156 |\n| 2016 estim. | 735 | 158 |\n| 2017 f'cast | 740 | 158 |\n::>\n\n<a id='27f29ad1-7548-49d7-87ab-9f54a9fde62d'></a>\n\nProduction in Asia is now forecast to fall 550 000 tonnes below the 2016 bumper harvest to 452.5 million tonnes.\nWithin the region, the **Republic of Korea, Japan, Nepal** and **Viet Nam** are all set to see output negatively affected by excess rains or cloudy conditions, whereas reductions in the **Democratic People's Republic of Korea** and **Sri Lanka** would be linked to abnormal dryness. A sequence of floods also dampened the outlook for **Bangladesh**, likely translating into a third successive season of little or negative production growth. In **India**, although government incentives kept Kharif crop plantings at above-normal levels, the uneven distribution of the rains caused main-crop acreage to decline by 0.9 percent year-on-year. The monsoon also left behind a mixed water supply situation that could preclude a sizeable increase in secondary crop plantings. As a result, FAO anticipates 2017 output in India to fall 1 percent below the 2016 all-time high to 109.5 million tonnes. In **China (Mainland)**, even though this year's cut in the government purchasing prices reduced Indica plantings, most of the area contraction is likely to be compensated by yield improvements and a shift away from maize cultivation in favour of still profitable Japonica rice. Thus, the country's 2017 output is seen little changed year-to-year, at 141.8 million tonnes. Among the countries that have benefitted from more favourable weather, particularly positive results are expected in **Indonesia**, where the sector continues to draw support from the Government, but also in **Thailand**, where improved price prospects and ample water supplies are likely to allow another output expansion. Record-breaking crops are also anticipated in **Cambodia, Pakistan** and the **Philippines**, with the **Islamic Republic of Iran, Iraq, the Lao People's Democratic Republic, Malaysia, Myanmar** and **Turkey** all set to gather larger crops.\n\n<a id='c8840fff-cd39-4585-af88-36e642a3a2b1'></a>\n\n<::Figure 4. Paddy production in Asia\n: bar_chart\n\nThis bar chart displays paddy production in Asia, measured in million tonnes, for the year 2016 and a forecast for 2017.\n\nY-axis: million tonnes\nValues: 0, 35, 70, 105, 140, 175, 210\n\nLegend:\n- 2016 (green bars)\n- 2017 forecast (blue bars)\n\nData:\n| Country/Region | 2016 (million tonnes) | 2017 forecast (million tonnes) |\n|:---------------|:----------------------|:-------------------------------|\n| China          | 208                   | 210                            |\n| India          | 168                   | 170                            |\n| Indonesia      | 70                    | 72                             |\n| Bangladesh     | 50                    | 50                             |\n| Viet Nam       | 40                    | 40                             |\n| Others         | 140                   | 140                            |\n::>\n\n<a id='4e34c442-de5b-47bc-ba61-faddb13495ce'></a>\n\nFOOD OUTLOOK\nNOVEMBER 2017\n\n<a id='ee7735a7-6df0-4819-b641-4a89bb8861b9'></a>\n\n29\n\n<a id='8bc55ede-ac23-48bf-a764-731e18ccaffd'></a>\n\nRICE\n\n<a id='13db7c3a-96f3-47af-889d-1f2d5d5597d9'></a>\n\n<table id=\"2-1\">\n<tr><td id=\"2-2\" colspan=\"5\">Table 1. World rice market at a glance</td></tr>\n<tr><td id=\"2-3\"></td><td id=\"2-4\">2015/16</td><td id=\"2-5\">2016/17 estim.</td><td id=\"2-6\">2017/18 f'cast</td><td id=\"2-7\">Change: 2017/18 over 2016/17</td></tr>\n<tr><td id=\"2-8\"></td><td id=\"2-9\" colspan=\"3\">million tonnes, milled equivalent</td><td id=\"2-a\">%</td></tr>\n<tr><td id=\"2-b\">WORLD BALANCE</td><td id=\"2-c\"></td><td id=\"2-d\"></td><td id=\"2-e\"></td><td id=\"2-f\"></td></tr>\n<tr><td id=\"2-g\">Production</td><td id=\"2-h\">490.9</td><td id=\"2-i\">501.0</td><td id=\"2-j\">500.8</td><td id=\"2-k\">0.0</td></tr>\n<tr><td id=\"2-l\">Trade ¹</td><td id=\"2-m\">41.5</td><td id=\"2-n\">45.0</td><td id=\"2-o\">45.4</td><td id=\"2-p\">1.0</td></tr>\n<tr><td id=\"2-q\">Total utilization</td><td id=\"2-r\">492.6</td><td id=\"2-s\">497.8</td><td id=\"2-t\">503.2</td><td id=\"2-u\">1.1</td></tr>\n<tr><td id=\"2-v\">Food</td><td id=\"2-w\">395.8</td><td id=\"2-x\">400.9</td><td id=\"2-y\">406.6</td><td id=\"2-z\">1.4</td></tr>\n<tr><td id=\"2-A\">Ending stocks²</td><td id=\"2-B\">166.5</td><td id=\"2-C\">168.5</td><td id=\"2-D\">169.2</td><td id=\"2-E\">0.4</td></tr>\n<tr><td id=\"2-F\" colspan=\"2\">SUPPLY AND DEMAND INDICATORS</td><td id=\"2-G\"></td><td id=\"2-H\"></td><td id=\"2-I\"></td></tr>\n<tr><td id=\"2-J\" colspan=\"3\">Per caput food consumption:</td><td id=\"2-K\"></td><td id=\"2-L\"></td></tr>\n<tr><td id=\"2-M\">World (kg/yr)</td><td id=\"2-N\">53.6</td><td id=\"2-O\">53.7</td><td id=\"2-P\">53.8</td><td id=\"2-Q\">0.2</td></tr>\n<tr><td id=\"2-R\">LIFDC (kg/yr)</td><td id=\"2-S\">55.1</td><td id=\"2-T\">55.1</td><td id=\"2-U\">55.2</td><td id=\"2-V\">0.2</td></tr>\n<tr><td id=\"2-W\">World stock-to-use ratio (%)</td><td id=\"2-X\">33.4</td><td id=\"2-Y\">33.5</td><td id=\"2-Z\">33.1</td><td id=\"2-10\"></td></tr>\n<tr><td id=\"2-11\">Major exporters stock-to-disappearance ratio³ (%)</td><td id=\"2-12\">19.3</td><td id=\"2-13\">18.5</td><td id=\"2-14\">16.9</td><td id=\"2-15\"></td></tr>\n<tr><td id=\"2-16\">FAO RICE PRICE INDEX (2002-2004=100)</td><td id=\"2-17\">2015</td><td id=\"2-18\">2016</td><td id=\"2-19\">2017 Jan-Oct</td><td id=\"2-1a\">Change: Jan-Oct 2017 over Jan-Oct 2016 %</td></tr>\n<tr><td id=\"2-1b\"></td><td id=\"2-1c\">211</td><td id=\"2-1d\">194</td><td id=\"2-1e\">204</td><td id=\"2-1f\">4.5</td></tr>\n</table>\n1 Calendar year exports (second year shown).\n2 May not equal the difference between supply (defined as production plus\ncarryover stocks) due to differences in individual country marketing years.\n3 Major exporters include India, Pakistan, Thailand, the United States and\nViet Nam.\n\n<a id='6410ea12-d8dc-41c9-91bb-f68fa2c344cc'></a>\n\n<table id=\"2-1g\">\n<tr><td id=\"2-1h\" colspan=\"5\">Table 2. Rice Production: leading producers *</td></tr>\n<tr><td id=\"2-1i\"></td><td id=\"2-1j\">2015</td><td id=\"2-1k\">2016 estim.</td><td id=\"2-1l\">2017 f.cast</td><td id=\"2-1m\">Change: 2017 over 2016</td></tr>\n<tr><td id=\"2-1n\"></td><td id=\"2-1o\" colspan=\"3\">million tonnes, milled equivalent</td><td id=\"2-1p\">%</td></tr>\n<tr><td id=\"2-1q\">China (Mainland)</td><td id=\"2-1r\">142.6</td><td id=\"2-1s\">141.7</td><td id=\"2-1t\">141.8</td><td id=\"2-1u\">0.0</td></tr>\n<tr><td id=\"2-1v\">India</td><td id=\"2-1w\">104.4</td><td id=\"2-1x\">110.2</td><td id=\"2-1y\">109.5</td><td id=\"2-1z\">-0.6</td></tr>\n<tr><td id=\"2-1A\">Indonesia</td><td id=\"2-1B\">45.8</td><td id=\"2-1C\">45.6</td><td id=\"2-1D\">46.6</td><td id=\"2-1E\">2.1</td></tr>\n<tr><td id=\"2-1F\">Bangladesh</td><td id=\"2-1G\">35.0</td><td id=\"2-1H\">34.7</td><td id=\"2-1I\">34.1</td><td id=\"2-1J\">-1.7</td></tr>\n<tr><td id=\"2-1K\">Viet Nam</td><td id=\"2-1L\">29.3</td><td id=\"2-1M\">28.3</td><td id=\"2-1N\">28.2</td><td id=\"2-1O\">-0.6</td></tr>\n<tr><td id=\"2-1P\">Thailand</td><td id=\"2-1Q\">18.2</td><td id=\"2-1R\">21.6</td><td id=\"2-1S\">22.3</td><td id=\"2-1T\">3.2</td></tr>\n<tr><td id=\"2-1U\">Myanmar</td><td id=\"2-1V\">16.5</td><td id=\"2-1W\">17.1</td><td id=\"2-1X\">17.3</td><td id=\"2-1Y\">1.2</td></tr>\n<tr><td id=\"2-1Z\">Philippines</td><td id=\"2-20\">11.4</td><td id=\"2-21\">12.1</td><td id=\"2-22\">12.6</td><td id=\"2-23\">3.7</td></tr>\n<tr><td id=\"2-24\">Brazil</td><td id=\"2-25\">8.5</td><td id=\"2-26\">7.2</td><td id=\"2-27\">8.4</td><td id=\"2-28\">16.3</td></tr>\n<tr><td id=\"2-29\">Japan</td><td id=\"2-2a\">7.6</td><td id=\"2-2b\">7.7</td><td id=\"2-2c\">7.6</td><td id=\"2-2d\">-1.8</td></tr>\n<tr><td id=\"2-2e\">Pakistan</td><td id=\"2-2f\">6.8</td><td id=\"2-2g\">6.8</td><td id=\"2-2h\">7.2</td><td id=\"2-2i\">4.9</td></tr>\n<tr><td id=\"2-2j\">United States</td><td id=\"2-2k\">6.1</td><td id=\"2-2l\">7.1</td><td id=\"2-2m\">5.7</td><td id=\"2-2n\">-20.3</td></tr>\n<tr><td id=\"2-2o\">Cambodia</td><td id=\"2-2p\">5.6</td><td id=\"2-2q\">6.0</td><td id=\"2-2r\">6.1</td><td id=\"2-2s\">1.9</td></tr>\n<tr><td id=\"2-2t\">Egypt</td><td id=\"2-2u\">4.1</td><td id=\"2-2v\">4.3</td><td id=\"2-2w\">4.4</td><td id=\"2-2x\">1.3</td></tr>\n<tr><td id=\"2-2y\">Korea Rep. of</td><td id=\"2-2z\">4.3</td><td id=\"2-2A\">4.2</td><td id=\"2-2B\">4.0</td><td id=\"2-2C\">-5.8</td></tr>\n<tr><td id=\"2-2D\">World</td><td id=\"2-2E\">490.9</td><td id=\"2-2F\">501.0</td><td id=\"2-2G\">500.8</td><td id=\"2-2H\">0.0</td></tr>\n</table>\n* Countries listed according to their position in global production\n(average 2015-2017).\n\n<a id='7a7ec6db-32a9-4dce-ac58-b539e7270b55'></a>\n\nAggregate output in Africa is forecast to reach\n20.3 million tonnes in 2017, 1 percent more than the 2016\nall-time high. Most of the region's growth is predicted to\nconcentrate in West Africa, as generally plentiful rains have\nenabled producers in the subregion to respond to attractive\nprices and government assistance programmes by expanding\nplantings. With the exception of **Burkina Faso**, **Guinea**\n\n<a id='017f9bcf-69f5-45ad-a2b7-0d302fd27cfb'></a>\n\nBissau and **Mauritania**, most West African countries are anticipated to end the season with positive results. Particularly strong gains are likely in **Ghana**, **Nigeria**, **Mali** and **Senegal**. After two successive years of unseasonable dryness, more normal rainfall patterns allowed output to recover in **Malawi**,\n\n<a id='7b966b9d-2f1b-40c0-b1f7-e57df35f5976'></a>\n\n**Mozambique** and **Zambia**, while better yields are expected to be behind a small expansion in **Egypt**. The outlook is more downcast elsewhere in the continent. This would be namely the case of **Madagascar**, where production is seen falling to a 13-year low of 2.2 million tonnes as a result of severe dryness and damages caused by cyclone Enawo. Crops in the **United Republic of Tanzania** were similarly marred by erratic rains early in the season, fueling expectations of output falling to 2.0 million tonnes, 10 percent short of heights attained in 2016.\n\n<a id='2813f7ae-7798-48c5-9bc8-23bca4c74208'></a>\n\nIn Latin America and the Caribbean, 2017 production\nis predicted to reach a record level of 19.2 million tonnes,\n7 percent more than the 2016 level. In South America,\nwhere most countries have already concluded the season,\ngenerally favourable growing conditions boosted yields,\nmore than offsetting area cuts instigated by tight profit\nmargins. In **Brazil**, production rebounded by 16 percent\nto 8.4 million tonnes. Output also expanded in **Colombia**,\n\n<a id='f2fea11d-14b0-4906-bdf5-a68a4fd562fe'></a>\n\n**Guyana** and **Uruguay**, more than compensating for reductions in **Argentina**, **Chile**, **Ecuador** and **Peru**. The outlook is also positive for countries located in Central American and the Caribbean, especially for **Haiti**, **Mexico** and the **Dominican Republic**, even if an intense Atlantic hurricane season has caused crop damages in several countries in the subregion.\n\n<a id='029b8e07-b89f-42c4-8c5a-f20d77672a01'></a>\n\nIn **Australia**, notwithstanding some initial setbacks associated with untimely rains, production staged a three- fold recovery to 543 000 tonnes, as ample water supplies and attractive producer margins permitted plantings to rebound. By contrast, in the **United States** the 2017 season is likely to end with a 20 percent reduction in output to total 5.7 million tonnes, as competition with other crops caused plantings to contract sharply and extensive flooding problems led to additional area losses. Growth prospects for the **EU** and the **Russian Federation** were similarly dampened by area cuts in response to unattractive prices, although yield improvements may help stabilize the 2017 output in the EU at around 1.8 million tonnes.\n\n<a id='c7ed8e75-9a3b-42b2-8649-74b5a191d6bf'></a>\n\n30\n\n<a id='cf213c37-6714-45b2-86d5-c24347e9cd38'></a>\n\nFOOD OUTLOOK\nNOVEMBER 2017\n\n<a id='c1748543-e72b-4638-8042-9ef421b77f57'></a>\n\nMarket assessments",
+    "chunks": [
+        {
+            "markdown": "<a id='2fd7c463-3457-4b87-b3ed-c8581a247f9b'></a>\n\nRICE",
+            "type": "text",
+            "id": "2fd7c463-3457-4b87-b3ed-c8581a247f9b",
+            "grounding": {
+                "box": {
+                    "left": 0.4413256347179413,
+                    "top": 0.06797243654727936,
+                    "right": 0.5587649345397949,
+                    "bottom": 0.1064845472574234
+                },
+                "page": 0
             }
-        ]
-    },
-    "errors": [],
-    "extraction_error": null,
-    "metadata": {
-        "parse_id": "bzzl62anihq77hhfcldh2odio",
-        "page_count": 3,
-        "processed_at": "2025-10-06T16:02:08.682684+00:00",
-        "pages_processed": 3,
-        "processing_time_ms": 30088,
-        "filename": "2017 34-36.pdf",
-        "user_id": "xstlzlfa739z",
-        "pages_rotation_angles": {
-            "0": 0.0,
-            "1": 0.0,
-            "2": 0.0
+        },
+        {
+            "markdown": "<a id='8e30b96d-8fc9-4903-80c4-31ca5c6b02ce'></a>\n\n<::World map showing Major Rice Exporters and Importers.\n\nMajor Exporters (highlighted in yellow) include: United States, Brazil, Argentina, Uruguay, Paraguay, India, Thailand, Vietnam, and Pakistan.\n\nMajor Importers (highlighted in orange) include: most of Western and Central Europe (European Union countries), China, Japan, South Korea, Indonesia, Malaysia, Philippines, Saudi Arabia, Iran, Iraq, Turkey, Nigeria, Ivory Coast, and South Africa.\n: map::>",
+            "type": "figure",
+            "id": "8e30b96d-8fc9-4903-80c4-31ca5c6b02ce",
+            "grounding": {
+                "box": {
+                    "left": 0.2092166244983673,
+                    "top": 0.15322786569595337,
+                    "right": 0.7776795625686646,
+                    "bottom": 0.3821597099304199
+                },
+                "page": 0
+            }
+        },
+        {
+            "markdown": "<a id='b7927f8f-a560-4a85-a388-6d8aa10ede19'></a>\n\n# PRICES\n\n## Generally firm, although patterns vary across market segments\n\nInternational rice prices have made moderate increases in the past five months, as depicted by the FAO All Rice Price Index (2002-2004=100), rising from a June value of 209 points to 216 points in October. Despite this general firmness, quotations have not followed consistent patterns across the various rice market segments. After a prolonged period of weakness, Japonica prices have",
+            "type": "text",
+            "id": "b7927f8f-a560-4a85-a388-6d8aa10ede19",
+            "grounding": {
+                "box": {
+                    "left": 0.07265205681324005,
+                    "top": 0.4326546788215637,
+                    "right": 0.49145907163619995,
+                    "bottom": 0.6237313151359558
+                },
+                "page": 0
+            }
+        },
+        {
+            "markdown": "<a id='3265a224-5bca-44dc-a755-cae7dad6a6d1'></a>\n\n<::Figure 1. Export prices for higher-quality Indica rice in selected countries\n: chart\n  - Y-axis: USD per tonne, ranging from 280 to 520.\n  - X-axis: Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17.\n  - Legend:\n    - US 2/4% L.G.\n    - Thailand 100% B\n    - Viet Nam 5%\n    - Pakistan 5%\n    - India IR 5%::>",
+            "type": "figure",
+            "id": "3265a224-5bca-44dc-a755-cae7dad6a6d1",
+            "grounding": {
+                "box": {
+                    "left": 0.07444153726100922,
+                    "top": 0.6295292973518372,
+                    "right": 0.49440211057662964,
+                    "bottom": 0.9203999638557434
+                },
+                "page": 0
+            }
+        },
+        {
+            "markdown": "<a id='969b7a29-ece1-48b3-a9be-07053c40e1e3'></a>\n\nregained momentum, as prospects of a smaller US harvest\nhave amplified the support lent by seasonal tightness and\nthe resumption of trading activities in the Far East. In the\nfragrant market, the strength manifested by Basmati prices\nearlier in the year spread to Thai Hom Mali rice values,\ncausing aromatic prices to reach multi-year highs.",
+            "type": "text",
+            "id": "969b7a29-ece1-48b3-a9be-07053c40e1e3",
+            "grounding": {
+                "box": {
+                    "left": 0.505516767501831,
+                    "top": 0.43821650743484497,
+                    "right": 0.9183974266052246,
+                    "bottom": 0.5371754765510559
+                },
+                "page": 0
+            }
+        },
+        {
+            "markdown": "<a id='453fe53b-abf4-4ab7-87bb-6b0282b490c8'></a>\n\nHowever, in the Indica market, price firmness during the\nfirst half of the year was followed by considerably weaker\npatterns. This was especially the case in Asia, where prices\nfell amid signs that ample exportable availabilities existed\nto meet reviving demand from African buyers and the",
+            "type": "text",
+            "id": "453fe53b-abf4-4ab7-87bb-6b0282b490c8",
+            "grounding": {
+                "box": {
+                    "left": 0.5063175559043884,
+                    "top": 0.5370562076568604,
+                    "right": 0.9207043051719666,
+                    "bottom": 0.6226726770401001
+                },
+                "page": 0
+            }
+        },
+        {
+            "markdown": "<a id='8c5fcef7-b80c-4437-bf7b-adf8d6579825'></a>\n\nFigure 2. Export prices for Aromatic and Japonica rice in selected countries\n<::chart: Line chart showing export prices in USD per tonne over time from October 2015 to October 2017 for four types of rice.\n\nY-axis: USD per tonne, with values ranging from 500 to 1400.\nX-axis: Time, with labels Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17.\n\nLegend:\n- Pakistan Basmati (solid blue line)\n- Thai Fragrant 100% B (solid orange line)\n- India Pusa Basmati (dashed blue line)\n- US 1/4% M.G. (dashed green line)\n\nTrends:\n- Pakistan Basmati prices generally increased from around 650 USD/tonne in Oct 15 to over 1100 USD/tonne by Oct 17, with a peak around Jun 17.\n- Thai Fragrant 100% B prices fluctuated, starting around 800 USD/tonne in Oct 15, dipping below 650 USD/tonne in late 2016, and then rising to around 950 USD/tonne by Oct 17.\n- India Pusa Basmati prices started around 950 USD/tonne in Oct 15, dipped to around 800 USD/tonne in early 2016, then rose significantly to a peak near 1300 USD/tonne in mid-2017, before slightly decreasing.\n- US 1/4% M.G. prices generally decreased from around 800 USD/tonne in Oct 15 to below 600 USD/tonne in late 2016, then showed a slight increase towards 800 USD/tonne by Oct 17.::>",
+            "type": "figure",
+            "id": "8c5fcef7-b80c-4437-bf7b-adf8d6579825",
+            "grounding": {
+                "box": {
+                    "left": 0.5068329572677612,
+                    "top": 0.6301090717315674,
+                    "right": 0.9225363731384277,
+                    "bottom": 0.9195836782455444
+                },
+                "page": 0
+            }
+        },
+        {
+            "markdown": "<a id='f3dfafc1-8114-444a-a268-d313ed4d6ab1'></a>\n\n28",
+            "type": "marginalia",
+            "id": "f3dfafc1-8114-444a-a268-d313ed4d6ab1",
+            "grounding": {
+                "box": {
+                    "left": 0.0672086849808693,
+                    "top": 0.9597266912460327,
+                    "right": 0.0976908728480339,
+                    "bottom": 0.9840233325958252
+                },
+                "page": 0
+            }
+        },
+        {
+            "markdown": "<a id='b312bc7b-b46e-40ec-9009-0c1396b77f65'></a>\n\nFOOD OUTLOOK\nNOVEMBER 2017",
+            "type": "text",
+            "id": "b312bc7b-b46e-40ec-9009-0c1396b77f65",
+            "grounding": {
+                "box": {
+                    "left": 0.10999414324760437,
+                    "top": 0.9579454660415649,
+                    "right": 0.22267475724220276,
+                    "bottom": 0.9880040884017944
+                },
+                "page": 0
+            }
+        },
+        {
+            "markdown": "<a id='7b209d64-558e-49e5-8f24-60c7ea084ae4'></a>\n\nMarket assessments",
+            "type": "marginalia",
+            "id": "7b209d64-558e-49e5-8f24-60c7ea084ae4",
+            "grounding": {
+                "box": {
+                    "left": 0.00267910398542881,
+                    "top": 0.05394943058490753,
+                    "right": 0.04231513291597366,
+                    "bottom": 0.2452695518732071
+                },
+                "page": 0
+            }
+        },
+        {
+            "markdown": "<a id='dcd14605-c311-46ff-99ba-ee4391a86b21'></a>\n\nsurge in orders from South Asian countries affected by\npoor weather. In Thailand, the price of benchmark 100%\nB white rice dropped by 12 percent below its June value to\narrive at USD 411 per tonne in October, notwithstanding a\ngeneral strengthening of the Thai baht. Among the major\nrice exporters, only the United States saw long-grain prices\ncontinue their upward trajectory, sustained primarily by\nexpectations of a steep production decline and an upbeat\npace of foreign sales.",
+            "type": "text",
+            "id": "dcd14605-c311-46ff-99ba-ee4391a86b21",
+            "grounding": {
+                "box": {
+                    "left": 0.07239234447479248,
+                    "top": 0.07030688971281052,
+                    "right": 0.48879802227020264,
+                    "bottom": 0.22217833995819092
+                },
+                "page": 1
+            }
+        },
+        {
+            "markdown": "<a id='c03786ec-29a9-4ae1-9c09-d8a17ce36cc8'></a>\n\nOn an annual basis, these tendencies brought the January–October average of the FAO All Rice Price Index to 204 points, up 4 percent from its value in the corresponding period of 2016. Most of this increase was the result of a 32 percent surge in aromatic quotations, although lower quality Indica values also posted a 3 percent increase. Prices in the other rice market segments remained slightly below their corresponding levels in the previous year.",
+            "type": "text",
+            "id": "c03786ec-29a9-4ae1-9c09-d8a17ce36cc8",
+            "grounding": {
+                "box": {
+                    "left": 0.07253588736057281,
+                    "top": 0.22162112593650818,
+                    "right": 0.49136728048324585,
+                    "bottom": 0.3741077482700348
+                },
+                "page": 1
+            }
+        },
+        {
+            "markdown": "<a id='b5c8d33e-b6fa-476b-842b-ad2b60a852c9'></a>\n\nPRODUCTION\n\nGrowth prospects undermined by weather setbacks\nSince the previous Food Outlook report, a series of unfavourable climate-related events have affected main paddy crops in the Northern Hemisphere, which have now reached the harvesting stage. This has been the case in Asia, where, unlike 2016, the critical Northern Hemisphere summer months were characterized by mixed growing conditions that inhibited planting expansions. As a result, FAO's latest forecast of world rice production in 2017 points to a broadly stable output level of 500.8 million tonnes (milled basis).",
+            "type": "text",
+            "id": "b5c8d33e-b6fa-476b-842b-ad2b60a852c9",
+            "grounding": {
+                "box": {
+                    "left": 0.07289041578769684,
+                    "top": 0.3829781711101532,
+                    "right": 0.49285781383514404,
+                    "bottom": 0.6233700513839722
+                },
+                "page": 1
+            }
+        },
+        {
+            "markdown": "<a id='924904fd-44fa-4c51-8916-81bd1034bf0a'></a>\n\nFigure 3. Global paddy production and area\n<::chart: Bar chart showing global paddy production (blue bars, left Y-axis: million tonnes) and line graph showing global paddy area (orange line, right Y-axis: million ha) from 2009 to 2017.\n\n**Left Y-axis (Production in million tonnes):** 500, 556, 612, 668, 724, 780\n**Right Y-axis (Area in million ha):** 130, 137, 144, 151, 158, 165\n\n**Data:**\n| Year | Production (million tonnes) | Area (million ha) |\n|---|---|---|\n| 2009 | 675 | 156 |\n| 2011 | 705 | 162 |\n| 2013 | 730 | 164 |\n| 2015 | 720 | 156 |\n| 2016 estim. | 735 | 158 |\n| 2017 f'cast | 740 | 158 |\n::>",
+            "type": "figure",
+            "id": "924904fd-44fa-4c51-8916-81bd1034bf0a",
+            "grounding": {
+                "box": {
+                    "left": 0.07523415982723236,
+                    "top": 0.6359857320785522,
+                    "right": 0.4937973618507385,
+                    "bottom": 0.9196977615356445
+                },
+                "page": 1
+            }
+        },
+        {
+            "markdown": "<a id='27f29ad1-7548-49d7-87ab-9f54a9fde62d'></a>\n\nProduction in Asia is now forecast to fall 550 000 tonnes below the 2016 bumper harvest to 452.5 million tonnes.\nWithin the region, the **Republic of Korea, Japan, Nepal** and **Viet Nam** are all set to see output negatively affected by excess rains or cloudy conditions, whereas reductions in the **Democratic People's Republic of Korea** and **Sri Lanka** would be linked to abnormal dryness. A sequence of floods also dampened the outlook for **Bangladesh**, likely translating into a third successive season of little or negative production growth. In **India**, although government incentives kept Kharif crop plantings at above-normal levels, the uneven distribution of the rains caused main-crop acreage to decline by 0.9 percent year-on-year. The monsoon also left behind a mixed water supply situation that could preclude a sizeable increase in secondary crop plantings. As a result, FAO anticipates 2017 output in India to fall 1 percent below the 2016 all-time high to 109.5 million tonnes. In **China (Mainland)**, even though this year's cut in the government purchasing prices reduced Indica plantings, most of the area contraction is likely to be compensated by yield improvements and a shift away from maize cultivation in favour of still profitable Japonica rice. Thus, the country's 2017 output is seen little changed year-to-year, at 141.8 million tonnes. Among the countries that have benefitted from more favourable weather, particularly positive results are expected in **Indonesia**, where the sector continues to draw support from the Government, but also in **Thailand**, where improved price prospects and ample water supplies are likely to allow another output expansion. Record-breaking crops are also anticipated in **Cambodia, Pakistan** and the **Philippines**, with the **Islamic Republic of Iran, Iraq, the Lao People's Democratic Republic, Malaysia, Myanmar** and **Turkey** all set to gather larger crops.",
+            "type": "text",
+            "id": "27f29ad1-7548-49d7-87ab-9f54a9fde62d",
+            "grounding": {
+                "box": {
+                    "left": 0.503377377986908,
+                    "top": 0.069964200258255,
+                    "right": 0.9242146611213684,
+                    "bottom": 0.6221667528152466
+                },
+                "page": 1
+            }
+        },
+        {
+            "markdown": "<a id='c8840fff-cd39-4585-af88-36e642a3a2b1'></a>\n\n<::Figure 4. Paddy production in Asia\n: bar_chart\n\nThis bar chart displays paddy production in Asia, measured in million tonnes, for the year 2016 and a forecast for 2017.\n\nY-axis: million tonnes\nValues: 0, 35, 70, 105, 140, 175, 210\n\nLegend:\n- 2016 (green bars)\n- 2017 forecast (blue bars)\n\nData:\n| Country/Region | 2016 (million tonnes) | 2017 forecast (million tonnes) |\n|:---------------|:----------------------|:-------------------------------|\n| China          | 208                   | 210                            |\n| India          | 168                   | 170                            |\n| Indonesia      | 70                    | 72                             |\n| Bangladesh     | 50                    | 50                             |\n| Viet Nam       | 40                    | 40                             |\n| Others         | 140                   | 140                            |\n::>",
+            "type": "figure",
+            "id": "c8840fff-cd39-4585-af88-36e642a3a2b1",
+            "grounding": {
+                "box": {
+                    "left": 0.5056472420692444,
+                    "top": 0.6364921927452087,
+                    "right": 0.9225232005119324,
+                    "bottom": 0.9187692999839783
+                },
+                "page": 1
+            }
+        },
+        {
+            "markdown": "<a id='4e34c442-de5b-47bc-ba61-faddb13495ce'></a>\n\nFOOD OUTLOOK\nNOVEMBER 2017",
+            "type": "text",
+            "id": "4e34c442-de5b-47bc-ba61-faddb13495ce",
+            "grounding": {
+                "box": {
+                    "left": 0.7825024127960205,
+                    "top": 0.9588004946708679,
+                    "right": 0.8907821178436279,
+                    "bottom": 0.9866381287574768
+                },
+                "page": 1
+            }
+        },
+        {
+            "markdown": "<a id='ee7735a7-6df0-4819-b641-4a89bb8861b9'></a>\n\n29",
+            "type": "marginalia",
+            "id": "ee7735a7-6df0-4819-b641-4a89bb8861b9",
+            "grounding": {
+                "box": {
+                    "left": 0.9020688533782959,
+                    "top": 0.963290274143219,
+                    "right": 0.9282978773117065,
+                    "bottom": 0.9829795956611633
+                },
+                "page": 1
+            }
+        },
+        {
+            "markdown": "<a id='8bc55ede-ac23-48bf-a764-731e18ccaffd'></a>\n\nRICE",
+            "type": "marginalia",
+            "id": "8bc55ede-ac23-48bf-a764-731e18ccaffd",
+            "grounding": {
+                "box": {
+                    "left": 0.9549869298934937,
+                    "top": 0.07841575145721436,
+                    "right": 1.0006824731826782,
+                    "bottom": 0.30112648010253906
+                },
+                "page": 1
+            }
+        },
+        {
+            "markdown": "<a id='13db7c3a-96f3-47af-889d-1f2d5d5597d9'></a>\n\n<table id=\"2-1\">\n<tr><td id=\"2-2\" colspan=\"5\">Table 1. World rice market at a glance</td></tr>\n<tr><td id=\"2-3\"></td><td id=\"2-4\">2015/16</td><td id=\"2-5\">2016/17 estim.</td><td id=\"2-6\">2017/18 f'cast</td><td id=\"2-7\">Change: 2017/18 over 2016/17</td></tr>\n<tr><td id=\"2-8\"></td><td id=\"2-9\" colspan=\"3\">million tonnes, milled equivalent</td><td id=\"2-a\">%</td></tr>\n<tr><td id=\"2-b\">WORLD BALANCE</td><td id=\"2-c\"></td><td id=\"2-d\"></td><td id=\"2-e\"></td><td id=\"2-f\"></td></tr>\n<tr><td id=\"2-g\">Production</td><td id=\"2-h\">490.9</td><td id=\"2-i\">501.0</td><td id=\"2-j\">500.8</td><td id=\"2-k\">0.0</td></tr>\n<tr><td id=\"2-l\">Trade ¹</td><td id=\"2-m\">41.5</td><td id=\"2-n\">45.0</td><td id=\"2-o\">45.4</td><td id=\"2-p\">1.0</td></tr>\n<tr><td id=\"2-q\">Total utilization</td><td id=\"2-r\">492.6</td><td id=\"2-s\">497.8</td><td id=\"2-t\">503.2</td><td id=\"2-u\">1.1</td></tr>\n<tr><td id=\"2-v\">Food</td><td id=\"2-w\">395.8</td><td id=\"2-x\">400.9</td><td id=\"2-y\">406.6</td><td id=\"2-z\">1.4</td></tr>\n<tr><td id=\"2-A\">Ending stocks²</td><td id=\"2-B\">166.5</td><td id=\"2-C\">168.5</td><td id=\"2-D\">169.2</td><td id=\"2-E\">0.4</td></tr>\n<tr><td id=\"2-F\" colspan=\"2\">SUPPLY AND DEMAND INDICATORS</td><td id=\"2-G\"></td><td id=\"2-H\"></td><td id=\"2-I\"></td></tr>\n<tr><td id=\"2-J\" colspan=\"3\">Per caput food consumption:</td><td id=\"2-K\"></td><td id=\"2-L\"></td></tr>\n<tr><td id=\"2-M\">World (kg/yr)</td><td id=\"2-N\">53.6</td><td id=\"2-O\">53.7</td><td id=\"2-P\">53.8</td><td id=\"2-Q\">0.2</td></tr>\n<tr><td id=\"2-R\">LIFDC (kg/yr)</td><td id=\"2-S\">55.1</td><td id=\"2-T\">55.1</td><td id=\"2-U\">55.2</td><td id=\"2-V\">0.2</td></tr>\n<tr><td id=\"2-W\">World stock-to-use ratio (%)</td><td id=\"2-X\">33.4</td><td id=\"2-Y\">33.5</td><td id=\"2-Z\">33.1</td><td id=\"2-10\"></td></tr>\n<tr><td id=\"2-11\">Major exporters stock-to-disappearance ratio³ (%)</td><td id=\"2-12\">19.3</td><td id=\"2-13\">18.5</td><td id=\"2-14\">16.9</td><td id=\"2-15\"></td></tr>\n<tr><td id=\"2-16\">FAO RICE PRICE INDEX (2002-2004=100)</td><td id=\"2-17\">2015</td><td id=\"2-18\">2016</td><td id=\"2-19\">2017 Jan-Oct</td><td id=\"2-1a\">Change: Jan-Oct 2017 over Jan-Oct 2016 %</td></tr>\n<tr><td id=\"2-1b\"></td><td id=\"2-1c\">211</td><td id=\"2-1d\">194</td><td id=\"2-1e\">204</td><td id=\"2-1f\">4.5</td></tr>\n</table>\n1 Calendar year exports (second year shown).\n2 May not equal the difference between supply (defined as production plus\ncarryover stocks) due to differences in individual country marketing years.\n3 Major exporters include India, Pakistan, Thailand, the United States and\nViet Nam.",
+            "type": "table",
+            "id": "13db7c3a-96f3-47af-889d-1f2d5d5597d9",
+            "grounding": {
+                "box": {
+                    "left": 0.07328887283802032,
+                    "top": 0.06717337667942047,
+                    "right": 0.4923490881919861,
+                    "bottom": 0.5095303654670715
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='6410ea12-d8dc-41c9-91bb-f68fa2c344cc'></a>\n\n<table id=\"2-1g\">\n<tr><td id=\"2-1h\" colspan=\"5\">Table 2. Rice Production: leading producers *</td></tr>\n<tr><td id=\"2-1i\"></td><td id=\"2-1j\">2015</td><td id=\"2-1k\">2016 estim.</td><td id=\"2-1l\">2017 f.cast</td><td id=\"2-1m\">Change: 2017 over 2016</td></tr>\n<tr><td id=\"2-1n\"></td><td id=\"2-1o\" colspan=\"3\">million tonnes, milled equivalent</td><td id=\"2-1p\">%</td></tr>\n<tr><td id=\"2-1q\">China (Mainland)</td><td id=\"2-1r\">142.6</td><td id=\"2-1s\">141.7</td><td id=\"2-1t\">141.8</td><td id=\"2-1u\">0.0</td></tr>\n<tr><td id=\"2-1v\">India</td><td id=\"2-1w\">104.4</td><td id=\"2-1x\">110.2</td><td id=\"2-1y\">109.5</td><td id=\"2-1z\">-0.6</td></tr>\n<tr><td id=\"2-1A\">Indonesia</td><td id=\"2-1B\">45.8</td><td id=\"2-1C\">45.6</td><td id=\"2-1D\">46.6</td><td id=\"2-1E\">2.1</td></tr>\n<tr><td id=\"2-1F\">Bangladesh</td><td id=\"2-1G\">35.0</td><td id=\"2-1H\">34.7</td><td id=\"2-1I\">34.1</td><td id=\"2-1J\">-1.7</td></tr>\n<tr><td id=\"2-1K\">Viet Nam</td><td id=\"2-1L\">29.3</td><td id=\"2-1M\">28.3</td><td id=\"2-1N\">28.2</td><td id=\"2-1O\">-0.6</td></tr>\n<tr><td id=\"2-1P\">Thailand</td><td id=\"2-1Q\">18.2</td><td id=\"2-1R\">21.6</td><td id=\"2-1S\">22.3</td><td id=\"2-1T\">3.2</td></tr>\n<tr><td id=\"2-1U\">Myanmar</td><td id=\"2-1V\">16.5</td><td id=\"2-1W\">17.1</td><td id=\"2-1X\">17.3</td><td id=\"2-1Y\">1.2</td></tr>\n<tr><td id=\"2-1Z\">Philippines</td><td id=\"2-20\">11.4</td><td id=\"2-21\">12.1</td><td id=\"2-22\">12.6</td><td id=\"2-23\">3.7</td></tr>\n<tr><td id=\"2-24\">Brazil</td><td id=\"2-25\">8.5</td><td id=\"2-26\">7.2</td><td id=\"2-27\">8.4</td><td id=\"2-28\">16.3</td></tr>\n<tr><td id=\"2-29\">Japan</td><td id=\"2-2a\">7.6</td><td id=\"2-2b\">7.7</td><td id=\"2-2c\">7.6</td><td id=\"2-2d\">-1.8</td></tr>\n<tr><td id=\"2-2e\">Pakistan</td><td id=\"2-2f\">6.8</td><td id=\"2-2g\">6.8</td><td id=\"2-2h\">7.2</td><td id=\"2-2i\">4.9</td></tr>\n<tr><td id=\"2-2j\">United States</td><td id=\"2-2k\">6.1</td><td id=\"2-2l\">7.1</td><td id=\"2-2m\">5.7</td><td id=\"2-2n\">-20.3</td></tr>\n<tr><td id=\"2-2o\">Cambodia</td><td id=\"2-2p\">5.6</td><td id=\"2-2q\">6.0</td><td id=\"2-2r\">6.1</td><td id=\"2-2s\">1.9</td></tr>\n<tr><td id=\"2-2t\">Egypt</td><td id=\"2-2u\">4.1</td><td id=\"2-2v\">4.3</td><td id=\"2-2w\">4.4</td><td id=\"2-2x\">1.3</td></tr>\n<tr><td id=\"2-2y\">Korea Rep. of</td><td id=\"2-2z\">4.3</td><td id=\"2-2A\">4.2</td><td id=\"2-2B\">4.0</td><td id=\"2-2C\">-5.8</td></tr>\n<tr><td id=\"2-2D\">World</td><td id=\"2-2E\">490.9</td><td id=\"2-2F\">501.0</td><td id=\"2-2G\">500.8</td><td id=\"2-2H\">0.0</td></tr>\n</table>\n* Countries listed according to their position in global production\n(average 2015-2017).",
+            "type": "table",
+            "id": "6410ea12-d8dc-41c9-91bb-f68fa2c344cc",
+            "grounding": {
+                "box": {
+                    "left": 0.07396242022514343,
+                    "top": 0.5395165681838989,
+                    "right": 0.4920360743999481,
+                    "bottom": 0.9200432300567627
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='7a7ec6db-32a9-4dce-ac58-b539e7270b55'></a>\n\nAggregate output in Africa is forecast to reach\n20.3 million tonnes in 2017, 1 percent more than the 2016\nall-time high. Most of the region's growth is predicted to\nconcentrate in West Africa, as generally plentiful rains have\nenabled producers in the subregion to respond to attractive\nprices and government assistance programmes by expanding\nplantings. With the exception of **Burkina Faso**, **Guinea**",
+            "type": "text",
+            "id": "7a7ec6db-32a9-4dce-ac58-b539e7270b55",
+            "grounding": {
+                "box": {
+                    "left": 0.5058393478393555,
+                    "top": 0.07109583914279938,
+                    "right": 0.9192945957183838,
+                    "bottom": 0.18774481117725372
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='017f9bcf-69f5-45ad-a2b7-0d302fd27cfb'></a>\n\nBissau and **Mauritania**, most West African countries are anticipated to end the season with positive results. Particularly strong gains are likely in **Ghana**, **Nigeria**, **Mali** and **Senegal**. After two successive years of unseasonable dryness, more normal rainfall patterns allowed output to recover in **Malawi**,",
+            "type": "text",
+            "id": "017f9bcf-69f5-45ad-a2b7-0d302fd27cfb",
+            "grounding": {
+                "box": {
+                    "left": 0.5056799650192261,
+                    "top": 0.18845492601394653,
+                    "right": 0.925433874130249,
+                    "bottom": 0.27192720770835876
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='7b966b9d-2f1b-40c0-b1f7-e57df35f5976'></a>\n\n**Mozambique** and **Zambia**, while better yields are expected to be behind a small expansion in **Egypt**. The outlook is more downcast elsewhere in the continent. This would be namely the case of **Madagascar**, where production is seen falling to a 13-year low of 2.2 million tonnes as a result of severe dryness and damages caused by cyclone Enawo. Crops in the **United Republic of Tanzania** were similarly marred by erratic rains early in the season, fueling expectations of output falling to 2.0 million tonnes, 10 percent short of heights attained in 2016.",
+            "type": "text",
+            "id": "7b966b9d-2f1b-40c0-b1f7-e57df35f5976",
+            "grounding": {
+                "box": {
+                    "left": 0.5064353942871094,
+                    "top": 0.27153992652893066,
+                    "right": 0.9241769313812256,
+                    "bottom": 0.4370874762535095
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='2813f7ae-7798-48c5-9bc8-23bca4c74208'></a>\n\nIn Latin America and the Caribbean, 2017 production\nis predicted to reach a record level of 19.2 million tonnes,\n7 percent more than the 2016 level. In South America,\nwhere most countries have already concluded the season,\ngenerally favourable growing conditions boosted yields,\nmore than offsetting area cuts instigated by tight profit\nmargins. In **Brazil**, production rebounded by 16 percent\nto 8.4 million tonnes. Output also expanded in **Colombia**,",
+            "type": "text",
+            "id": "2813f7ae-7798-48c5-9bc8-23bca4c74208",
+            "grounding": {
+                "box": {
+                    "left": 0.5070767998695374,
+                    "top": 0.4389193058013916,
+                    "right": 0.9178902506828308,
+                    "bottom": 0.5711174011230469
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='f2fea11d-14b0-4906-bdf5-a68a4fd562fe'></a>\n\n**Guyana** and **Uruguay**, more than compensating for reductions in **Argentina**, **Chile**, **Ecuador** and **Peru**. The outlook is also positive for countries located in Central American and the Caribbean, especially for **Haiti**, **Mexico** and the **Dominican Republic**, even if an intense Atlantic hurricane season has caused crop damages in several countries in the subregion.",
+            "type": "text",
+            "id": "f2fea11d-14b0-4906-bdf5-a68a4fd562fe",
+            "grounding": {
+                "box": {
+                    "left": 0.5072147846221924,
+                    "top": 0.571979284286499,
+                    "right": 0.916468620300293,
+                    "bottom": 0.6868966817855835
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='029b8e07-b89f-42c4-8c5a-f20d77672a01'></a>\n\nIn **Australia**, notwithstanding some initial setbacks associated with untimely rains, production staged a three- fold recovery to 543 000 tonnes, as ample water supplies and attractive producer margins permitted plantings to rebound. By contrast, in the **United States** the 2017 season is likely to end with a 20 percent reduction in output to total 5.7 million tonnes, as competition with other crops caused plantings to contract sharply and extensive flooding problems led to additional area losses. Growth prospects for the **EU** and the **Russian Federation** were similarly dampened by area cuts in response to unattractive prices, although yield improvements may help stabilize the 2017 output in the EU at around 1.8 million tonnes.",
+            "type": "text",
+            "id": "029b8e07-b89f-42c4-8c5a-f20d77672a01",
+            "grounding": {
+                "box": {
+                    "left": 0.5068790912628174,
+                    "top": 0.6877749562263489,
+                    "right": 0.9249526262283325,
+                    "bottom": 0.904917299747467
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='c7ed8e75-9a3b-42b2-8649-74b5a191d6bf'></a>\n\n30",
+            "type": "marginalia",
+            "id": "c7ed8e75-9a3b-42b2-8649-74b5a191d6bf",
+            "grounding": {
+                "box": {
+                    "left": 0.06858888268470764,
+                    "top": 0.9606947302818298,
+                    "right": 0.09698943793773651,
+                    "bottom": 0.9834578633308411
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='cf213c37-6714-45b2-86d5-c24347e9cd38'></a>\n\nFOOD OUTLOOK\nNOVEMBER 2017",
+            "type": "text",
+            "id": "cf213c37-6714-45b2-86d5-c24347e9cd38",
+            "grounding": {
+                "box": {
+                    "left": 0.11131861805915833,
+                    "top": 0.9587535858154297,
+                    "right": 0.2209320366382599,
+                    "bottom": 0.9873702526092529
+                },
+                "page": 2
+            }
+        },
+        {
+            "markdown": "<a id='c1748543-e72b-4638-8042-9ef421b77f57'></a>\n\nMarket assessments",
+            "type": "text",
+            "id": "c1748543-e72b-4638-8042-9ef421b77f57",
+            "grounding": {
+                "box": {
+                    "left": 0.006130406633019447,
+                    "top": 0.06116718798875809,
+                    "right": 0.039964720606803894,
+                    "bottom": 0.23839765787124634
+                },
+                "page": 2
+            }
         }
+    ],
+    "splits": [
+        {
+            "class": "full",
+            "identifier": "full",
+            "pages": [
+                0,
+                1,
+                2
+            ],
+            "markdown": "<a id='2fd7c463-3457-4b87-b3ed-c8581a247f9b'></a>\n\nRICE\n\n<a id='8e30b96d-8fc9-4903-80c4-31ca5c6b02ce'></a>\n\n<::World map showing Major Rice Exporters and Importers.\n\nMajor Exporters (highlighted in yellow) include: United States, Brazil, Argentina, Uruguay, Paraguay, India, Thailand, Vietnam, and Pakistan.\n\nMajor Importers (highlighted in orange) include: most of Western and Central Europe (European Union countries), China, Japan, South Korea, Indonesia, Malaysia, Philippines, Saudi Arabia, Iran, Iraq, Turkey, Nigeria, Ivory Coast, and South Africa.\n: map::>\n\n<a id='b7927f8f-a560-4a85-a388-6d8aa10ede19'></a>\n\n# PRICES\n\n## Generally firm, although patterns vary across market segments\n\nInternational rice prices have made moderate increases in the past five months, as depicted by the FAO All Rice Price Index (2002-2004=100), rising from a June value of 209 points to 216 points in October. Despite this general firmness, quotations have not followed consistent patterns across the various rice market segments. After a prolonged period of weakness, Japonica prices have\n\n<a id='3265a224-5bca-44dc-a755-cae7dad6a6d1'></a>\n\n<::Figure 1. Export prices for higher-quality Indica rice in selected countries\n: chart\n  - Y-axis: USD per tonne, ranging from 280 to 520.\n  - X-axis: Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17.\n  - Legend:\n    - US 2/4% L.G.\n    - Thailand 100% B\n    - Viet Nam 5%\n    - Pakistan 5%\n    - India IR 5%::>\n\n<a id='969b7a29-ece1-48b3-a9be-07053c40e1e3'></a>\n\nregained momentum, as prospects of a smaller US harvest\nhave amplified the support lent by seasonal tightness and\nthe resumption of trading activities in the Far East. In the\nfragrant market, the strength manifested by Basmati prices\nearlier in the year spread to Thai Hom Mali rice values,\ncausing aromatic prices to reach multi-year highs.\n\n<a id='453fe53b-abf4-4ab7-87bb-6b0282b490c8'></a>\n\nHowever, in the Indica market, price firmness during the\nfirst half of the year was followed by considerably weaker\npatterns. This was especially the case in Asia, where prices\nfell amid signs that ample exportable availabilities existed\nto meet reviving demand from African buyers and the\n\n<a id='8c5fcef7-b80c-4437-bf7b-adf8d6579825'></a>\n\nFigure 2. Export prices for Aromatic and Japonica rice in selected countries\n<::chart: Line chart showing export prices in USD per tonne over time from October 2015 to October 2017 for four types of rice.\n\nY-axis: USD per tonne, with values ranging from 500 to 1400.\nX-axis: Time, with labels Oct 15, Feb 16, Jun 16, Oct 16, Feb 17, Jun 17, Oct 17.\n\nLegend:\n- Pakistan Basmati (solid blue line)\n- Thai Fragrant 100% B (solid orange line)\n- India Pusa Basmati (dashed blue line)\n- US 1/4% M.G. (dashed green line)\n\nTrends:\n- Pakistan Basmati prices generally increased from around 650 USD/tonne in Oct 15 to over 1100 USD/tonne by Oct 17, with a peak around Jun 17.\n- Thai Fragrant 100% B prices fluctuated, starting around 800 USD/tonne in Oct 15, dipping below 650 USD/tonne in late 2016, and then rising to around 950 USD/tonne by Oct 17.\n- India Pusa Basmati prices started around 950 USD/tonne in Oct 15, dipped to around 800 USD/tonne in early 2016, then rose significantly to a peak near 1300 USD/tonne in mid-2017, before slightly decreasing.\n- US 1/4% M.G. prices generally decreased from around 800 USD/tonne in Oct 15 to below 600 USD/tonne in late 2016, then showed a slight increase towards 800 USD/tonne by Oct 17.::>\n\n<a id='f3dfafc1-8114-444a-a268-d313ed4d6ab1'></a>\n\n28\n\n<a id='b312bc7b-b46e-40ec-9009-0c1396b77f65'></a>\n\nFOOD OUTLOOK\nNOVEMBER 2017\n\n<a id='7b209d64-558e-49e5-8f24-60c7ea084ae4'></a>\n\nMarket assessments\n\n<a id='dcd14605-c311-46ff-99ba-ee4391a86b21'></a>\n\nsurge in orders from South Asian countries affected by\npoor weather. In Thailand, the price of benchmark 100%\nB white rice dropped by 12 percent below its June value to\narrive at USD 411 per tonne in October, notwithstanding a\ngeneral strengthening of the Thai baht. Among the major\nrice exporters, only the United States saw long-grain prices\ncontinue their upward trajectory, sustained primarily by\nexpectations of a steep production decline and an upbeat\npace of foreign sales.\n\n<a id='c03786ec-29a9-4ae1-9c09-d8a17ce36cc8'></a>\n\nOn an annual basis, these tendencies brought the January–October average of the FAO All Rice Price Index to 204 points, up 4 percent from its value in the corresponding period of 2016. Most of this increase was the result of a 32 percent surge in aromatic quotations, although lower quality Indica values also posted a 3 percent increase. Prices in the other rice market segments remained slightly below their corresponding levels in the previous year.\n\n<a id='b5c8d33e-b6fa-476b-842b-ad2b60a852c9'></a>\n\nPRODUCTION\n\nGrowth prospects undermined by weather setbacks\nSince the previous Food Outlook report, a series of unfavourable climate-related events have affected main paddy crops in the Northern Hemisphere, which have now reached the harvesting stage. This has been the case in Asia, where, unlike 2016, the critical Northern Hemisphere summer months were characterized by mixed growing conditions that inhibited planting expansions. As a result, FAO's latest forecast of world rice production in 2017 points to a broadly stable output level of 500.8 million tonnes (milled basis).\n\n<a id='924904fd-44fa-4c51-8916-81bd1034bf0a'></a>\n\nFigure 3. Global paddy production and area\n<::chart: Bar chart showing global paddy production (blue bars, left Y-axis: million tonnes) and line graph showing global paddy area (orange line, right Y-axis: million ha) from 2009 to 2017.\n\n**Left Y-axis (Production in million tonnes):** 500, 556, 612, 668, 724, 780\n**Right Y-axis (Area in million ha):** 130, 137, 144, 151, 158, 165\n\n**Data:**\n| Year | Production (million tonnes) | Area (million ha) |\n|---|---|---|\n| 2009 | 675 | 156 |\n| 2011 | 705 | 162 |\n| 2013 | 730 | 164 |\n| 2015 | 720 | 156 |\n| 2016 estim. | 735 | 158 |\n| 2017 f'cast | 740 | 158 |\n::>\n\n<a id='27f29ad1-7548-49d7-87ab-9f54a9fde62d'></a>\n\nProduction in Asia is now forecast to fall 550 000 tonnes below the 2016 bumper harvest to 452.5 million tonnes.\nWithin the region, the **Republic of Korea, Japan, Nepal** and **Viet Nam** are all set to see output negatively affected by excess rains or cloudy conditions, whereas reductions in the **Democratic People's Republic of Korea** and **Sri Lanka** would be linked to abnormal dryness. A sequence of floods also dampened the outlook for **Bangladesh**, likely translating into a third successive season of little or negative production growth. In **India**, although government incentives kept Kharif crop plantings at above-normal levels, the uneven distribution of the rains caused main-crop acreage to decline by 0.9 percent year-on-year. The monsoon also left behind a mixed water supply situation that could preclude a sizeable increase in secondary crop plantings. As a result, FAO anticipates 2017 output in India to fall 1 percent below the 2016 all-time high to 109.5 million tonnes. In **China (Mainland)**, even though this year's cut in the government purchasing prices reduced Indica plantings, most of the area contraction is likely to be compensated by yield improvements and a shift away from maize cultivation in favour of still profitable Japonica rice. Thus, the country's 2017 output is seen little changed year-to-year, at 141.8 million tonnes. Among the countries that have benefitted from more favourable weather, particularly positive results are expected in **Indonesia**, where the sector continues to draw support from the Government, but also in **Thailand**, where improved price prospects and ample water supplies are likely to allow another output expansion. Record-breaking crops are also anticipated in **Cambodia, Pakistan** and the **Philippines**, with the **Islamic Republic of Iran, Iraq, the Lao People's Democratic Republic, Malaysia, Myanmar** and **Turkey** all set to gather larger crops.\n\n<a id='c8840fff-cd39-4585-af88-36e642a3a2b1'></a>\n\n<::Figure 4. Paddy production in Asia\n: bar_chart\n\nThis bar chart displays paddy production in Asia, measured in million tonnes, for the year 2016 and a forecast for 2017.\n\nY-axis: million tonnes\nValues: 0, 35, 70, 105, 140, 175, 210\n\nLegend:\n- 2016 (green bars)\n- 2017 forecast (blue bars)\n\nData:\n| Country/Region | 2016 (million tonnes) | 2017 forecast (million tonnes) |\n|:---------------|:----------------------|:-------------------------------|\n| China          | 208                   | 210                            |\n| India          | 168                   | 170                            |\n| Indonesia      | 70                    | 72                             |\n| Bangladesh     | 50                    | 50                             |\n| Viet Nam       | 40                    | 40                             |\n| Others         | 140                   | 140                            |\n::>\n\n<a id='4e34c442-de5b-47bc-ba61-faddb13495ce'></a>\n\nFOOD OUTLOOK\nNOVEMBER 2017\n\n<a id='ee7735a7-6df0-4819-b641-4a89bb8861b9'></a>\n\n29\n\n<a id='8bc55ede-ac23-48bf-a764-731e18ccaffd'></a>\n\nRICE\n\n<a id='13db7c3a-96f3-47af-889d-1f2d5d5597d9'></a>\n\n<table id=\"2-1\">\n<tr><td id=\"2-2\" colspan=\"5\">Table 1. World rice market at a glance</td></tr>\n<tr><td id=\"2-3\"></td><td id=\"2-4\">2015/16</td><td id=\"2-5\">2016/17 estim.</td><td id=\"2-6\">2017/18 f'cast</td><td id=\"2-7\">Change: 2017/18 over 2016/17</td></tr>\n<tr><td id=\"2-8\"></td><td id=\"2-9\" colspan=\"3\">million tonnes, milled equivalent</td><td id=\"2-a\">%</td></tr>\n<tr><td id=\"2-b\">WORLD BALANCE</td><td id=\"2-c\"></td><td id=\"2-d\"></td><td id=\"2-e\"></td><td id=\"2-f\"></td></tr>\n<tr><td id=\"2-g\">Production</td><td id=\"2-h\">490.9</td><td id=\"2-i\">501.0</td><td id=\"2-j\">500.8</td><td id=\"2-k\">0.0</td></tr>\n<tr><td id=\"2-l\">Trade ¹</td><td id=\"2-m\">41.5</td><td id=\"2-n\">45.0</td><td id=\"2-o\">45.4</td><td id=\"2-p\">1.0</td></tr>\n<tr><td id=\"2-q\">Total utilization</td><td id=\"2-r\">492.6</td><td id=\"2-s\">497.8</td><td id=\"2-t\">503.2</td><td id=\"2-u\">1.1</td></tr>\n<tr><td id=\"2-v\">Food</td><td id=\"2-w\">395.8</td><td id=\"2-x\">400.9</td><td id=\"2-y\">406.6</td><td id=\"2-z\">1.4</td></tr>\n<tr><td id=\"2-A\">Ending stocks²</td><td id=\"2-B\">166.5</td><td id=\"2-C\">168.5</td><td id=\"2-D\">169.2</td><td id=\"2-E\">0.4</td></tr>\n<tr><td id=\"2-F\" colspan=\"2\">SUPPLY AND DEMAND INDICATORS</td><td id=\"2-G\"></td><td id=\"2-H\"></td><td id=\"2-I\"></td></tr>\n<tr><td id=\"2-J\" colspan=\"3\">Per caput food consumption:</td><td id=\"2-K\"></td><td id=\"2-L\"></td></tr>\n<tr><td id=\"2-M\">World (kg/yr)</td><td id=\"2-N\">53.6</td><td id=\"2-O\">53.7</td><td id=\"2-P\">53.8</td><td id=\"2-Q\">0.2</td></tr>\n<tr><td id=\"2-R\">LIFDC (kg/yr)</td><td id=\"2-S\">55.1</td><td id=\"2-T\">55.1</td><td id=\"2-U\">55.2</td><td id=\"2-V\">0.2</td></tr>\n<tr><td id=\"2-W\">World stock-to-use ratio (%)</td><td id=\"2-X\">33.4</td><td id=\"2-Y\">33.5</td><td id=\"2-Z\">33.1</td><td id=\"2-10\"></td></tr>\n<tr><td id=\"2-11\">Major exporters stock-to-disappearance ratio³ (%)</td><td id=\"2-12\">19.3</td><td id=\"2-13\">18.5</td><td id=\"2-14\">16.9</td><td id=\"2-15\"></td></tr>\n<tr><td id=\"2-16\">FAO RICE PRICE INDEX (2002-2004=100)</td><td id=\"2-17\">2015</td><td id=\"2-18\">2016</td><td id=\"2-19\">2017 Jan-Oct</td><td id=\"2-1a\">Change: Jan-Oct 2017 over Jan-Oct 2016 %</td></tr>\n<tr><td id=\"2-1b\"></td><td id=\"2-1c\">211</td><td id=\"2-1d\">194</td><td id=\"2-1e\">204</td><td id=\"2-1f\">4.5</td></tr>\n</table>\n1 Calendar year exports (second year shown).\n2 May not equal the difference between supply (defined as production plus\ncarryover stocks) due to differences in individual country marketing years.\n3 Major exporters include India, Pakistan, Thailand, the United States and\nViet Nam.\n\n<a id='6410ea12-d8dc-41c9-91bb-f68fa2c344cc'></a>\n\n<table id=\"2-1g\">\n<tr><td id=\"2-1h\" colspan=\"5\">Table 2. Rice Production: leading producers *</td></tr>\n<tr><td id=\"2-1i\"></td><td id=\"2-1j\">2015</td><td id=\"2-1k\">2016 estim.</td><td id=\"2-1l\">2017 f.cast</td><td id=\"2-1m\">Change: 2017 over 2016</td></tr>\n<tr><td id=\"2-1n\"></td><td id=\"2-1o\" colspan=\"3\">million tonnes, milled equivalent</td><td id=\"2-1p\">%</td></tr>\n<tr><td id=\"2-1q\">China (Mainland)</td><td id=\"2-1r\">142.6</td><td id=\"2-1s\">141.7</td><td id=\"2-1t\">141.8</td><td id=\"2-1u\">0.0</td></tr>\n<tr><td id=\"2-1v\">India</td><td id=\"2-1w\">104.4</td><td id=\"2-1x\">110.2</td><td id=\"2-1y\">109.5</td><td id=\"2-1z\">-0.6</td></tr>\n<tr><td id=\"2-1A\">Indonesia</td><td id=\"2-1B\">45.8</td><td id=\"2-1C\">45.6</td><td id=\"2-1D\">46.6</td><td id=\"2-1E\">2.1</td></tr>\n<tr><td id=\"2-1F\">Bangladesh</td><td id=\"2-1G\">35.0</td><td id=\"2-1H\">34.7</td><td id=\"2-1I\">34.1</td><td id=\"2-1J\">-1.7</td></tr>\n<tr><td id=\"2-1K\">Viet Nam</td><td id=\"2-1L\">29.3</td><td id=\"2-1M\">28.3</td><td id=\"2-1N\">28.2</td><td id=\"2-1O\">-0.6</td></tr>\n<tr><td id=\"2-1P\">Thailand</td><td id=\"2-1Q\">18.2</td><td id=\"2-1R\">21.6</td><td id=\"2-1S\">22.3</td><td id=\"2-1T\">3.2</td></tr>\n<tr><td id=\"2-1U\">Myanmar</td><td id=\"2-1V\">16.5</td><td id=\"2-1W\">17.1</td><td id=\"2-1X\">17.3</td><td id=\"2-1Y\">1.2</td></tr>\n<tr><td id=\"2-1Z\">Philippines</td><td id=\"2-20\">11.4</td><td id=\"2-21\">12.1</td><td id=\"2-22\">12.6</td><td id=\"2-23\">3.7</td></tr>\n<tr><td id=\"2-24\">Brazil</td><td id=\"2-25\">8.5</td><td id=\"2-26\">7.2</td><td id=\"2-27\">8.4</td><td id=\"2-28\">16.3</td></tr>\n<tr><td id=\"2-29\">Japan</td><td id=\"2-2a\">7.6</td><td id=\"2-2b\">7.7</td><td id=\"2-2c\">7.6</td><td id=\"2-2d\">-1.8</td></tr>\n<tr><td id=\"2-2e\">Pakistan</td><td id=\"2-2f\">6.8</td><td id=\"2-2g\">6.8</td><td id=\"2-2h\">7.2</td><td id=\"2-2i\">4.9</td></tr>\n<tr><td id=\"2-2j\">United States</td><td id=\"2-2k\">6.1</td><td id=\"2-2l\">7.1</td><td id=\"2-2m\">5.7</td><td id=\"2-2n\">-20.3</td></tr>\n<tr><td id=\"2-2o\">Cambodia</td><td id=\"2-2p\">5.6</td><td id=\"2-2q\">6.0</td><td id=\"2-2r\">6.1</td><td id=\"2-2s\">1.9</td></tr>\n<tr><td id=\"2-2t\">Egypt</td><td id=\"2-2u\">4.1</td><td id=\"2-2v\">4.3</td><td id=\"2-2w\">4.4</td><td id=\"2-2x\">1.3</td></tr>\n<tr><td id=\"2-2y\">Korea Rep. of</td><td id=\"2-2z\">4.3</td><td id=\"2-2A\">4.2</td><td id=\"2-2B\">4.0</td><td id=\"2-2C\">-5.8</td></tr>\n<tr><td id=\"2-2D\">World</td><td id=\"2-2E\">490.9</td><td id=\"2-2F\">501.0</td><td id=\"2-2G\">500.8</td><td id=\"2-2H\">0.0</td></tr>\n</table>\n* Countries listed according to their position in global production\n(average 2015-2017).\n\n<a id='7a7ec6db-32a9-4dce-ac58-b539e7270b55'></a>\n\nAggregate output in Africa is forecast to reach\n20.3 million tonnes in 2017, 1 percent more than the 2016\nall-time high. Most of the region's growth is predicted to\nconcentrate in West Africa, as generally plentiful rains have\nenabled producers in the subregion to respond to attractive\nprices and government assistance programmes by expanding\nplantings. With the exception of **Burkina Faso**, **Guinea**\n\n<a id='017f9bcf-69f5-45ad-a2b7-0d302fd27cfb'></a>\n\nBissau and **Mauritania**, most West African countries are anticipated to end the season with positive results. Particularly strong gains are likely in **Ghana**, **Nigeria**, **Mali** and **Senegal**. After two successive years of unseasonable dryness, more normal rainfall patterns allowed output to recover in **Malawi**,\n\n<a id='7b966b9d-2f1b-40c0-b1f7-e57df35f5976'></a>\n\n**Mozambique** and **Zambia**, while better yields are expected to be behind a small expansion in **Egypt**. The outlook is more downcast elsewhere in the continent. This would be namely the case of **Madagascar**, where production is seen falling to a 13-year low of 2.2 million tonnes as a result of severe dryness and damages caused by cyclone Enawo. Crops in the **United Republic of Tanzania** were similarly marred by erratic rains early in the season, fueling expectations of output falling to 2.0 million tonnes, 10 percent short of heights attained in 2016.\n\n<a id='2813f7ae-7798-48c5-9bc8-23bca4c74208'></a>\n\nIn Latin America and the Caribbean, 2017 production\nis predicted to reach a record level of 19.2 million tonnes,\n7 percent more than the 2016 level. In South America,\nwhere most countries have already concluded the season,\ngenerally favourable growing conditions boosted yields,\nmore than offsetting area cuts instigated by tight profit\nmargins. In **Brazil**, production rebounded by 16 percent\nto 8.4 million tonnes. Output also expanded in **Colombia**,\n\n<a id='f2fea11d-14b0-4906-bdf5-a68a4fd562fe'></a>\n\n**Guyana** and **Uruguay**, more than compensating for reductions in **Argentina**, **Chile**, **Ecuador** and **Peru**. The outlook is also positive for countries located in Central American and the Caribbean, especially for **Haiti**, **Mexico** and the **Dominican Republic**, even if an intense Atlantic hurricane season has caused crop damages in several countries in the subregion.\n\n<a id='029b8e07-b89f-42c4-8c5a-f20d77672a01'></a>\n\nIn **Australia**, notwithstanding some initial setbacks associated with untimely rains, production staged a three- fold recovery to 543 000 tonnes, as ample water supplies and attractive producer margins permitted plantings to rebound. By contrast, in the **United States** the 2017 season is likely to end with a 20 percent reduction in output to total 5.7 million tonnes, as competition with other crops caused plantings to contract sharply and extensive flooding problems led to additional area losses. Growth prospects for the **EU** and the **Russian Federation** were similarly dampened by area cuts in response to unattractive prices, although yield improvements may help stabilize the 2017 output in the EU at around 1.8 million tonnes.\n\n<a id='c7ed8e75-9a3b-42b2-8649-74b5a191d6bf'></a>\n\n30\n\n<a id='cf213c37-6714-45b2-86d5-c24347e9cd38'></a>\n\nFOOD OUTLOOK\nNOVEMBER 2017\n\n<a id='c1748543-e72b-4638-8042-9ef421b77f57'></a>\n\nMarket assessments",
+            "chunks": [
+                "2fd7c463-3457-4b87-b3ed-c8581a247f9b",
+                "8e30b96d-8fc9-4903-80c4-31ca5c6b02ce",
+                "b7927f8f-a560-4a85-a388-6d8aa10ede19",
+                "3265a224-5bca-44dc-a755-cae7dad6a6d1",
+                "969b7a29-ece1-48b3-a9be-07053c40e1e3",
+                "453fe53b-abf4-4ab7-87bb-6b0282b490c8",
+                "8c5fcef7-b80c-4437-bf7b-adf8d6579825",
+                "f3dfafc1-8114-444a-a268-d313ed4d6ab1",
+                "b312bc7b-b46e-40ec-9009-0c1396b77f65",
+                "7b209d64-558e-49e5-8f24-60c7ea084ae4",
+                "dcd14605-c311-46ff-99ba-ee4391a86b21",
+                "c03786ec-29a9-4ae1-9c09-d8a17ce36cc8",
+                "b5c8d33e-b6fa-476b-842b-ad2b60a852c9",
+                "924904fd-44fa-4c51-8916-81bd1034bf0a",
+                "27f29ad1-7548-49d7-87ab-9f54a9fde62d",
+                "c8840fff-cd39-4585-af88-36e642a3a2b1",
+                "4e34c442-de5b-47bc-ba61-faddb13495ce",
+                "ee7735a7-6df0-4819-b641-4a89bb8861b9",
+                "8bc55ede-ac23-48bf-a764-731e18ccaffd",
+                "13db7c3a-96f3-47af-889d-1f2d5d5597d9",
+                "6410ea12-d8dc-41c9-91bb-f68fa2c344cc",
+                "7a7ec6db-32a9-4dce-ac58-b539e7270b55",
+                "017f9bcf-69f5-45ad-a2b7-0d302fd27cfb",
+                "7b966b9d-2f1b-40c0-b1f7-e57df35f5976",
+                "2813f7ae-7798-48c5-9bc8-23bca4c74208",
+                "f2fea11d-14b0-4906-bdf5-a68a4fd562fe",
+                "029b8e07-b89f-42c4-8c5a-f20d77672a01",
+                "c7ed8e75-9a3b-42b2-8649-74b5a191d6bf",
+                "cf213c37-6714-45b2-86d5-c24347e9cd38",
+                "c1748543-e72b-4638-8042-9ef421b77f57"
+            ]
+        }
+    ],
+    "grounding": {
+        "2fd7c463-3457-4b87-b3ed-c8581a247f9b": {
+            "box": {
+                "left": 0.4413256347179413,
+                "top": 0.06797243654727936,
+                "right": 0.5587649345397949,
+                "bottom": 0.1064845472574234
+            },
+            "page": 0,
+            "type": "chunkText"
+        },
+        "8e30b96d-8fc9-4903-80c4-31ca5c6b02ce": {
+            "box": {
+                "left": 0.2092166244983673,
+                "top": 0.15322786569595337,
+                "right": 0.7776795625686646,
+                "bottom": 0.3821597099304199
+            },
+            "page": 0,
+            "type": "chunkFigure"
+        },
+        "b7927f8f-a560-4a85-a388-6d8aa10ede19": {
+            "box": {
+                "left": 0.07265205681324005,
+                "top": 0.4326546788215637,
+                "right": 0.49145907163619995,
+                "bottom": 0.6237313151359558
+            },
+            "page": 0,
+            "type": "chunkText"
+        },
+        "3265a224-5bca-44dc-a755-cae7dad6a6d1": {
+            "box": {
+                "left": 0.07444153726100922,
+                "top": 0.6295292973518372,
+                "right": 0.49440211057662964,
+                "bottom": 0.9203999638557434
+            },
+            "page": 0,
+            "type": "chunkFigure"
+        },
+        "969b7a29-ece1-48b3-a9be-07053c40e1e3": {
+            "box": {
+                "left": 0.505516767501831,
+                "top": 0.43821650743484497,
+                "right": 0.9183974266052246,
+                "bottom": 0.5371754765510559
+            },
+            "page": 0,
+            "type": "chunkText"
+        },
+        "453fe53b-abf4-4ab7-87bb-6b0282b490c8": {
+            "box": {
+                "left": 0.5063175559043884,
+                "top": 0.5370562076568604,
+                "right": 0.9207043051719666,
+                "bottom": 0.6226726770401001
+            },
+            "page": 0,
+            "type": "chunkText"
+        },
+        "8c5fcef7-b80c-4437-bf7b-adf8d6579825": {
+            "box": {
+                "left": 0.5068329572677612,
+                "top": 0.6301090717315674,
+                "right": 0.9225363731384277,
+                "bottom": 0.9195836782455444
+            },
+            "page": 0,
+            "type": "chunkFigure"
+        },
+        "f3dfafc1-8114-444a-a268-d313ed4d6ab1": {
+            "box": {
+                "left": 0.0672086849808693,
+                "top": 0.9597266912460327,
+                "right": 0.0976908728480339,
+                "bottom": 0.9840233325958252
+            },
+            "page": 0,
+            "type": "chunkMarginalia"
+        },
+        "b312bc7b-b46e-40ec-9009-0c1396b77f65": {
+            "box": {
+                "left": 0.10999414324760437,
+                "top": 0.9579454660415649,
+                "right": 0.22267475724220276,
+                "bottom": 0.9880040884017944
+            },
+            "page": 0,
+            "type": "chunkText"
+        },
+        "7b209d64-558e-49e5-8f24-60c7ea084ae4": {
+            "box": {
+                "left": 0.00267910398542881,
+                "top": 0.05394943058490753,
+                "right": 0.04231513291597366,
+                "bottom": 0.2452695518732071
+            },
+            "page": 0,
+            "type": "chunkMarginalia"
+        },
+        "dcd14605-c311-46ff-99ba-ee4391a86b21": {
+            "box": {
+                "left": 0.07239234447479248,
+                "top": 0.07030688971281052,
+                "right": 0.48879802227020264,
+                "bottom": 0.22217833995819092
+            },
+            "page": 1,
+            "type": "chunkText"
+        },
+        "c03786ec-29a9-4ae1-9c09-d8a17ce36cc8": {
+            "box": {
+                "left": 0.07253588736057281,
+                "top": 0.22162112593650818,
+                "right": 0.49136728048324585,
+                "bottom": 0.3741077482700348
+            },
+            "page": 1,
+            "type": "chunkText"
+        },
+        "b5c8d33e-b6fa-476b-842b-ad2b60a852c9": {
+            "box": {
+                "left": 0.07289041578769684,
+                "top": 0.3829781711101532,
+                "right": 0.49285781383514404,
+                "bottom": 0.6233700513839722
+            },
+            "page": 1,
+            "type": "chunkText"
+        },
+        "924904fd-44fa-4c51-8916-81bd1034bf0a": {
+            "box": {
+                "left": 0.07523415982723236,
+                "top": 0.6359857320785522,
+                "right": 0.4937973618507385,
+                "bottom": 0.9196977615356445
+            },
+            "page": 1,
+            "type": "chunkFigure"
+        },
+        "27f29ad1-7548-49d7-87ab-9f54a9fde62d": {
+            "box": {
+                "left": 0.503377377986908,
+                "top": 0.069964200258255,
+                "right": 0.9242146611213684,
+                "bottom": 0.6221667528152466
+            },
+            "page": 1,
+            "type": "chunkText"
+        },
+        "c8840fff-cd39-4585-af88-36e642a3a2b1": {
+            "box": {
+                "left": 0.5056472420692444,
+                "top": 0.6364921927452087,
+                "right": 0.9225232005119324,
+                "bottom": 0.9187692999839783
+            },
+            "page": 1,
+            "type": "chunkFigure"
+        },
+        "4e34c442-de5b-47bc-ba61-faddb13495ce": {
+            "box": {
+                "left": 0.7825024127960205,
+                "top": 0.9588004946708679,
+                "right": 0.8907821178436279,
+                "bottom": 0.9866381287574768
+            },
+            "page": 1,
+            "type": "chunkText"
+        },
+        "ee7735a7-6df0-4819-b641-4a89bb8861b9": {
+            "box": {
+                "left": 0.9020688533782959,
+                "top": 0.963290274143219,
+                "right": 0.9282978773117065,
+                "bottom": 0.9829795956611633
+            },
+            "page": 1,
+            "type": "chunkMarginalia"
+        },
+        "8bc55ede-ac23-48bf-a764-731e18ccaffd": {
+            "box": {
+                "left": 0.9549869298934937,
+                "top": 0.07841575145721436,
+                "right": 1.0006824731826782,
+                "bottom": 0.30112648010253906
+            },
+            "page": 1,
+            "type": "chunkMarginalia"
+        },
+        "13db7c3a-96f3-47af-889d-1f2d5d5597d9": {
+            "box": {
+                "left": 0.07328887283802032,
+                "top": 0.06717337667942047,
+                "right": 0.4923490881919861,
+                "bottom": 0.5095303654670715
+            },
+            "page": 2,
+            "type": "chunkTable"
+        },
+        "2-1": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.07399012073813453,
+                "right": 0.487323352768974,
+                "bottom": 0.4525366825993373
+            },
+            "page": 2,
+            "type": "table"
+        },
+        "2-2": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.07399012073813453,
+                "right": 0.48737870387354487,
+                "bottom": 0.1631469569298507
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-3": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.11036026504423058,
+                "right": 0.211000647576987,
+                "bottom": 0.1631469569298507
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-4": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.11036026504423058,
+                "right": 0.2850764113714126,
+                "bottom": 0.1631469569298507
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-5": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.11036026504423058,
+                "right": 0.3481809667870932,
+                "bottom": 0.1631469569298507
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-6": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.11036026504423058,
+                "right": 0.4021482687657745,
+                "bottom": 0.1631469569298507
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-7": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.11036026504423058,
+                "right": 0.48737870387354487,
+                "bottom": 0.1631469569298507
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-8": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.1631469569298507,
+                "right": 0.211000647576987,
+                "bottom": 0.17883653269131905
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-9": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.1631469569298507,
+                "right": 0.48737870387354487,
+                "bottom": 0.19326296704351842
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-a": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.1631469569298507,
+                "right": 0.48737870387354487,
+                "bottom": 0.17883653269131905
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-b": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.17883653269131905,
+                "right": 0.211000647576987,
+                "bottom": 0.19326296704351842
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-c": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.17883653269131905,
+                "right": 0.2850764113714126,
+                "bottom": 0.19326296704351842
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-d": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.17883653269131905,
+                "right": 0.3481809667870932,
+                "bottom": 0.19326296704351842
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-e": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.17883653269131905,
+                "right": 0.4021482687657745,
+                "bottom": 0.19326296704351842
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-f": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.17883653269131905,
+                "right": 0.48737870387354487,
+                "bottom": 0.19326296704351842
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-g": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.19326296704351842,
+                "right": 0.211000647576987,
+                "bottom": 0.20837346786393285
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-h": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.19326296704351842,
+                "right": 0.2850764113714126,
+                "bottom": 0.20837346786393285
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-i": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.19326296704351842,
+                "right": 0.3481809667870932,
+                "bottom": 0.20837346786393285
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-j": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.19326296704351842,
+                "right": 0.4021482687657745,
+                "bottom": 0.20837346786393285
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-k": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.19326296704351842,
+                "right": 0.48737870387354487,
+                "bottom": 0.20837346786393285
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-l": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.20837346786393285,
+                "right": 0.211000647576987,
+                "bottom": 0.22434338576817892
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-m": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.20837346786393285,
+                "right": 0.2850764113714126,
+                "bottom": 0.22434338576817892
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-n": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.20837346786393285,
+                "right": 0.3481809667870932,
+                "bottom": 0.22434338576817892
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-o": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.20837346786393285,
+                "right": 0.4021482687657745,
+                "bottom": 0.22434338576817892
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-p": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.20837346786393285,
+                "right": 0.48737870387354487,
+                "bottom": 0.22434338576817892
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-q": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.22434338576817892,
+                "right": 0.211000647576987,
+                "bottom": 0.23967176641900423
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-r": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.22434338576817892,
+                "right": 0.2850764113714126,
+                "bottom": 0.23967176641900423
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-s": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.22434338576817892,
+                "right": 0.3481809667870932,
+                "bottom": 0.23967176641900423
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-t": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.22434338576817892,
+                "right": 0.4021482687657745,
+                "bottom": 0.23967176641900423
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-u": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.22434338576817892,
+                "right": 0.48737870387354487,
+                "bottom": 0.23967176641900423
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-v": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.23967176641900423,
+                "right": 0.211000647576987,
+                "bottom": 0.2547930511506715
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-w": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.23967176641900423,
+                "right": 0.2850764113714126,
+                "bottom": 0.2547930511506715
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-x": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.23967176641900423,
+                "right": 0.3481809667870932,
+                "bottom": 0.2547930511506715
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-y": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.23967176641900423,
+                "right": 0.4021482687657745,
+                "bottom": 0.2547930511506715
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-z": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.23967176641900423,
+                "right": 0.48737870387354487,
+                "bottom": 0.2547930511506715
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-A": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.2547930511506715,
+                "right": 0.211000647576987,
+                "bottom": 0.2732523650963339
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-B": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.2547930511506715,
+                "right": 0.2850764113714126,
+                "bottom": 0.2732523650963339
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-C": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.2547930511506715,
+                "right": 0.3481809667870932,
+                "bottom": 0.2732523650963339
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-D": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.2547930511506715,
+                "right": 0.4021482687657745,
+                "bottom": 0.2732523650963339
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-E": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.2547930511506715,
+                "right": 0.48737870387354487,
+                "bottom": 0.2732523650963339
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-F": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.2732523650963339,
+                "right": 0.3481809667870932,
+                "bottom": 0.3034712310481371
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-G": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.2732523650963339,
+                "right": 0.3481809667870932,
+                "bottom": 0.2875342713078668
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-H": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.2732523650963339,
+                "right": 0.4021482687657745,
+                "bottom": 0.2875342713078668
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-I": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.2732523650963339,
+                "right": 0.48737870387354487,
+                "bottom": 0.2875342713078668
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-J": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.2875342713078668,
+                "right": 0.4021482687657745,
+                "bottom": 0.31953701765975584
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-K": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.2875342713078668,
+                "right": 0.4021482687657745,
+                "bottom": 0.3034712310481371
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-L": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.2875342713078668,
+                "right": 0.48737870387354487,
+                "bottom": 0.3034712310481371
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-M": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.3034712310481371,
+                "right": 0.211000647576987,
+                "bottom": 0.31953701765975584
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-N": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.3034712310481371,
+                "right": 0.2850764113714126,
+                "bottom": 0.31953701765975584
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-O": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.3034712310481371,
+                "right": 0.3481809667870932,
+                "bottom": 0.31953701765975584
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-P": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.3034712310481371,
+                "right": 0.4021482687657745,
+                "bottom": 0.31953701765975584
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-Q": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.3034712310481371,
+                "right": 0.48737870387354487,
+                "bottom": 0.31953701765975584
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-R": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.31953701765975584,
+                "right": 0.211000647576987,
+                "bottom": 0.33543144818523185
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-S": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.31953701765975584,
+                "right": 0.2850764113714126,
+                "bottom": 0.33543144818523185
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-T": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.31953701765975584,
+                "right": 0.3481809667870932,
+                "bottom": 0.33543144818523185
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-U": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.31953701765975584,
+                "right": 0.4021482687657745,
+                "bottom": 0.33543144818523185
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-V": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.31953701765975584,
+                "right": 0.48737870387354487,
+                "bottom": 0.33543144818523185
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-W": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.33543144818523185,
+                "right": 0.211000647576987,
+                "bottom": 0.3502475139519525
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-X": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.33543144818523185,
+                "right": 0.2850764113714126,
+                "bottom": 0.3502475139519525
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-Y": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.33543144818523185,
+                "right": 0.3481809667870932,
+                "bottom": 0.3502475139519525
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-Z": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.33543144818523185,
+                "right": 0.4021482687657745,
+                "bottom": 0.3502475139519525
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-10": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.33543144818523185,
+                "right": 0.48737870387354487,
+                "bottom": 0.3502475139519525
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-11": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.3502475139519525,
+                "right": 0.211000647576987,
+                "bottom": 0.3775830942530325
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-12": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.3502475139519525,
+                "right": 0.2850764113714126,
+                "bottom": 0.3775830942530325
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-13": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.3502475139519525,
+                "right": 0.3481809667870932,
+                "bottom": 0.3775830942530325
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-14": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.3502475139519525,
+                "right": 0.4021482687657745,
+                "bottom": 0.3775830942530325
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-15": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.3502475139519525,
+                "right": 0.48737870387354487,
+                "bottom": 0.3775830942530325
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-16": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.3775830942530325,
+                "right": 0.211000647576987,
+                "bottom": 0.43679090657665753
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-17": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.3775830942530325,
+                "right": 0.2850764113714126,
+                "bottom": 0.43679090657665753
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-18": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.3775830942530325,
+                "right": 0.3481809667870932,
+                "bottom": 0.43679090657665753
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-19": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.3775830942530325,
+                "right": 0.4021482687657745,
+                "bottom": 0.43679090657665753
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1a": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.3775830942530325,
+                "right": 0.48737870387354487,
+                "bottom": 0.43679090657665753
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1b": {
+            "box": {
+                "left": 0.08019108735702443,
+                "top": 0.43679090657665753,
+                "right": 0.211000647576987,
+                "bottom": 0.4525366825993373
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1c": {
+            "box": {
+                "left": 0.211000647576987,
+                "top": 0.43679090657665753,
+                "right": 0.2850764113714126,
+                "bottom": 0.4525366825993373
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1d": {
+            "box": {
+                "left": 0.2850764113714126,
+                "top": 0.43679090657665753,
+                "right": 0.3481809667870932,
+                "bottom": 0.4525366825993373
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1e": {
+            "box": {
+                "left": 0.3481809667870932,
+                "top": 0.43679090657665753,
+                "right": 0.4021482687657745,
+                "bottom": 0.4525366825993373
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1f": {
+            "box": {
+                "left": 0.4021482687657745,
+                "top": 0.43679090657665753,
+                "right": 0.48737870387354487,
+                "bottom": 0.4525366825993373
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "6410ea12-d8dc-41c9-91bb-f68fa2c344cc": {
+            "box": {
+                "left": 0.07396242022514343,
+                "top": 0.5395165681838989,
+                "right": 0.4920360743999481,
+                "bottom": 0.9200432300567627
+            },
+            "page": 2,
+            "type": "chunkTable"
+        },
+        "2-1g": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.5435035012125934,
+                "right": 0.48789306941057475,
+                "bottom": 0.8894908276747131
+            },
+            "page": 2,
+            "type": "table"
+        },
+        "2-1h": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.5435035012125934,
+                "right": 0.48691746048746154,
+                "bottom": 0.6234590804690061
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1i": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.5823975258219845,
+                "right": 0.1922519931674742,
+                "bottom": 0.6234590804690061
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1j": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.5823975258219845,
+                "right": 0.27164049658910017,
+                "bottom": 0.6234590804690061
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1k": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.5823975258219845,
+                "right": 0.3372771778582546,
+                "bottom": 0.6234590804690061
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1l": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.5823975258219845,
+                "right": 0.4063030479248937,
+                "bottom": 0.6234590804690061
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1m": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.5823975258219845,
+                "right": 0.48691746048746154,
+                "bottom": 0.6234590804690061
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1n": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.6234590804690061,
+                "right": 0.1922519931674742,
+                "bottom": 0.6423852184197152
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1o": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.6234590804690061,
+                "right": 0.48691746048746154,
+                "bottom": 0.6571157676880368
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1p": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.6234590804690061,
+                "right": 0.48691746048746154,
+                "bottom": 0.6423852184197152
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1q": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.6423852184197152,
+                "right": 0.1922519931674742,
+                "bottom": 0.6571157676880368
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1r": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.6423852184197152,
+                "right": 0.27164049658910017,
+                "bottom": 0.6571157676880368
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1s": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.6423852184197152,
+                "right": 0.3372771778582546,
+                "bottom": 0.6571157676880368
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1t": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.6423852184197152,
+                "right": 0.4063030479248937,
+                "bottom": 0.6571157676880368
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1u": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.6423852184197152,
+                "right": 0.48691746048746154,
+                "bottom": 0.6571157676880368
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1v": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.6571157676880368,
+                "right": 0.1922519931674742,
+                "bottom": 0.6717653565682014
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1w": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.6571157676880368,
+                "right": 0.27164049658910017,
+                "bottom": 0.6717653565682014
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1x": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.6571157676880368,
+                "right": 0.3372771778582546,
+                "bottom": 0.6717653565682014
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1y": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.6571157676880368,
+                "right": 0.4063030479248937,
+                "bottom": 0.6717653565682014
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1z": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.6571157676880368,
+                "right": 0.48691746048746154,
+                "bottom": 0.6717653565682014
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1A": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.6717653565682014,
+                "right": 0.1922519931674742,
+                "bottom": 0.6871883842258839
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1B": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.6717653565682014,
+                "right": 0.27164049658910017,
+                "bottom": 0.6871883842258839
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1C": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.6717653565682014,
+                "right": 0.3372771778582546,
+                "bottom": 0.6871883842258839
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1D": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.6717653565682014,
+                "right": 0.4063030479248937,
+                "bottom": 0.6871883842258839
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1E": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.6717653565682014,
+                "right": 0.48691746048746154,
+                "bottom": 0.6871883842258839
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1F": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.6871883842258839,
+                "right": 0.1922519931674742,
+                "bottom": 0.7035439136116786
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1G": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.6871883842258839,
+                "right": 0.27164049658910017,
+                "bottom": 0.7035439136116786
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1H": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.6871883842258839,
+                "right": 0.3372771778582546,
+                "bottom": 0.7035439136116786
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1I": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.6871883842258839,
+                "right": 0.4063030479248937,
+                "bottom": 0.7035439136116786
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1J": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.6871883842258839,
+                "right": 0.48691746048746154,
+                "bottom": 0.7035439136116786
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1K": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.7035439136116786,
+                "right": 0.1922519931674742,
+                "bottom": 0.7181845094132875
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1L": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.7035439136116786,
+                "right": 0.27164049658910017,
+                "bottom": 0.7181845094132875
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1M": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.7035439136116786,
+                "right": 0.3372771778582546,
+                "bottom": 0.7181845094132875
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1N": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.7035439136116786,
+                "right": 0.4063030479248937,
+                "bottom": 0.7181845094132875
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1O": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.7035439136116786,
+                "right": 0.48691746048746154,
+                "bottom": 0.7181845094132875
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1P": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.7181845094132875,
+                "right": 0.1922519931674742,
+                "bottom": 0.7337564502040266
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1Q": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.7181845094132875,
+                "right": 0.27164049658910017,
+                "bottom": 0.7337564502040266
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1R": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.7181845094132875,
+                "right": 0.3372771778582546,
+                "bottom": 0.7337564502040266
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1S": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.7181845094132875,
+                "right": 0.4063030479248937,
+                "bottom": 0.7337564502040266
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1T": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.7181845094132875,
+                "right": 0.48691746048746154,
+                "bottom": 0.7337564502040266
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1U": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.7337564502040266,
+                "right": 0.1922519931674742,
+                "bottom": 0.74994510298081
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1V": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.7337564502040266,
+                "right": 0.27164049658910017,
+                "bottom": 0.74994510298081
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1W": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.7337564502040266,
+                "right": 0.3372771778582546,
+                "bottom": 0.74994510298081
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1X": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.7337564502040266,
+                "right": 0.4063030479248937,
+                "bottom": 0.74994510298081
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1Y": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.7337564502040266,
+                "right": 0.48691746048746154,
+                "bottom": 0.74994510298081
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-1Z": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.74994510298081,
+                "right": 0.1922519931674742,
+                "bottom": 0.7653977068665796
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-20": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.74994510298081,
+                "right": 0.27164049658910017,
+                "bottom": 0.7653977068665796
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-21": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.74994510298081,
+                "right": 0.3372771778582546,
+                "bottom": 0.7653977068665796
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-22": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.74994510298081,
+                "right": 0.4063030479248937,
+                "bottom": 0.7653977068665796
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-23": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.74994510298081,
+                "right": 0.48691746048746154,
+                "bottom": 0.7653977068665796
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-24": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.7653977068665796,
+                "right": 0.1922519931674742,
+                "bottom": 0.7796607521369481
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-25": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.7653977068665796,
+                "right": 0.27164049658910017,
+                "bottom": 0.7796607521369481
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-26": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.7653977068665796,
+                "right": 0.3372771778582546,
+                "bottom": 0.7796607521369481
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-27": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.7653977068665796,
+                "right": 0.4063030479248937,
+                "bottom": 0.7796607521369481
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-28": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.7653977068665796,
+                "right": 0.48691746048746154,
+                "bottom": 0.7796607521369481
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-29": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.7796607521369481,
+                "right": 0.1922519931674742,
+                "bottom": 0.7959643983772295
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2a": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.7796607521369481,
+                "right": 0.27164049658910017,
+                "bottom": 0.7959643983772295
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2b": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.7796607521369481,
+                "right": 0.3372771778582546,
+                "bottom": 0.7959643983772295
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2c": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.7796607521369481,
+                "right": 0.4063030479248937,
+                "bottom": 0.7959643983772295
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2d": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.7796607521369481,
+                "right": 0.48691746048746154,
+                "bottom": 0.7959643983772295
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2e": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.7959643983772295,
+                "right": 0.1922519931674742,
+                "bottom": 0.8107205093089362
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2f": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.7959643983772295,
+                "right": 0.27164049658910017,
+                "bottom": 0.8107205093089362
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2g": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.7959643983772295,
+                "right": 0.3372771778582546,
+                "bottom": 0.8107205093089362
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2h": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.7959643983772295,
+                "right": 0.4063030479248937,
+                "bottom": 0.8107205093089362
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2i": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.7959643983772295,
+                "right": 0.48691746048746154,
+                "bottom": 0.8107205093089362
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2j": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.8107205093089362,
+                "right": 0.1922519931674742,
+                "bottom": 0.8263373701301404
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2k": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.8107205093089362,
+                "right": 0.27164049658910017,
+                "bottom": 0.8263373701301404
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2l": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.8107205093089362,
+                "right": 0.3372771778582546,
+                "bottom": 0.8263373701301404
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2m": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.8107205093089362,
+                "right": 0.4063030479248937,
+                "bottom": 0.8263373701301404
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2n": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.8107205093089362,
+                "right": 0.48691746048746154,
+                "bottom": 0.8263373701301404
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2o": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.8263373701301404,
+                "right": 0.1922519931674742,
+                "bottom": 0.8417958937977588
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2p": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.8263373701301404,
+                "right": 0.27164049658910017,
+                "bottom": 0.8417958937977588
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2q": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.8263373701301404,
+                "right": 0.3372771778582546,
+                "bottom": 0.8417958937977588
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2r": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.8263373701301404,
+                "right": 0.4063030479248937,
+                "bottom": 0.8417958937977588
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2s": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.8263373701301404,
+                "right": 0.48691746048746154,
+                "bottom": 0.8417958937977588
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2t": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.8417958937977588,
+                "right": 0.1922519931674742,
+                "bottom": 0.8583141037786106
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2u": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.8417958937977588,
+                "right": 0.27164049658910017,
+                "bottom": 0.8583141037786106
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2v": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.8417958937977588,
+                "right": 0.3372771778582546,
+                "bottom": 0.8583141037786106
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2w": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.8417958937977588,
+                "right": 0.4063030479248937,
+                "bottom": 0.8583141037786106
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2x": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.8417958937977588,
+                "right": 0.48691746048746154,
+                "bottom": 0.8583141037786106
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2y": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.8583141037786106,
+                "right": 0.1922519931674742,
+                "bottom": 0.8734738939338555
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2z": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.8583141037786106,
+                "right": 0.27164049658910017,
+                "bottom": 0.8734738939338555
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2A": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.8583141037786106,
+                "right": 0.3372771778582546,
+                "bottom": 0.8734738939338555
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2B": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.8583141037786106,
+                "right": 0.4063030479248937,
+                "bottom": 0.8734738939338555
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2C": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.8583141037786106,
+                "right": 0.48691746048746154,
+                "bottom": 0.8734738939338555
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2D": {
+            "box": {
+                "left": 0.07935487943061226,
+                "top": 0.8734738939338555,
+                "right": 0.1922519931674742,
+                "bottom": 0.8894908276747131
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2E": {
+            "box": {
+                "left": 0.1922519931674742,
+                "top": 0.8734738939338555,
+                "right": 0.27164049658910017,
+                "bottom": 0.8894908276747131
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2F": {
+            "box": {
+                "left": 0.27164049658910017,
+                "top": 0.8734738939338555,
+                "right": 0.3372771778582546,
+                "bottom": 0.8894908276747131
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2G": {
+            "box": {
+                "left": 0.3372771778582546,
+                "top": 0.8734738939338555,
+                "right": 0.4063030479248937,
+                "bottom": 0.8894908276747131
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "2-2H": {
+            "box": {
+                "left": 0.4063030479248937,
+                "top": 0.8734738939338555,
+                "right": 0.48691746048746154,
+                "bottom": 0.8894908276747131
+            },
+            "page": 2,
+            "type": "tableCell"
+        },
+        "7a7ec6db-32a9-4dce-ac58-b539e7270b55": {
+            "box": {
+                "left": 0.5058393478393555,
+                "top": 0.07109583914279938,
+                "right": 0.9192945957183838,
+                "bottom": 0.18774481117725372
+            },
+            "page": 2,
+            "type": "chunkText"
+        },
+        "017f9bcf-69f5-45ad-a2b7-0d302fd27cfb": {
+            "box": {
+                "left": 0.5056799650192261,
+                "top": 0.18845492601394653,
+                "right": 0.925433874130249,
+                "bottom": 0.27192720770835876
+            },
+            "page": 2,
+            "type": "chunkText"
+        },
+        "7b966b9d-2f1b-40c0-b1f7-e57df35f5976": {
+            "box": {
+                "left": 0.5064353942871094,
+                "top": 0.27153992652893066,
+                "right": 0.9241769313812256,
+                "bottom": 0.4370874762535095
+            },
+            "page": 2,
+            "type": "chunkText"
+        },
+        "2813f7ae-7798-48c5-9bc8-23bca4c74208": {
+            "box": {
+                "left": 0.5070767998695374,
+                "top": 0.4389193058013916,
+                "right": 0.9178902506828308,
+                "bottom": 0.5711174011230469
+            },
+            "page": 2,
+            "type": "chunkText"
+        },
+        "f2fea11d-14b0-4906-bdf5-a68a4fd562fe": {
+            "box": {
+                "left": 0.5072147846221924,
+                "top": 0.571979284286499,
+                "right": 0.916468620300293,
+                "bottom": 0.6868966817855835
+            },
+            "page": 2,
+            "type": "chunkText"
+        },
+        "029b8e07-b89f-42c4-8c5a-f20d77672a01": {
+            "box": {
+                "left": 0.5068790912628174,
+                "top": 0.6877749562263489,
+                "right": 0.9249526262283325,
+                "bottom": 0.904917299747467
+            },
+            "page": 2,
+            "type": "chunkText"
+        },
+        "c7ed8e75-9a3b-42b2-8649-74b5a191d6bf": {
+            "box": {
+                "left": 0.06858888268470764,
+                "top": 0.9606947302818298,
+                "right": 0.09698943793773651,
+                "bottom": 0.9834578633308411
+            },
+            "page": 2,
+            "type": "chunkMarginalia"
+        },
+        "cf213c37-6714-45b2-86d5-c24347e9cd38": {
+            "box": {
+                "left": 0.11131861805915833,
+                "top": 0.9587535858154297,
+                "right": 0.2209320366382599,
+                "bottom": 0.9873702526092529
+            },
+            "page": 2,
+            "type": "chunkText"
+        },
+        "c1748543-e72b-4638-8042-9ef421b77f57": {
+            "box": {
+                "left": 0.006130406633019447,
+                "top": 0.06116718798875809,
+                "right": 0.039964720606803894,
+                "bottom": 0.23839765787124634
+            },
+            "page": 2,
+            "type": "chunkText"
+        }
+    },
+    "metadata": {
+        "filename": "2017 34-36.pdf",
+        "org_id": null,
+        "page_count": 3,
+        "duration_ms": 18762,
+        "credit_usage": 9.0,
+        "job_id": "es4hz7qpr9cfclpkprk8cfget",
+        "version": "dpt-2-20250919"
     }
 }

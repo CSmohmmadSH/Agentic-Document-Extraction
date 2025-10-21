@@ -1,217 +1,170 @@
 {
     "metadata": {
-        "parse_id": "frusc5bp8wqdsas68un3wsdw2",
-        "page_count": 5,
-        "processed_at": "2025-10-06T16:04:30.157242+00:00",
-        "pages_processed": 5,
-        "processing_time_ms": 31510,
         "filename": "2018 84-88.pdf",
-        "user_id": "xstlzlfa739z",
-        "pages_rotation_angles": {
-            "0": 0.0,
-            "1": 0.0,
-            "2": 0.0,
-            "3": 0.0,
-            "4": 0.0
-        }
+        "org_id": null,
+        "page_count": 5,
+        "duration_ms": 22261,
+        "credit_usage": 15.0,
+        "job_id": "iyd54pbldwejh5lys5xm92zrs",
+        "version": "dpt-2-20250919"
     },
-    "errors": [],
-    "data": {
-        "figures_tables_only": true,
-        "kept_types": [
-            "figure",
-            "table"
-        ],
-        "total_chunks": 55,
-        "kept_count": 11,
-        "chunks": [
-            {
-                "chunk_id": "8ce31cb7-d805-4c2c-aa42-4c5bb6743cae",
-                "chunk_type": "figure",
-                "text": "Summary : This figure presents a dual-axis line chart comparing the world food import bill and global GDP from 2000 to 2017, illustrating their trends and relationship over time.\n\nline chart:\n# Title & Axes :\n  • Title: \"Figure 1. World food import bill and GDP, 2000-2017\".\n  • Left Y-axis: \"GDP\" in billion USD, range: 0 to 90,000.\n  • Right Y-axis: \"Food Import Bill\" in billion USD, range: 0 to 1,800.\n  • X-axis: Years from 2000 to 2017, tick marks at 2000, 2003, 2006, 2009, 2012, 2015, 2017.\n\n# Data Points :\n  • GDP (green line, left axis): \n    – Starts at approximately 30,000 billion USD in 2000.\n    – Rises steadily, reaching about 75,000 billion USD by 2012.\n    – Slight dip around 2015, then continues upward to near 80,000 billion USD in 2017.\n  • Food Import Bill (blue line, right axis):\n    – Starts at about 300 billion USD in 2000.\n    – Increases steadily, with a sharper rise between 2006 and 2012.\n    – Peaks near 1,500 billion USD around 2012.\n    – Declines slightly after 2012, stabilising around 1,200–1,300 billion USD by 2017.\n\n# Design Encodings :\n  • GDP: green line, mapped to left Y-axis.\n  • Food Import Bill: blue line, mapped to right Y-axis.\n  • Dual Y-axes for different scales.\n  • Source cited: FAO and World Bank.\n\n# Distribution & Trends :\n  • Both series show overall upward trends from 2000 to 2012.\n  • Food Import Bill exhibits more volatility, with a noticeable dip after 2012.\n  • GDP shows a steadier increase, with only minor fluctuations.\n\n# Analysis :\n  • From 2000 to 2012, both GDP and Food Import Bill increased substantially, suggesting a positive correlation.\n  • After 2012, GDP continued to rise, but the Food Import Bill plateaued and slightly declined, indicating a divergence in trends.\n  • The Food Import Bill is more sensitive to short-term fluctuations than GDP, as seen in the sharper changes post-2012.\n  • The chart highlights that while global economic output (GDP) has grown consistently, the cost of food imports has experienced periods of stagnation and decline in recent years.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07526220381259918,
-                            "t": 0.0663468986749649,
-                            "r": 0.49423402547836304,
-                            "b": 0.37144315242767334
-                        },
-                        "page": 1
-                    }
-                ],
+    "figures_tables_only": true,
+    "kept_types": [
+        "figure",
+        "table"
+    ],
+    "total_chunks": 53,
+    "kept_count": 10,
+    "chunks": [
+        {
+            "id": "d7a7af83-b6ef-4c58-b7ef-6a033734a789",
+            "type": "figure",
+            "markdown": "<a id='d7a7af83-b6ef-4c58-b7ef-6a033734a789'></a>\n\n<::Figure 1. World food import bill and GDP, 2000-2017: line chart\nLeft Y-axis (billion USD): 0, 15000, 30000, 45000, 60000, 75000, 90000\nRight Y-axis (billion USD): 0, 300, 600, 900, 1200, 1500, 1800\nX-axis: 2000, 2003, 2006, 2009, 2012, 2015, 2017\nLegend:\n- GDP (left axis): green line\n- Food Import Bill (right axis): blue line\nSource: FAO and World Bank::>",
+            "grounding": {
+                "box": {
+                    "left": 0.07455246150493622,
+                    "top": 0.06542178988456726,
+                    "right": 0.4947190284729004,
+                    "bottom": 0.3716675341129303
+                },
                 "page": 1
             },
-            {
-                "chunk_id": "c8d93e84-8145-467d-a138-9194fe65edee",
-                "chunk_type": "figure",
-                "text": "Summary : This figure presents two line charts comparing the relative importance of food imports from a macroeconomic perspective, shown in both nominal and real terms, for the World and Developed regions from 2000 to 2017.\n\nline chart:\n# Title & Axes :\n  • Figure title: \"Figure 2. The relative importance of food imports from a macroeconomic perspective\"\n  • Left chart title: \"World\"\n  • Right chart title: \"Developed regions\"\n  • Y-axis label (both charts): \"billion USD\"\n  • Y-axis ticks (World): 300, 600, 900, 1200, 1500\n  • Y-axis ticks (Developed regions): 300, 550, 800, 1050\n  • X-axis label (both charts): Years\n  • X-axis ticks: 2000, 2003, 2006, 2009, 2012, 2015, 2017\n\n# Data Points :\n  • World chart:\n    – Nominal terms (blue line): rises from ~350 billion USD in 2000 to ~1450 billion USD in 2017, with notable increases around 2007–2011 and a dip around 2014–2015.\n    – Real terms (orange line): rises from ~350 billion USD in 2000 to ~1000 billion USD in 2017, with a peak near 2012 and a slight decline after.\n  • Developed regions chart:\n    – Nominal terms (blue line): rises from ~300 billion USD in 2000 to ~850 billion USD in 2017, with a peak near 2012 and a dip around 2015.\n    – Real terms (orange line): rises from ~300 billion USD in 2000 to ~600 billion USD in 2017, peaking near 2012 and declining slightly after.\n\n# Design Encodings :\n  • Two line charts side by side, each with two lines.\n  • Blue line: \"Nominal terms\"\n  • Orange line: \"Real terms\"\n  • Legends for both lines appear below each chart.\n  • No markers, error bars, or confidence bands.\n\n# Distribution & Trends :\n  • Both nominal and real terms show a general upward trend from 2000 to 2017.\n  • Nominal terms increase more steeply than real terms, especially after 2006.\n  • Both charts show a peak around 2012, followed by a plateau or slight decline.\n  • The gap between nominal and real terms widens over time.\n\n# Analysis :\n  • Food import values have increased globally and in developed regions from 2000 to 2017.\n  • The increase in nominal terms is greater than in real terms, indicating the influence of inflation or price changes.\n  • Both the world and developed regions experienced rapid growth in food imports from 2006 to 2012, followed by a plateau or slight decline.\n  • The divergence between nominal and real terms suggests that price effects have become more significant over time.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.08028221130371094,
-                            "t": 0.06757599115371704,
-                            "r": 0.9218662977218628,
-                            "b": 0.4252649247646332
-                        },
-                        "page": 2
-                    }
-                ],
+            "page": 1
+        },
+        {
+            "id": "66889993-9ac0-48b8-90e1-ef1b93ac4a58",
+            "type": "figure",
+            "markdown": "<a id='66889993-9ac0-48b8-90e1-ef1b93ac4a58'></a>\n\nFigure 2. The relative importance of food imports from a macroeconomic perspective\n<::This figure contains two line charts side-by-side, comparing food imports in nominal and real terms from 2000 to 2017.\n\n**Chart 1: World**\n- **Title**: World\n- **Y-axis**: billion USD, ranging from 300 to 1500, with major ticks at 300, 600, 900, 1200, 1500.\n- **X-axis**: Years, ranging from 2000 to 2017, with major ticks at 2000, 2003, 2006, 2009, 2012, 2015, 2017.\n- **Lines**:\n  - **Nominal terms** (blue line): Starts around 350 in 2000, rises to approximately 1150 in 2008, dips to 1000 in 2009, then sharply increases to 1450 in 2012, dips to 1250 in 2015, and ends around 1400 in 2017.\n  - **Real terms** (orange line): Starts around 350 in 2000, rises to approximately 900 in 2008, dips to 800 in 2009, then increases to 1150 in 2012, dips to 950 in 2015, and ends around 1050 in 2017.\n\n**Chart 2: Developed regions**\n- **Title**: Developed regions\n- **Y-axis**: billion USD, ranging from 300 to 1050, with major ticks at 300, 550, 800, 1050.\n- **X-axis**: Years, ranging from 2000 to 2017, with major ticks at 2000, 2003, 2006, 2009, 2012, 2015, 2017.\n- **Lines**:\n  - **Nominal terms** (blue line): Starts around 300 in 2000, rises to approximately 780 in 2008, dips to 650 in 2009, then increases to 900 in 2012, dips to 800 in 2015, and ends around 900 in 2017.\n  - **Real terms** (orange line): Starts around 300 in 2000, rises to approximately 650 in 2008, dips to 550 in 2009, then increases to 700 in 2012, dips to 580 in 2015, and ends around 650 in 2017.\n\n**Legend for both charts**: Nominal terms (blue line), Real terms (orange line).\n: chart::>",
+            "grounding": {
+                "box": {
+                    "left": 0.07486182451248169,
+                    "top": 0.06679362058639526,
+                    "right": 0.9255183339118958,
+                    "bottom": 0.4112747311592102
+                },
                 "page": 2
             },
-            {
-                "chunk_id": "df18fff9-736c-4aba-9122-5c8f1a294f72",
-                "chunk_type": "table",
-                "text": "<table><thead><tr><th>&lt;Ratio&gt;</th><th>2000</th><th>2005</th><th>2010</th><th>2015</th><th>2017</th><th>&lt;Ratio&gt;</th><th>2000</th><th>2005</th><th>2010</th><th>2015</th><th>2017</th></tr></thead><tbody><tr><td>FIB/GDP</td><td>0.01</td><td>0.01</td><td>0.02</td><td>0.02</td><td>0.02</td><td>FIB/GDP</td><td>0.01</td><td>0.01</td><td>0.02</td><td>0.02</td><td>0.02</td></tr><tr><td>FIB/MERCH. IMP.</td><td>0.07</td><td>0.05</td><td>0.07</td><td>0.08</td><td>0.09</td><td>FIB/MERCH. IMP.</td><td>0.07</td><td>0.06</td><td>0.08</td><td>0.09</td><td>0.09</td></tr><tr><td>FIB/MERCH. EXP.</td><td>0.07</td><td>0.05</td><td>0.08</td><td>0.08</td><td>0.09</td><td>FIB/MERCH. EXP.</td><td>0.08</td><td>0.06</td><td>0.09</td><td>0.09</td><td>0.10</td></tr></tbody></table>",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.08365991711616516,
-                            "t": 0.4354628920555115,
-                            "r": 0.9111665487289429,
-                            "b": 0.5155227184295654
-                        },
-                        "page": 2
-                    }
-                ],
+            "page": 2
+        },
+        {
+            "id": "545e6670-2a9c-457d-88ab-383d7359b297",
+            "type": "table",
+            "markdown": "<a id='545e6670-2a9c-457d-88ab-383d7359b297'></a>\n\n<table id=\"2-1\">\n<tr><td id=\"2-2\"><Ratio></td><td id=\"2-3\">2000</td><td id=\"2-4\">2005</td><td id=\"2-5\">2010</td><td id=\"2-6\">2015</td><td id=\"2-7\">2017</td></tr>\n<tr><td id=\"2-8\">FIB/GDP</td><td id=\"2-9\">0.01</td><td id=\"2-a\">0.01</td><td id=\"2-b\">0.02</td><td id=\"2-c\">0.02</td><td id=\"2-d\">0.02</td></tr>\n<tr><td id=\"2-e\">FIB/MERCH. IMP.</td><td id=\"2-f\">0.07</td><td id=\"2-g\">0.05</td><td id=\"2-h\">0.07</td><td id=\"2-i\">0.08</td><td id=\"2-j\">0.09</td></tr>\n<tr><td id=\"2-k\">FIB/MERCH. EXP.</td><td id=\"2-l\">0.07</td><td id=\"2-m\">0.05</td><td id=\"2-n\">0.08</td><td id=\"2-o\">0.08</td><td id=\"2-p\">0.09</td></tr>\n</table>",
+            "grounding": {
+                "box": {
+                    "left": 0.08605575561523438,
+                    "top": 0.4391697347164154,
+                    "right": 0.4966115951538086,
+                    "bottom": 0.512723982334137
+                },
                 "page": 2
             },
-            {
-                "chunk_id": "4ef3a758-b1c1-470e-9350-df0d58492ca4",
-                "chunk_type": "figure",
-                "text": "Summary : This line chart shows the financial trends for LIFDCs (Low-Income Food-Deficit Countries) from 2000 to 2017, comparing values in nominal terms and real terms, measured in billion USD.\n\nline chart:\nTitle & Axes :\n  • Title: \"LIFDCs\"\n  • Y-axis: \"billion USD\" (range: 0 to 100, ticks at 0, 20, 40, 60, 80, 100)\n  • X-axis: Years from 2000 to 2017 (ticks at 2000, 2003, 2006, 2009, 2012, 2015, 2017)\n\nData Points :\n  • Series 1: Nominal terms (blue line)\n    – Starts near 15 billion USD in 2000\n    – Rises steadily to about 60 billion USD by 2009\n    – Sharp increase to nearly 100 billion USD in 2011\n    – Fluctuates between 80 and 90 billion USD from 2012 to 2017\n  • Series 2: Real terms (orange line)\n    – Starts near 15 billion USD in 2000\n    – Rises steadily, but always below nominal terms\n    – Peaks around 75 billion USD in 2011\n    – Declines and stabilizes between 60 and 70 billion USD from 2012 to 2017\n\nDesign Encodings :\n  • Nominal terms: blue line\n  • Real terms: orange line\n  • Both lines are solid, no markers\n  • Legend at bottom: blue for Nominal terms, orange for Real terms\n  • No error bars or confidence intervals\n\nDistribution & Trends :\n  • Both series show a steady increase from 2000 to 2011\n  • Both peak sharply in 2011, then decline and stabilize\n  • Nominal terms are consistently higher than real terms after 2006\n\nAnalysis :\n  • Financial values for LIFDCs increased rapidly from 2000 to 2011 in both nominal and real terms.\n  • After peaking in 2011, both series declined and then stabilized, with nominal terms remaining higher than real terms.\n  • The gap between nominal and real terms widens after 2006, indicating the impact of inflation or other adjustments.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.08322054147720337,
-                            "t": 0.5235493779182434,
-                            "r": 0.4990510940551758,
-                            "b": 0.7907710671424866
-                        },
-                        "page": 2
-                    }
-                ],
+            "page": 2
+        },
+        {
+            "id": "b8fe534f-30ab-4c66-8a49-74c87e4fb22d",
+            "type": "table",
+            "markdown": "<a id='b8fe534f-30ab-4c66-8a49-74c87e4fb22d'></a>\n\n<table id=\"2-q\">\n<tr><td id=\"2-r\"><Ratio></td><td id=\"2-s\">2000</td><td id=\"2-t\">2005</td><td id=\"2-u\">2010</td><td id=\"2-v\">2015</td><td id=\"2-w\">2017</td></tr>\n<tr><td id=\"2-x\">FIB/GDP</td><td id=\"2-y\">0.01</td><td id=\"2-z\">0.01</td><td id=\"2-A\">0.02</td><td id=\"2-B\">0.02</td><td id=\"2-C\">0.02</td></tr>\n<tr><td id=\"2-D\">FIB/MERCH. IMP.</td><td id=\"2-E\">0.07</td><td id=\"2-F\">0.06</td><td id=\"2-G\">0.08</td><td id=\"2-H\">0.09</td><td id=\"2-I\">0.09</td></tr>\n<tr><td id=\"2-J\">FIB/MERCH. EXP.</td><td id=\"2-K\">0.08</td><td id=\"2-L\">0.06</td><td id=\"2-M\">0.09</td><td id=\"2-N\">0.09</td><td id=\"2-O\">0.10</td></tr>\n</table>",
+            "grounding": {
+                "box": {
+                    "left": 0.5012470483779907,
+                    "top": 0.4396790564060211,
+                    "right": 0.9066014289855957,
+                    "bottom": 0.5129655003547668
+                },
                 "page": 2
             },
-            {
-                "chunk_id": "66ed3e15-52ff-47f1-8cdb-0a36e18d44c0",
-                "chunk_type": "figure",
-                "text": "Summary : This line chart shows the trends in financial flows to Least Developed Countries (LDCs) from 2000 to 2017, comparing values in nominal terms and real terms (both in billion USD).\n\nline chart:\n# Title & Axes :\n  • Title: \"LDCs\"\n  • Y-axis: \"billion USD\" (range: 0 to 50, tick marks at 0, 10, 20, 30, 40, 50)\n  • X-axis: Years (2000, 2003, 2006, 2009, 2012, 2015, 2017)\n\n# Data Points :\n  • Series 1: \"Nominal terms\" (blue line)\n    – Starts below 10 billion USD in 2000\n    – Rises steadily to about 20 billion USD by 2006\n    – Sharp increase to about 30 billion USD in 2009\n    – Peaks near 48 billion USD around 2013–2014\n    – Declines to about 38 billion USD in 2016, then rises slightly to about 42 billion USD in 2017\n  • Series 2: \"Real terms\" (orange line)\n    – Starts below 10 billion USD in 2000\n    – Rises steadily, closely tracking nominal terms until 2006\n    – Increases to about 22 billion USD in 2009\n    – Peaks near 35 billion USD around 2013–2014\n    – Declines to about 29 billion USD in 2016–2017\n\n# Design Encodings :\n  • \"Nominal terms\" shown as a blue line\n  • \"Real terms\" shown as an orange line\n  • Both lines are solid\n  • No markers, error bars, or confidence bands\n  • Legend at the bottom with colour-coded series names\n\n# Distribution & Trends :\n  • Both series show a steady increase from 2000 to 2009\n  • Rapid growth from 2009 to 2013–2014, with nominal terms rising faster than real terms\n  • Both series peak around 2013–2014\n  • Decline from 2014 to 2016, followed by a slight recovery in 2017\n  • The gap between nominal and real terms widens after 2009\n\n# Analysis :\n  • Financial flows to LDCs increased substantially from 2000 to 2014, peaking in both nominal and real terms.\n  • After 2014, both series declined, with nominal terms remaining higher than real terms, indicating the impact of inflation or changing value over time.\n  • The widening gap between nominal and real terms after 2009 suggests that inflation or other factors reduced the real value of flows compared to nominal figures.\n  • The overall trend is upward until 2014, then downward, with a slight recovery in 2017.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5102216601371765,
-                            "t": 0.5261934399604797,
-                            "r": 0.919556200504303,
-                            "b": 0.7894080281257629
-                        },
-                        "page": 2
-                    }
-                ],
+            "page": 2
+        },
+        {
+            "id": "0c2bd59e-63d1-44c5-934c-1929d73bc94b",
+            "type": "figure",
+            "markdown": "<a id='0c2bd59e-63d1-44c5-934c-1929d73bc94b'></a>\n\n<::Line chart titled \"LIFDCs\".\nThe y-axis is labeled \"billion USD\" and ranges from 0 to 100 in increments of 20.\nThe x-axis represents years from 2000 to 2017, with major ticks at 2000, 2003, 2006, 2009, 2012, 2015, and 2017.\nTwo lines are plotted:\n- A blue line represents \"Nominal terms\".\n- An orange line represents \"Real terms\".\n\nThe blue line (Nominal terms) shows an increasing trend from approximately 15 billion USD in 2000 to a peak of around 95 billion USD in 2011, then fluctuates, dropping to around 80 billion USD in 2012, rising to around 90 billion USD in 2014, dropping to around 80 billion USD in 2016, and ending around 85 billion USD in 2017.\n\nThe orange line (Real terms) also shows an increasing trend from approximately 15 billion USD in 2000 to a peak of around 75 billion USD in 2011, then fluctuates, dropping to around 65 billion USD in 2012, rising to around 70 billion USD in 2014, dropping to around 58 billion USD in 2016, and ending around 62 billion USD in 2017.\n: chart::>",
+            "grounding": {
+                "box": {
+                    "left": 0.0910990834236145,
+                    "top": 0.5249709486961365,
+                    "right": 0.49226266145706177,
+                    "bottom": 0.7876359820365906
+                },
                 "page": 2
             },
-            {
-                "chunk_id": "4da734bc-b567-43ca-9816-a9cb865c66e1",
-                "chunk_type": "table",
-                "text": "<table><thead><tr><th>&lt;Ratio&gt;</th><th>2000</th><th>2005</th><th>2010</th><th>2015</th><th>2017</th></tr></thead><tbody><tr><td>FIB/GDP</td><td>0.07</td><td>0.09</td><td>0.10</td><td>0.09</td><td>0.08</td></tr><tr><td>FIB/MERCH. IMP.</td><td>0.12</td><td>0.06</td><td>0.10</td><td>0.11</td><td>0.10</td></tr><tr><td>FIB/MERCH. EXP.</td><td>0.12</td><td>0.07</td><td>0.13</td><td>0.17</td><td>0.17</td></tr></tbody></table>",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.08401687443256378,
-                            "t": 0.8053616285324097,
-                            "r": 0.4955763816833496,
-                            "b": 0.8818055391311646
-                        },
-                        "page": 2
-                    }
-                ],
+            "page": 2
+        },
+        {
+            "id": "3aa1063f-64bb-45ee-b194-cf562dc5c5ce",
+            "type": "figure",
+            "markdown": "<a id='3aa1063f-64bb-45ee-b194-cf562dc5c5ce'></a>\n\n<::Line chart titled \"LDCs\". The y-axis is labeled \"billion USD\" and ranges from 0 to 50. The x-axis represents years from 2000 to 2017. Two lines are plotted: one labeled \"Nominal terms\" (blue line) and the other labeled \"Real terms\" (orange line). Both lines show an increasing trend from 2000, with \"Nominal terms\" generally higher than \"Real terms\". The \"Nominal terms\" line peaks around 2014 at nearly 50 billion USD, then declines before slightly rising again by 2017. The \"Real terms\" line peaks around 2013-2014 at approximately 37 billion USD, then declines before slightly rising by 2017 to around 30 billion USD.::>",
+            "grounding": {
+                "box": {
+                    "left": 0.5144681930541992,
+                    "top": 0.5262507200241089,
+                    "right": 0.908523440361023,
+                    "bottom": 0.7834867238998413
+                },
                 "page": 2
             },
-            {
-                "chunk_id": "8449a4a4-aa0b-4412-9c30-6c54bd13e9af",
-                "chunk_type": "table",
-                "text": "<table><thead><tr><th>&lt;Ratio&gt;</th><th>2000</th><th>2005</th><th>2010</th><th>2015</th><th>2017</th></tr></thead><tbody><tr><td>FIB/GDP</td><td>0.04</td><td>0.04</td><td>0.05</td><td>0.05</td><td>0.04</td></tr><tr><td>FIB/MERCH. IMP.</td><td>0.15</td><td>0.07</td><td>0.15</td><td>0.16</td><td>0.17</td></tr><tr><td>FIB/MERCH. EXP.</td><td>0.20</td><td>0.13</td><td>0.19</td><td>0.23</td><td>0.28</td></tr></tbody></table>",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5003373622894287,
-                            "t": 0.804938018321991,
-                            "r": 0.9080420732498169,
-                            "b": 0.8837080597877502
-                        },
-                        "page": 2
-                    }
-                ],
+            "page": 2
+        },
+        {
+            "id": "4b4a55ea-96f9-48d1-89ab-94b91b67a3a9",
+            "type": "table",
+            "markdown": "<a id='4b4a55ea-96f9-48d1-89ab-94b91b67a3a9'></a>\n\n<table id=\"2-P\">\n<tr><td id=\"2-Q\"><Ratio></td><td id=\"2-R\">2000</td><td id=\"2-S\">2005</td><td id=\"2-T\">2010</td><td id=\"2-U\">2015</td><td id=\"2-V\">2017</td></tr>\n<tr><td id=\"2-W\">FIB/GDP</td><td id=\"2-X\">0.07</td><td id=\"2-Y\">0.09</td><td id=\"2-Z\">0.10</td><td id=\"2-10\">0.09</td><td id=\"2-11\">0.08</td></tr>\n<tr><td id=\"2-12\">FIB/MERCH. IMP.</td><td id=\"2-13\">0.12</td><td id=\"2-14\">0.06</td><td id=\"2-15\">0.10</td><td id=\"2-16\">0.11</td><td id=\"2-17\">0.10</td></tr>\n<tr><td id=\"2-18\">FIB/MERCH. EXP.</td><td id=\"2-19\">0.12</td><td id=\"2-1a\">0.07</td><td id=\"2-1b\">0.13</td><td id=\"2-1c\">0.17</td><td id=\"2-1d\">0.17</td></tr>\n</table>",
+            "grounding": {
+                "box": {
+                    "left": 0.08664941787719727,
+                    "top": 0.8071058392524719,
+                    "right": 0.4951181411743164,
+                    "bottom": 0.8794249892234802
+                },
                 "page": 2
             },
-            {
-                "chunk_id": "fddb9ecc-f542-4d44-87e8-da77dab0290d",
-                "chunk_type": "figure",
-                "text": "Summary : This figure presents changes in the composition of merchandise imports for the world and for Low-Income Food-Deficit Countries (LIFDCs) between 2000 and 2017, using horizontal stacked bar charts to show the percentage share of different product categories.\n\nbar chart:\n# Title & Axes :\n  • Title: \"Figure 3. Changes in the composition of merchandise imports\"\n  • Four panels: \"WORLD - 2000\", \"LIFDCs - 2000\", \"WORLD - 2017\", \"LIFDCs - 2017\"\n  • X-axis: Percentage share (0 to 100)\n  • Y-axis: Year (2000 or 2017)\n  • No explicit tick labels except for 0 and 100; values shown as percentages within bars.\n\n# Data Points :\n  ## WORLD - 2000 :\n    • Machinery and transport equipment: 40.23%\n    • Manufactured products and articles: 27.54%\n    • Mineral fuels, lubricants and related materials: 10.5%\n    • Chemicals and related products, n.e.s.: 6.7%\n    • Food: 9.8%\n    • Crude materials, inedible, except fuels: 3.32%\n    • Other: 1.9%\n  ## LIFDCs - 2000 :\n    • Machinery and transport equipment: 26.08%\n    • Manufactured products and articles: 25.35%\n    • Mineral fuels, lubricants and related materials: 12.55%\n    • Chemicals and related products, n.e.s.: 12.22%\n    • Food: 11.94%\n    • Crude materials, inedible, except fuels: 7.11%\n    • Other: 4.75%\n  ## WORLD - 2017 :\n    • Machinery and transport equipment: 36.5%\n    • Manufactured products and articles: 24.71%\n    • Mineral fuels, lubricants and related materials: 12.09%\n    • Chemicals and related products, n.e.s.: 8.6%\n    • Food: 11.23%\n    • Crude materials, inedible, except fuels: 3.74%\n    • Other: 3.14%\n  ## LIFDCs - 2017 :\n    • Machinery and transport equipment: 23.58%\n    • Manufactured products and articles: 24%\n    • Mineral fuels, lubricants and related materials: 11.96%\n    • Chemicals and related products, n.e.s.: 18.94%\n    • Food: 10%\n    • Crude materials, inedible, except fuels: 7.27%\n    • Other: 4.22%\n\n# Design Encodings :\n  • Each product category is represented by a distinct color.\n  • Horizontal stacked bars for each year and group (WORLD, LIFDCs).\n  • Percentages are labeled within each segment.\n  • Categories: Machinery and transport equipment (dark blue), Manufactured products and articles (light blue), Mineral fuels, lubricants and related materials (gray), Chemicals and related products, n.e.s. (green), Food (yellow-green), Crude materials, inedible, except fuels (yellow), Other (orange).\n\n# Distribution & Trends :\n  • The share of machinery and transport equipment and manufactured products is higher in the world than in LIFDCs for both years.\n  • LIFDCs have a higher share of chemicals and related products, food, and crude materials compared to the world average.\n  • The share of food imports increased in both groups from 2000 to 2017.\n  • The \"Other\" category increased slightly in both groups over time.\n\n# Analysis :\n  • Globally, machinery and transport equipment and manufactured products dominate merchandise imports, though their shares declined slightly from 2000 to 2017.\n  • LIFDCs have a more diversified import composition, with a notably higher share of chemicals and food compared to the world average.\n  • The share of chemicals and related products in LIFDCs increased significantly from 12.22% (2000) to 18.94% (2017).\n  • Food imports as a share of total imports increased in both the world and LIFDCs, with a more pronounced rise in the world (from 9.8% to 11.23%).\n  • The share of crude materials and \"Other\" categories remains relatively small in all cases.\n  • Overall, the data show a modest shift towards more food and chemicals in import composition, especially for LIFDCs.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07626140117645264,
-                            "t": 0.06397336721420288,
-                            "r": 0.9244357347488403,
-                            "b": 0.6367112994194031
-                        },
-                        "page": 3
-                    }
-                ],
+            "page": 2
+        },
+        {
+            "id": "bbab0563-6fa1-4d84-ac4c-4d51ed538609",
+            "type": "table",
+            "markdown": "<a id='bbab0563-6fa1-4d84-ac4c-4d51ed538609'></a>\n\n<table id=\"2-1e\">\n<tr><td id=\"2-1f\"><Ratio></td><td id=\"2-1g\">2000</td><td id=\"2-1h\">2005</td><td id=\"2-1i\">2010</td><td id=\"2-1j\">2015</td><td id=\"2-1k\">2017</td></tr>\n<tr><td id=\"2-1l\">FIB/GDP</td><td id=\"2-1m\">0.04</td><td id=\"2-1n\">0.04</td><td id=\"2-1o\">0.05</td><td id=\"2-1p\">0.05</td><td id=\"2-1q\">0.04</td></tr>\n<tr><td id=\"2-1r\">FIB/MERCH. IMP.</td><td id=\"2-1s\">0.15</td><td id=\"2-1t\">0.07</td><td id=\"2-1u\">0.15</td><td id=\"2-1v\">0.16</td><td id=\"2-1w\">0.17</td></tr>\n<tr><td id=\"2-1x\">FIB/MERCH. EXP.</td><td id=\"2-1y\">0.20</td><td id=\"2-1z\">0.13</td><td id=\"2-1A\">0.19</td><td id=\"2-1B\">0.23</td><td id=\"2-1C\">0.28</td></tr>\n</table>",
+            "grounding": {
+                "box": {
+                    "left": 0.5002060532569885,
+                    "top": 0.8065679669380188,
+                    "right": 0.9052785038948059,
+                    "bottom": 0.8796654343605042
+                },
+                "page": 2
+            },
+            "page": 2
+        },
+        {
+            "id": "571ab443-1456-4704-86b0-f437674356b3",
+            "type": "figure",
+            "markdown": "<a id='571ab443-1456-4704-86b0-f437674356b3'></a>\n\nFigure 3. Changes in the composition of merchandise imports\n<::chart: Stacked bar chart showing changes in the composition of merchandise imports.\nThe chart is divided into four panels: WORLD - 2000, LIFDCs - 2000, WORLD - 2017, and LIFDCs - 2017.\n\nPanel 1: WORLD - 2000\nStacked bar for 2000:\n- Machinery and transport equipment: 40.23%\n- Manufactured products and articles: 27.54%\n- Mineral fuels, lubricants and related materials: 10.5%\n- Chemicals and related products, n.e.s.: 9.8%\n- Food: 6.7%\n- Crude materials, inedible, except fuels: 3.32%\n- Other: 1.9%\n\nPanel 2: LIFDCs - 2000\nStacked bar for 2000:\n- Machinery and transport equipment: 26.08%\n- Manufactured products and articles: 25.35%\n- Mineral fuels, lubricants and related materials: 12.55%\n- Chemicals and related products, n.e.s.: 12.22%\n- Food: 11.94%\n- Crude materials, inedible, except fuels: 7.11%\n- Other: 4.75%\n\nPanel 3: WORLD - 2017\nStacked bar for 2017:\n- Machinery and transport equipment: 36.5%\n- Manufactured products and articles: 24.71%\n- Mineral fuels, lubricants and related materials: 12.09%\n- Chemicals and related products, n.e.s.: 11.23%\n- Food: 8.6%\n- Crude materials, inedible, except fuels: 3.74%\n- Other: 3.14%\n\nPanel 4: LIFDCs - 2017\nStacked bar for 2017:\n- Machinery and transport equipment: 23.58%\n- Manufactured products and articles: 24%\n- Mineral fuels, lubricants and related materials: 11.96%\n- Chemicals and related products, n.e.s.: 18.94%\n- Food: 10%\n- Crude materials, inedible, except fuels: 7.27%\n- Other: 4.22%\n::>",
+            "grounding": {
+                "box": {
+                    "left": 0.07346683740615845,
+                    "top": 0.06291624903678894,
+                    "right": 0.9262661933898926,
+                    "bottom": 0.6383389234542847
+                },
                 "page": 3
             },
-            {
-                "chunk_id": "e690b31e-9237-4b55-a3d5-4ed3e1c519ee",
-                "chunk_type": "figure",
-                "text": "Summary : This figure compares the composition of food import bills in the year 2000 for the world as a whole and for Low-Income Food-Deficit Countries (LIFDCs), using horizontal stacked bar charts to show the percentage share of different food categories.\n\nbar chart:\n# Title & Axes :\n  • Title: \"Figure 4. Changes in the composition of food import bills\"\n  • Subtitles: \"WORLD - 2000\" (left chart), \"LIFDCs - 2000\" (right chart)\n  • X-axis: Percentage share (0 to 100)\n  • Y-axis: Year (2000 for both charts)\n  • No tick labels other than 0, 20, 40, 60, 80, 100\n\n# Data Points :\n  ## WORLD - 2000 :\n    • Animal proteins: 33.49%\n    • Vegetables and fruits: 17.45%\n    • Cereals and cereal preparations: 17.24%\n    • Beverages: 8.14%\n    • Miscellaneous edible products and preparations: 4.59%\n    • Oilseed complex: 7.88%\n    • Coffee, tea, cocoa and spices: 7.14%\n    • Sugar, sugar preparations and honey: 4.07%\n\n  ## LIFDCs - 2000 :\n    • Animal proteins: 14.02%\n    • Vegetables and fruits: 9.46%\n    • Cereals and cereal preparations: 26.53%\n    • Beverages: 2.01%\n    • Miscellaneous edible products and preparations: 7.32%\n    • Oilseed complex: [not listed]\n    • Coffee, tea, cocoa and spices: 7.22%\n    • Sugar, sugar preparations and honey: 9.87%\n\n# Design Encodings :\n  • Each food category is represented by a distinct colour in the stacked bar.\n  • Horizontal stacked bars for each region/year.\n  • Category names and percentages are labelled directly on the chart.\n  • No error bars, trend lines, or statistical tests.\n\n# Distribution & Trends :\n  • Both charts show the relative proportions of food import bill categories for the year 2000.\n  • The world chart is dominated by animal proteins, vegetables/fruits, and cereals/cereal preparations.\n  • The LIFDCs chart is dominated by cereals/cereal preparations, with lower shares for animal proteins and beverages.\n\n# Analysis :\n  • In 2000, animal proteins made up the largest share of food import bills globally (33.49%), but only 14.02% in LIFDCs.\n  • Cereals and cereal preparations were the largest category for LIFDCs (26.53%), compared to 17.24% globally.\n  • LIFDCs had a higher share of sugar, sugar preparations and honey (9.87%) than the world average (4.07%).\n  • Beverages accounted for a much smaller share in LIFDCs (2.01%) than globally (8.14%).\n  • The composition of food import bills differs significantly between the world and LIFDCs, with LIFDCs relying more on cereals and sugar, and less on animal proteins and beverages.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07877418398857117,
-                            "t": 0.06769327819347382,
-                            "r": 0.921401858329773,
-                            "b": 0.38079196214675903
-                        },
-                        "page": 4
-                    }
-                ],
+            "page": 3
+        },
+        {
+            "id": "f69acbb4-1fe9-4d7b-b2fe-fa79b9436122",
+            "type": "figure",
+            "markdown": "<a id='f69acbb4-1fe9-4d7b-b2fe-fa79b9436122'></a>\n\nFigure 4. Changes in the composition of food import bills\n\n<::transcription of the content\n: chart::\nWORLD - 2000\n\nHorizontal stacked bar chart showing the composition of food import bills for the World in 2000.\n\nThe bar is segmented with the following percentages from left to right:\n33.49%\n17.45%\n17.24%\n\nLegend:\nAnimal proteins\nVegetables and fruits\nCereals and cereal preparations\nBeverages (8.14%)\nMiscellaneous edible products and preparations (4.59%)\nOilseed Complex (7.88%)\nCoffee, tea, cocoa and spices (7.14%)\nSugar, sugar preparations and honey (4.07%)\n::>\n\n<::transcription of the content\n: chart::\nLIFDCs - 2000\n\nHorizontal stacked bar chart showing the composition of food import bills for LIFDCs in 2000.\n\nThe bar is segmented with the following percentages from left to right:\n14.02%\n26.53%\n23.57%\n\nLegend:\nAnimal proteins\nVegetables and fruits (9.46%)\nCereals and cereal preparations\nBeverages (2.01%)\nMiscellaneous edible products and preparations (7.32%)\nOilseed Complex\nCoffee, tea, cocoa and spices (7.22%)\nSugar, sugar preparations and honey (9.87%)\n::>\n\n<::transcription of the content\n: chart::\nWORLD - 2017\n\nHorizontal stacked bar chart showing the composition of food import bills for the World in 2017.\n\nThe bar is segmented with the following percentages from left to right:\n27.01%\n18.51%\n17.34%\n12.29%\n\nLegend:\nAnimal proteins\nVegetables and fruits\nCereals and cereal preparations\nBeverages (6.65%)\nMiscellaneous edible products and preparations (6.69%)\nOilseed Complex\nCoffee, tea, cocoa and spices (7.69%)\nSugar, sugar preparations and honey (3.82%)\n::>\n\n<::transcription of the content\n: chart::\nLIFDCs - 2017\n\nHorizontal stacked bar chart showing the composition of food import bills for LIFDCs in 2017.\n\nThe bar is segmented with the following percentages from left to right:\n15.12%\n23.29%\n28.52%\n\nLegend:\nAnimal proteins (9.13%)\nVegetables and fruits\nCereals and cereal preparations\nBeverages (1.98%)\nMiscellaneous edible products and preparations (8.61%)\nOilseed Complex\nCoffee, tea, cocoa and spices (4.23%)\nSugar, sugar preparations and honey (9.12%)\n::>",
+            "grounding": {
+                "box": {
+                    "left": 0.07388830184936523,
+                    "top": 0.06442981958389282,
+                    "right": 0.9266570806503296,
+                    "bottom": 0.6410415768623352
+                },
                 "page": 4
             },
-            {
-                "chunk_id": "b8e35cc0-e4e8-4397-a6c3-6771dfe66b31",
-                "chunk_type": "figure",
-                "text": "Summary : This horizontal bar chart shows the percentage composition of major food and beverage export categories worldwide in 2017.\n\nbar chart:\n# Title & Axes :\n  • Title: \"WORLD - 2017\"\n  • Y-axis: Year (single value: 2017)\n  • X-axis: Percentage of total exports (0 to 100)\n  • Tick labels: 0, 20, 40, 60, 80, 100\n\n# Data Points :\n  • Animal proteins: 27.01%\n  • Vegetables and fruits: 18.51%\n  • Cereals and cereal preparations: 17.34%\n  • Miscellaneous edible products and preparations: 6.69%\n  • Oilseed Complex: 6.69%\n  • Coffee, tea, cocoa and spices: 7.69%\n  • Beverages: 6.65%\n  • Sugar, sugar preparations and honey: 3.82%\n\n# Design Encodings :\n  • Each category is represented by a distinct color bar segment.\n  • A color legend below the chart matches each category to its color.\n  • Percentages are labeled directly on the bar segments.\n\n# Analysis :\n  • Animal proteins constitute the largest share of world food and beverage exports in 2017 (27.01%).\n  • Vegetables and fruits (18.51%) and cereals and cereal preparations (17.34%) are the next largest categories.\n  • Coffee, tea, cocoa and spices (7.69%) and oilseed complex (6.69%) are mid-sized contributors.\n  • Sugar, sugar preparations and honey have the smallest share (3.82%).\n  • The distribution is right-skewed, with a few categories dominating the total export composition.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.0815354585647583,
-                            "t": 0.38199490308761597,
-                            "r": 0.4970209002494812,
-                            "b": 0.6349421143531799
-                        },
-                        "page": 4
-                    }
-                ],
-                "page": 4
-            },
-            {
-                "chunk_id": "e30f3339-efb2-4a0d-a0e6-22d077dfc62f",
-                "chunk_type": "figure",
-                "text": "Summary : This horizontal bar chart shows the percentage breakdown of major food import categories for Low-Income Food-Deficit Countries (LIFDCs) in 2017.\n\nbar chart:\n# Title & Axes :\n  • Title: \"LIFDCs - 2017\"\n  • X-axis: Percentage of total food imports (0 to 100%)\n  • Y-axis: Year (single value: 2017)\n  • Tick labels: 0, 20, 40, 60, 80, 100\n\n# Data Points :\n  • Animal proteins: 9.13%\n  • Vegetables and fruits: 15.12%\n  • Cereals and cereal preparations: 28.52%\n  • Beverages: 1.98%\n  • Miscellaneous edible products and preparations: 8.61%\n  • Oilseed complex: 23.29%\n  • Coffee, tea, cocoa and spices: 4.23%\n  • Sugar, sugar preparations and honey: 9.12%\n\n# Design Encodings :\n  • Each category is represented by a distinct color bar.\n  • Categories are listed in a legend with matching colors.\n  • Percentages are displayed inside or adjacent to each bar segment.\n\n# Distribution & Trends :\n  • Cereals and cereal preparations have the largest share (28.52%).\n  • Oilseed complex is the second largest (23.29%).\n  • Vegetables and fruits (15.12%) and animal proteins (9.13%) are mid-range.\n  • Beverages have the smallest share (1.98%).\n  • Other categories range from 4.23% to 9.13%.\n\n# Analysis :\n  • The import structure for LIFDCs in 2017 is dominated by cereals and cereal preparations, followed by oilseed complex.\n  • Animal proteins, sugar, and miscellaneous edible products each contribute around 9%.\n  • Beverages and coffee/tea/cocoa/spices are minor components.\n  • The distribution suggests a reliance on staple foods and oilseeds, with less emphasis on luxury or processed items.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5114847421646118,
-                            "t": 0.3797374963760376,
-                            "r": 0.9182440042495728,
-                            "b": 0.634762167930603
-                        },
-                        "page": 4
-                    }
-                ],
-                "page": 4
-            }
-        ]
-    }
+            "page": 4
+        }
+    ]
 }

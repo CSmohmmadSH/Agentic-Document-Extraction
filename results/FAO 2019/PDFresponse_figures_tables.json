@@ -1,147 +1,140 @@
 {
     "metadata": {
-        "parse_id": "dogjjeu8hn9axtv9j1w2b80rg",
-        "page_count": 3,
-        "processed_at": "2025-10-06T16:05:29.955832+00:00",
-        "pages_processed": 3,
-        "processing_time_ms": 21073,
         "filename": "2019-151-153.pdf",
-        "user_id": "xstlzlfa739z",
-        "pages_rotation_angles": {
-            "0": 0.0,
-            "1": 0.0,
-            "2": 0.0
-        }
+        "org_id": null,
+        "page_count": 3,
+        "duration_ms": 23007,
+        "credit_usage": 9.0,
+        "job_id": "f66nwkc0m0wwgb8s9j1ra8mnv",
+        "version": "dpt-2-20250919"
     },
-    "errors": [],
-    "data": {
-        "figures_tables_only": true,
-        "kept_types": [
-            "figure",
-            "table"
-        ],
-        "total_chunks": 24,
-        "kept_count": 7,
-        "chunks": [
-            {
-                "chunk_id": "61dd83fd-c940-4dab-9839-a62d833a8a40",
-                "chunk_type": "figure",
-                "text": "Summary : This figure shows the historical futures prices of three major agricultural commodities—wheat, maize, and soybeans—traded on the Chicago Board of Trade (CBOT) from 2015 to 2019, with prices given in USD per tonne.\n\nline chart:\n# Title & Axes :\n  • Title: \"CBOT futures prices\"\n  • Y-axis: \"USD per tonne\", with tick marks at 50, 200, 350, and 500.\n  • X-axis: Years from 2015 to 2019, with tick marks for each year.\n\n# Data Points :\n  • Wheat (dark blue solid line): \n      – Prices fluctuate between approximately 150 and 225 USD/tonne.\n      – Notable peaks around 2016 and 2018.\n  • Maize (orange dashed line): \n      – Prices remain relatively stable, mostly between 125 and 175 USD/tonne.\n      – Less pronounced fluctuations compared to wheat and soybeans.\n  • Soybeans (light blue solid line): \n      – Prices are consistently higher than wheat and maize, ranging from about 300 to 400 USD/tonne.\n      – A sharp peak occurs around 2016, with a subsequent decline and moderate fluctuations.\n\n# Design Encodings :\n  • Wheat: dark blue solid line.\n  • Maize: orange dashed line.\n  • Soybeans: light blue solid line.\n  • All three series are plotted on the same axes for direct comparison.\n  • No log-scales, error bars, or confidence bands are present.\n\n# Distribution & Trends :\n  • Soybeans show the highest price levels and the greatest volatility, with a pronounced peak in 2016.\n  • Wheat prices are intermediate, with visible peaks and troughs, especially in 2016 and 2018.\n  • Maize prices are the lowest and most stable, with only minor fluctuations over the period.\n\n# Analysis :\n  • Soybeans experienced a significant price spike in 2016, followed by a decline and moderate volatility.\n  • Wheat prices also show notable peaks, particularly in 2016 and 2018, but remain below soybeans.\n  • Maize prices are relatively stable throughout the period, with less pronounced peaks or troughs.\n  • All three commodities show some degree of co-movement, but soybeans are the most volatile and maize the least.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07798498868942261,
-                            "t": 0.3608960807323456,
-                            "r": 0.494987428188324,
-                            "b": 0.6427607536315918
-                        },
-                        "page": 0
-                    }
-                ],
+    "figures_tables_only": true,
+    "kept_types": [
+        "figure",
+        "table"
+    ],
+    "total_chunks": 24,
+    "kept_count": 8,
+    "chunks": [
+        {
+            "id": "fa971155-298e-4a18-aa06-01918cd7b4bd",
+            "type": "figure",
+            "markdown": "<a id='fa971155-298e-4a18-aa06-01918cd7b4bd'></a>\n\n<::CBOT futures prices\n: line chart\n: The chart displays CBOT futures prices in USD per tonne from 2015 to 2019. The y-axis ranges from 50 to 500 USD per tonne, with major ticks at 50, 200, 350, and 500. The x-axis represents years from 2015 to 2019.\n: Three lines represent different commodities:\n: - Wheat: A solid blue line, generally fluctuating between 150 and 200 USD per tonne, with a peak around 2016 and another around 2018.\n: - Maize: A dotted orange line, generally fluctuating between 150 and 200 USD per tonne, showing similar trends to Wheat but often slightly lower.\n: - Soybeans: A solid light blue line, fluctuating between approximately 300 and 450 USD per tonne, with a significant peak in mid-2016 and another smaller peak in early 2017, then generally declining towards 2019.\n: The legend indicates:\n: - Wheat: solid blue line\n: - Maize: dotted orange line\n: - Soybeans: solid light blue line::>",
+            "grounding": {
+                "box": {
+                    "left": 0.07557034492492676,
+                    "top": 0.3596530854701996,
+                    "right": 0.4946577548980713,
+                    "bottom": 0.6404805183410645
+                },
                 "page": 0
             },
-            {
-                "chunk_id": "25e414e2-78bc-4b68-be16-2c8abdb2af6c",
-                "chunk_type": "figure",
-                "text": "Summary : This figure shows the volumes of CBOT futures contracts traded for wheat, maize, and soybeans from 2015 to 2019, measured in thousands of contracts.\n\nline chart:\n# Title & Axes :\n  • Title: \"CBOT futures volumes\"\n  • Y-axis: \"thousand contracts\", range from 0 to 600, tick at 0, 200, 400, 600.\n  • X-axis: Years from 2015 to 2019, tick marks at each year.\n\n# Data Points :\n  • Wheat (solid dark blue line): fluctuates between approximately 50 and 250 thousand contracts, with frequent peaks and troughs.\n  • Maize (dashed orange line): ranges from about 150 to 500 thousand contracts, with higher volatility and more pronounced peaks.\n  • Soybeans (solid light blue line): generally between 50 and 250 thousand contracts, with less volatility than maize but more than wheat.\n\n# Design Encodings :\n  • Wheat: solid dark blue line.\n  • Maize: dashed orange line.\n  • Soybeans: solid light blue line.\n  • All series plotted on the same axes.\n  • No log scale, no error bars, no confidence bands.\n\n# Distribution & Trends :\n  • Maize consistently has the highest volume and greatest volatility, with frequent spikes above 400 thousand contracts.\n  • Wheat and soybeans have similar volume ranges, but wheat shows more frequent sharp changes.\n  • All three commodities show cyclical fluctuations, with no clear monotonic trend over the years.\n\n# Analysis :\n  • Maize futures volumes are consistently higher and more volatile than wheat and soybeans.\n  • Wheat and soybeans have similar trading volumes, but wheat exhibits more frequent and sharper fluctuations.\n  • No commodity shows a clear upward or downward trend over the 2015–2019 period; instead, all display cyclical patterns with regular peaks and troughs.\n  • Maize peaks often exceed 400 thousand contracts, while wheat and soybeans rarely surpass 250 thousand contracts.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5082810521125793,
-                            "t": 0.36169013381004333,
-                            "r": 0.9220804572105408,
-                            "b": 0.6425213813781738
-                        },
-                        "page": 0
-                    }
-                ],
+            "page": 0
+        },
+        {
+            "id": "2bd6f152-0771-438b-be14-001333ce5bfc",
+            "type": "figure",
+            "markdown": "<a id='2bd6f152-0771-438b-be14-001333ce5bfc'></a>\n\n<::Historical volatility (30 days) chart\n: This is a line chart showing the historical volatility (in percent) of Wheat, Maize, and Soybeans from 2015 to 2019.\n\nY-axis: percent, with labels 0, 15, 30, 45.\nX-axis: Years, with labels 2015, 2016, 2017, 2018, 2019.\n\nLegend:\n- Wheat: represented by a solid dark blue line.\n- Maize: represented by a dashed orange line.\n- Soybeans: represented by a solid light blue line.\n\nThe chart shows the volatility of all three commodities fluctuating over the years, generally between 10% and 40%. Wheat and Maize often exhibit similar volatility patterns, while Soybeans can show different trends at times.\n: chart::>",
+            "grounding": {
+                "box": {
+                    "left": 0.07483237981796265,
+                    "top": 0.6411402821540833,
+                    "right": 0.49508070945739746,
+                    "bottom": 0.9207744002342224
+                },
                 "page": 0
             },
-            {
-                "chunk_id": "9a33151f-0015-40d7-ac2c-c73273eb66cc",
-                "chunk_type": "figure",
-                "text": "Summary : This figure shows the historical 30-day volatility (in percent) for three agricultural commodities—Wheat, Maize, and Soybeans—over the period from 2015 to 2019.\n\nline chart:\n# Title & Axes :\n  • Title: \"Historical volatility (30 days)\"\n  • Y-axis: \"percent\" (range: 0 to 45)\n  • X-axis: Years from 2015 to 2019, with tick marks at each year.\n\n# Data Points :\n  • Wheat (dark blue solid line): Volatility fluctuates between approximately 10% and 40% throughout the period.\n  • Maize (orange dashed line): Volatility generally ranges from about 10% to 35%, with several peaks and troughs.\n  • Soybeans (light blue solid line): Volatility mostly stays between 10% and 30%, with fewer sharp peaks compared to Wheat and Maize.\n\n# Design Encodings :\n  • Wheat: dark blue solid line.\n  • Maize: orange dashed line.\n  • Soybeans: light blue solid line.\n  • All series plotted on the same axes for direct comparison.\n\n# Distribution & Trends :\n  • All three commodities show cyclical volatility patterns, with repeated peaks and troughs.\n  • Wheat exhibits the highest volatility spikes, reaching above 40% at times.\n  • Maize and Soybeans have lower and less frequent volatility peaks.\n  • Volatility for all commodities tends to cluster around 15–30%, with occasional drops below 15%.\n\n# Analysis :\n  • Wheat is consistently the most volatile commodity, with frequent and pronounced spikes.\n  • Maize and Soybeans show similar volatility patterns, but with lower peaks and less dramatic fluctuations.\n  • All three commodities experience periods of increased volatility, often coinciding, suggesting possible market-wide factors affecting all grains.\n  • There are intervals, especially in 2016 and 2018, where volatility for all commodities rises sharply, followed by periods of relative calm.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.07737906277179718,
-                            "t": 0.6421563625335693,
-                            "r": 0.493410587310791,
-                            "b": 0.9192937612533569
-                        },
-                        "page": 0
-                    }
-                ],
+            "page": 0
+        },
+        {
+            "id": "6c150ba3-a471-450b-bcaa-6c6c43d31f99",
+            "type": "figure",
+            "markdown": "<a id='6c150ba3-a471-450b-bcaa-6c6c43d31f99'></a>\n\n<::CBOT futures volumes: line chart::thousand contracts6004002000201520162017Wheat... Maize20182019Soybeans::>",
+            "grounding": {
+                "box": {
+                    "left": 0.5051649808883667,
+                    "top": 0.35963183641433716,
+                    "right": 0.9240143299102783,
+                    "bottom": 0.6425040364265442
+                },
                 "page": 0
             },
-            {
-                "chunk_id": "3872be4f-af6a-4c4f-ab92-419f0be17e08",
-                "chunk_type": "figure",
-                "text": "Summary : This line chart shows the implied volatility (in percent) for three agricultural commodities—Wheat, Maize, and Soybeans—over the period from 2015 to 2019.\n\nline chart:\nTitle & Axes :\n  • Title: \"Implied volatility\"\n  • Y-axis: \"percent\", with tick marks at 0, 15, 30, and 45.\n  • X-axis: Years from 2015 to 2019, with tick marks at each year.\n\nData Points :\n  • Wheat (dark blue solid line): Implied volatility fluctuates between approximately 10% and 45% over the period, with several sharp peaks above 30% (notably in 2015, 2016, and 2017).\n  • Maize (orange dashed line): Implied volatility generally ranges from about 10% to 35%, with less pronounced peaks than wheat, and a smoother pattern.\n  • Soybeans (light blue solid line): Implied volatility mostly ranges from about 10% to 30%, with the lowest volatility among the three, and fewer sharp spikes.\n\nDesign Encodings :\n  • Wheat: dark blue solid line.\n  • Maize: orange dashed line.\n  • Soybeans: light blue solid line.\n  • All three series plotted on the same axes for direct comparison.\n\nDistribution & Trends :\n  • All three commodities show cyclical fluctuations in implied volatility, with periods of higher volatility interspersed with calmer periods.\n  • Wheat consistently exhibits the highest and most volatile peaks.\n  • Maize and soybeans have lower and more stable implied volatility, with soybeans generally the lowest.\n  • There are notable spikes in volatility for all three commodities around 2015–2017, with a general decline in volatility after 2017.\n\nAnalysis :\n  • Wheat experiences the most pronounced and frequent spikes in implied volatility, suggesting greater sensitivity to market shocks or news.\n  • Maize and soybeans show similar, but less extreme, volatility patterns.\n  • All three commodities display a general trend of declining implied volatility from 2017 to 2019.\n  • The volatility of all three commodities appears to be somewhat correlated, with peaks and troughs occurring at similar times, though the magnitude differs.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5084010362625122,
-                            "t": 0.643747866153717,
-                            "r": 0.9223973751068115,
-                            "b": 0.919638454914093
-                        },
-                        "page": 0
-                    }
-                ],
+            "page": 0
+        },
+        {
+            "id": "4f886a55-1c9d-436f-adaf-8008e57ef095",
+            "type": "figure",
+            "markdown": "<a id='4f886a55-1c9d-436f-adaf-8008e57ef095'></a>\n\n<::Implied volatility\n: chart\n: The chart shows implied volatility in percent over time from 2015 to 2019. The y-axis is labeled \"percent\" and ranges from 0 to 45, with major ticks at 15, 30, and 45. The x-axis represents years from 2015 to 2019.\n: Three lines represent different commodities:\n: - Wheat: represented by a solid dark blue line.\n: - Maize: represented by a dashed orange line.\n: - Soybeans: represented by a solid light blue line.\n: All three lines show fluctuations in implied volatility, generally ranging between 10 and 40 percent, with several peaks and troughs throughout the period. Wheat and Maize tend to have higher volatility than Soybeans, especially during peak periods.::>",
+            "grounding": {
+                "box": {
+                    "left": 0.5055866837501526,
+                    "top": 0.6418638229370117,
+                    "right": 0.9236591458320618,
+                    "bottom": 0.9210648536682129
+                },
                 "page": 0
             },
-            {
-                "chunk_id": "647c0fcf-3952-4619-a0a9-68d570f03466",
-                "chunk_type": "figure",
-                "text": "Summary : This figure presents forward price curves for three major crops—Wheat, Maize, and Soybeans—showing how their projected prices (USD per tonne) evolved over time for the years 2017, 2018, and 2019, as of April in each respective year.\n\nline chart:\n# Title & Axes :\n  • Main title: \"Forward curves snapshots as of April 2017, 2018 and 2019\".\n  • Subtitles: \"Wheat\", \"Maize\", \"Soybeans\".\n  • Y-axis label: \"USD per tonne\".\n  • Y-axis ticks (Wheat): 120, 144, 168, 192, 216, 240.\n  • Y-axis ticks (Maize): 130, 140, 150, 160, 170, 180.\n  • X-axis: Monthly intervals from May to the following March/July (e.g., May, Jul, Sep, Dec, Mar, Jul).\n  • No explicit axis for Soybeans (no data shown).\n\n# Data Points :\n  ## Wheat :\n    • Three series, each for a different year:\n      – 2017 (yellow squares): Starts near 150 USD/tonne in May, rises gradually to about 192 USD/tonne by the following March.\n      – 2018 (purple squares): Starts near 192 USD/tonne in May, rises steadily to about 216 USD/tonne by the following March.\n      – 2019 (green squares): Starts near 168 USD/tonne in May, rises to about 192 USD/tonne by the following March.\n    • All series show monthly data points.\n\n  ## Maize :\n    • Three series, each for a different year:\n      – 2017 (yellow squares): Starts near 150 USD/tonne in May, rises to about 162 USD/tonne by the following July.\n      – 2018 (purple squares): Starts near 155 USD/tonne in May, rises to about 170 USD/tonne by the following July.\n      – 2019 (green squares): Starts near 140 USD/tonne in May, rises to about 162 USD/tonne by the following July.\n    • All series show monthly data points.\n\n  ## Soybeans :\n    • No data points or curves shown; only the section heading is present.\n\n# Design Encodings :\n  • Each year is represented by a distinct colour and square marker:\n    – 2017: yellow squares.\n    – 2018: purple squares.\n    – 2019: green squares.\n  • Solid lines connect the square markers for each year.\n  • Year labels (\"2017\", \"2018\", \"2019\") are annotated near the start of each curve.\n  • All curves are plotted on the same axes for each crop, facilitating direct comparison.\n\n# Distribution & Trends :\n  ## Wheat :\n    • All years show a generally upward trend in forward prices from May to the following March.\n    • 2018 prices are consistently higher than 2017 and 2019.\n    • 2017 and 2019 start lower but converge near 192 USD/tonne by March.\n\n  ## Maize :\n    • All years show an upward trend from May to July of the following year.\n    • 2018 prices are highest throughout, followed by 2017, then 2019.\n    • 2019 starts lowest but rises steadily, nearly matching 2017 by the end.\n\n# Analysis :\n  • For both Wheat and Maize, forward prices increase over the projected period for all years.\n  • 2018 forward curves are consistently above those for 2017 and 2019, indicating higher market expectations or conditions in that year.\n  • 2019 starts lower for both crops but catches up to 2017 by the end of the period.\n  • Soybeans section is present but contains no data, suggesting either omission or lack of available forward curve information for that crop in this snapshot.\n  • The figure enables year-on-year comparison of market expectations for Wheat and Maize prices, highlighting temporal trends and relative price levels.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5085007548332214,
-                            "t": 0.06988093256950378,
-                            "r": 0.9241431355476379,
-                            "b": 0.6735928058624268
-                        },
-                        "page": 1
-                    }
-                ],
+            "page": 0
+        },
+        {
+            "id": "cc1e5a52-fac3-45d6-afcf-6b801722494d",
+            "type": "figure",
+            "markdown": "<a id='cc1e5a52-fac3-45d6-afcf-6b801722494d'></a>\n\n<::Forward curves snapshots as of April 2017, 2018 and 2019\nWheat\n\nThe line chart displays \"USD per tonne\" on the y-axis, with values ranging from 120 to 240. The x-axis represents months from May to March. Three distinct lines illustrate the forward curves for different years:\n- **2017:** Represented by a blue line with yellow square markers, starting around 150 USD/tonne in May and gradually increasing to approximately 200 USD/tonne by the following March.\n- **2018:** Represented by an orange line with purple square markers, starting around 190 USD/tonne in May and showing a consistent upward trend to approximately 218 USD/tonne by the following March.\n- **2019:** Represented by a green line with green square markers, starting around 160 USD/tonne in May and generally following the trend of 2017 but at a higher value, reaching approximately 205 USD/tonne by the following March.\n: chart::>",
+            "grounding": {
+                "box": {
+                    "left": 0.5076271891593933,
+                    "top": 0.06746527552604675,
+                    "right": 0.9267415404319763,
+                    "bottom": 0.38101324439048767
+                },
                 "page": 1
             },
-            {
-                "chunk_id": "9fbfffb9-9841-4b9a-995a-60a07cd89d69",
-                "chunk_type": "figure",
-                "text": "Summary : This figure shows the monthly price trends of soybeans (in USD per tonne) for the years 2017, 2018, and 2019, spanning from May to November of the following year.\n\nline chart:\nTitle & Axes :\n  • Title: \"Soybeans\"\n  • Y-axis: \"USD per tonne\", with tick marks at 250, 282, 314, 346, 378, 410.\n  • X-axis: Months from May to November (sequence: May, Jul, Aug, Sep, Nov, Jan, Mar, May, Jul, Aug, Sep, Nov).\n\nData Points :\n  • 2017 (yellow squares): Prices start at 346 USD/tonne in May and remain nearly flat, ending at about 346 USD/tonne in November of the following year.\n  • 2018 (purple squares): Prices start at 378 USD/tonne in May, remain mostly flat with a slight dip after November, and end at about 362 USD/tonne in November of the following year.\n  • 2019 (green squares): Prices start at 314 USD/tonne in May and show a steady increase, ending at about 346 USD/tonne in November of the following year.\n\nDesign Encodings :\n  • 2017: Yellow squares, horizontal line.\n  • 2018: Purple squares, horizontal line.\n  • 2019: Green squares, upward-sloping line.\n  • Each year is labeled directly on the plot.\n  • No error bars or confidence intervals shown.\n\nDistribution & Trends :\n  • 2017: Flat trend, little to no change in price.\n  • 2018: Slight downward trend after November, but generally flat.\n  • 2019: Upward trend, prices rise steadily from May to November.\n\nAnalysis :\n  • Soybean prices in 2017 and 2018 were relatively stable, with 2018 starting higher but declining slightly.\n  • 2019 shows a clear upward trend, with prices rising from the lowest starting point to match 2017 levels by the end of the period.\n  • The price gap between years narrows by November, with all three series converging near 346 USD/tonne.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5117472410202026,
-                            "t": 0.6487374305725098,
-                            "r": 0.9241575002670288,
-                            "b": 0.9173229932785034
-                        },
-                        "page": 1
-                    }
-                ],
+            "page": 1
+        },
+        {
+            "id": "d6ab6e9d-7d26-4428-a375-e425a3555d7e",
+            "type": "figure",
+            "markdown": "<a id='d6ab6e9d-7d26-4428-a375-e425a3555d7e'></a>\n\n<::Maize\n: line chart::>\n<::The chart is titled \"Maize\" and displays the price in \"USD per tonne\" on the y-axis, ranging from 130 to 180. The x-axis represents months from May to July across multiple years. Three lines represent different years:\n- A purple line with square markers represents 2018, starting around 155 in May and peaking around 170 in July, then fluctuating.\n- A yellow line with square markers represents 2017, starting around 140 in May and generally increasing to around 165 in July.\n- A green line with square markers represents 2019, starting around 138 in May and generally increasing to around 168 in July.\n: chart::>",
+            "grounding": {
+                "box": {
+                    "left": 0.507827639579773,
+                    "top": 0.38689643144607544,
+                    "right": 0.9264696836471558,
+                    "bottom": 0.6339332461357117
+                },
                 "page": 1
             },
-            {
-                "chunk_id": "6c4509ef-b52a-41a6-b876-a3817f887f63",
-                "chunk_type": "figure",
-                "text": "Summary : This figure presents three time-series line charts showing the CBOT net-length as a percentage of open interests for wheat, maize, and soybeans from January 2015 to April 2019. Each chart compares three participant categories: Commercial, Managed Money, and Swap Dealers.\n\nline charts:\n# Wheat :\n  Title & Axes :\n    • Title: \"CBOT net-length as % of open interests (Jan 2015 - April 2019)\"\n    • Y-axis: percent (range: -60 to 60)\n    • X-axis: years (2015 to 2019)\n  Data Points :\n    • Commercial (dark blue area): fluctuates mostly below zero, with troughs near -40% and peaks near 0%.\n    • Managed money (orange line): oscillates between approximately -40% and +20%, with several sharp spikes and dips.\n    • Swap dealers (light blue area): consistently above zero, generally between 10% and 20%.\n  Design Encodings :\n    • Commercial: dark blue filled area.\n    • Managed money: orange line.\n    • Swap dealers: light blue filled area.\n  Distribution & Trends :\n    • Commercial and managed money show inverse patterns, with managed money more volatile.\n    • Swap dealers remain positive and stable.\n\n# Maize :\n  Title & Axes :\n    • Title: \"CBOT net-length as % of open interests (Jan 2015 - April 2019)\"\n    • Y-axis: percent (range: -60 to 40)\n    • X-axis: years (2015 to 2019)\n  Data Points :\n    • Commercial (dark blue area): mostly negative, with troughs near -40% and peaks near 0%.\n    • Managed money (orange line): fluctuates between -40% and +20%, with frequent sharp changes.\n    • Swap dealers (light blue area): positive, generally between 10% and 20%.\n  Design Encodings :\n    • Commercial: dark blue filled area.\n    • Managed money: orange line.\n    • Swap dealers: light blue filled area.\n  Distribution & Trends :\n    • Commercial and managed money are inversely related, with managed money showing more volatility.\n    • Swap dealers remain positive and stable.\n\n# Soybeans :\n  Title & Axes :\n    • Title: \"CBOT net-length as % of open interests (Jan 2015 - April 2019)\"\n    • Y-axis: percent (range: -60 to 20)\n    • X-axis: years (2015 to 2019)\n  Data Points :\n    • Commercial (dark blue area): mostly negative, with troughs near -40% and peaks near 0%.\n    • Managed money (orange line): fluctuates between -40% and +20%, with several sharp spikes and dips.\n    • Swap dealers (light blue area): positive, generally between 10% and 20%.\n  Design Encodings :\n    • Commercial: dark blue filled area.\n    • Managed money: orange line.\n    • Swap dealers: light blue filled area.\n  Distribution & Trends :\n    • Commercial and managed money are inversely related, with managed money showing more volatility.\n    • Swap dealers remain positive and stable.\n\nAnalysis :\n  • Across all three commodities (wheat, maize, soybeans), commercial participants consistently hold net short positions (negative percentages), while swap dealers maintain net long positions (positive percentages).\n  • Managed money positions are highly volatile, frequently crossing above and below zero, and often move in the opposite direction to commercial positions.\n  • Swap dealers' net-length is the most stable and consistently positive across all commodities and years.\n  • The overall pattern suggests a persistent inverse relationship between commercial and managed money positions, with swap dealers acting as a stabilising long presence.",
-                "grounding": [
-                    {
-                        "box": {
-                            "l": 0.5046077966690063,
-                            "t": 0.07198303937911987,
-                            "r": 0.9247678518295288,
-                            "b": 0.9163281917572021
-                        },
-                        "page": 2
-                    }
-                ],
+            "page": 1
+        },
+        {
+            "id": "b3833d50-e55e-4047-8ef8-0e241cfaff70",
+            "type": "figure",
+            "markdown": "<a id='b3833d50-e55e-4047-8ef8-0e241cfaff70'></a>\n\n<::Soybeans price chart\n: chart\n: Title: Soybeans\n: Y-axis: USD per tonne (values: 250",
+            "grounding": {
+                "box": {
+                    "left": 0.5065586566925049,
+                    "top": 0.6441705226898193,
+                    "right": 0.9279985427856445,
+                    "bottom": 0.919700026512146
+                },
+                "page": 1
+            },
+            "page": 1
+        },
+        {
+            "id": "1432fbc7-5c79-45d0-b06f-3dc60d199814",
+            "type": "figure",
+            "markdown": "<a id='1432fbc7-5c79-45d0-b06f-3dc60d199814'></a>\n\nCBOT net-length as % of open interests (Jan 2015 - April 2019)\n<::transcription of the content\n: chart::\nChart title: Wheat\nY-axis: percent, values from -60 to 60\nX-axis: 2015, 2016, 2017, 2018, 2019\nLegend: Commercial (dark blue area), Managed money (orange line), Swap dealers (light blue area)\nDescription: A line chart showing the net-length as a percentage of open interests for Wheat over time. The 'Commercial' series is represented by a dark blue area, generally below zero. The 'Managed money' series is an orange line, fluctuating around zero with several peaks and troughs. The 'Swap dealers' series is a light blue area, generally above zero.::>\n<::transcription of the content\n: chart::\nChart title: Maize\nY-axis: percent, values from -60 to 40\nX-axis: 2015, 2016, 2017, 2018, 2019\nLegend: Commercial (dark blue area), Managed money (orange line), Swap dealers (light blue area)\nDescription: A line chart showing the net-length as a percentage of open interests for Maize over time. The 'Commercial' series is represented by a dark blue area, generally below zero. The 'Managed money' series is an orange line, fluctuating around zero with several peaks and troughs. The 'Swap dealers' series is a light blue area, generally above zero.::>\n<::transcription of the content\n: chart::\nChart title: Soybeans\nY-axis: percent, values from -60 to 40\nX-axis: 2015, 2016, 2017, 2018, 2019\nLegend: Commercial (dark blue area), Managed money (orange line), Swap dealers (light blue area)\nDescription: A line chart showing the net-length as a percentage of open interests for Soybeans over time. The 'Commercial' series is represented by a dark blue area, generally below zero. The 'Managed money' series is an orange line, fluctuating around zero with several peaks and troughs. The 'Swap dealers' series is a light blue area, generally above zero.::>",
+            "grounding": {
+                "box": {
+                    "left": 0.5056216716766357,
+                    "top": 0.07214751839637756,
+                    "right": 0.9247851371765137,
+                    "bottom": 0.9203236103057861
+                },
                 "page": 2
-            }
-        ]
-    }
+            },
+            "page": 2
+        }
+    ]
 }
