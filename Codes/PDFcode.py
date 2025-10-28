@@ -10,7 +10,7 @@ PDFS_DIR = BASE_DIR / "pdfs"
 
 # Ask user for PDF file path
 print("=" * 60)
-print("PDF Document Extraction Tool (ADE Parse)")
+    print("PDF Document Extraction Tool (ADE Parse)")
 print("=" * 60)
 pdf_input = input("Enter the path to your PDF file: ").strip()
 
@@ -233,10 +233,3 @@ print(f"✅ Figures/Tables Markdown → {out_fig_tab_md}")
 print("\n" + "=" * 60)
 print("Processing complete!")
 print("=" * 60)
-
-# # Optional preview
-# for i, c in enumerate(filtered, 1):
-#     kind = c["type"]
-#     snippet = (c.get("markdown") or "").strip()
-#     print(f"\n--- Kept #{i} [{kind}] id={c['id']} ---")
-#     print(snippet[:400] + ('...' if len(snippet) > 400 else ''))

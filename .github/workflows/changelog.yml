@@ -1,0 +1,32 @@
+name: Update changelog
+on:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: write
+
+jobs:
+  changelog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Generate changelog from commits
+        run: |
+          {
+            echo "# Changelog"
+            echo
+            echo "## $(date +%Y-%m-%d)"
+            git log --pretty=format:"- %s (%h)" --no-merges --date=short
+          } > CHANGELOG.md
+      - name: Commit and push changelog
+        run: |
+          if [[ -n $(git status --porcelain) ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add CHANGELOG.md
+            git commit -m "docs: auto-update CHANGELOG"
+            git push
+          fi
