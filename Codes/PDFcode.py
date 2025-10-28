@@ -10,7 +10,7 @@ PDFS_DIR = BASE_DIR / "pdfs"
 
 # Ask user for PDF file path
 print("=" * 60)
-    print("PDF Document Extraction Tool (ADE Parse)")
+print("PDF Document Extraction Tool (ADE Parse)")
 print("=" * 60)
 pdf_input = input("Enter the path to your PDF file: ").strip()
 
