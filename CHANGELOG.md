@@ -1,6 +1,9 @@
 # Changelog
 
-## Initial release (2025-10-28)
+## 2025-10-28
+- add changelog file (9af11c2)
+- add changelog file (c1f1163)
+- docs: add CHANGELOG generated from commits (cae2015)
 - Update code to use new api (ADE Parse) Update result (5fdb6bf)
 - Update code to use new api (ADE Parse) Update result (c3571be)
 - Update code to use new api (ADE Parse) Update result (19426df)
