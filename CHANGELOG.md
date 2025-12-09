@@ -1,6 +1,8 @@
 # Changelog
 
 ## 2025-12-09
+- FINAL VERSION (23be756)
+- docs: auto-update CHANGELOG (340f355)
 - FINAL VERSION (c34e2a1)
 - docs: auto-update CHANGELOG (5af789a)
 - add changelog file (9af11c2)
