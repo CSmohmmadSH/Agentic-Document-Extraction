@@ -1,0 +1,25 @@
+# Python virtual environment
+myenv/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE / Editor files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# Site-packages (should NOT be in repo)
+site-packages/
+*/site-packages/
+
+# Logs and build artifacts
+*.log
+
+# Results folder (optional: remove if you want to track results too)
+# results/
