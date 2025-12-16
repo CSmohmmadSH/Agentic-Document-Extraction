@@ -1,6 +1,8 @@
 # Changelog
 
 ## 2025-12-09
+- Clean repo and re-add files with proper .gitignore (c26dda0)
+- docs: auto-update CHANGELOG (bc86a50)
 - FINAL VERSION (23be756)
 - docs: auto-update CHANGELOG (340f355)
 - FINAL VERSION (c34e2a1)
