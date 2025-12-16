@@ -10,7 +10,7 @@
     --primary-soft: rgba(37, 99, 235, 0.18);
     --accent: #38bdf8;
     --text-main: #e5e7eb;
-    --text-muted: #9ca3af;
+    --text-muted: #f8f9fa;
 }
 
 /* whole app */
@@ -18,7 +18,7 @@ body {
     direction: rtl;
     text-align: right;
     font-family: "Tajawal", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    background: radial-gradient(circle at top, #0b1120 0, #020617 45%, #000 100%);
+    background: #212121;
     color: var(--text-main);
     min-height: 100vh;
 }
@@ -31,7 +31,7 @@ body {
 
 /* ---- Navbar ---- */
 .app-navbar {
-    background: linear-gradient(90deg, #020617, #020617 40%, #111827 100%);
+    background: #212121;
     border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -95,9 +95,14 @@ body {
 .card-title {
     font-weight: 700;
     font-size: 1.1rem;
+    color: var(--text-muted);
 }
 
 .card-text {
+    color: var(--text-muted);
+}
+
+.mb-3{
     color: var(--text-muted);
 }
 
@@ -153,12 +158,16 @@ body {
 
 .form-check-label {
     padding-right: 0.35rem;
+    color: var(--text-muted);
 }
 
 /* ---- Typography helpers ---- */
 .text-muted-soft {
     color: var(--text-muted);
     font-size: 0.9rem;
+}
+.text-muted{
+    color: var(--text-muted) !important;
 }
 
 /* ---- Tables / history ---- */

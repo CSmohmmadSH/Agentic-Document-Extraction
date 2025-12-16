@@ -4,6 +4,7 @@ import os
 import re
 from datetime import datetime
 from pathlib import Path
+
 from dotenv import load_dotenv
 from flask import (
     Flask,
@@ -189,11 +190,18 @@ def call_dpt_with_pdf(pdf_bytes: bytes, filename: str) -> dict:
     files = {
         "document": (filename, pdf_bytes, "application/pdf"),
     }
+    
+    # -----------------------------------------------------------
+    # UPDATE: Set model to 'dpt-2-latest' for the new DPT-2 engine
+    # -----------------------------------------------------------
+    data_payload = {
+        "model": "dpt-2-latest" 
+    }
 
     resp = requests.post(
         API_URL,
         files=files,
-        data={},
+        data=data_payload,  # Changed from empty dict to include model
         headers=HEADERS,
         timeout=120,
     )
