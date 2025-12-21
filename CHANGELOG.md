@@ -1,6 +1,8 @@
 # Changelog
 
-## 2025-12-16
+## 2025-12-21
+- fix: ensure Markdown tables include missing values (d1db0fa)
+- docs: auto-update CHANGELOG (8c7f712)
 - UPDATE STYLES (0bcff49)
 - docs: auto-update CHANGELOG (825da69)
 - Clean repo and re-add files with proper .gitignore (c26dda0)
