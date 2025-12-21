@@ -4,7 +4,7 @@ import os
 import re
 from datetime import datetime
 from pathlib import Path
-
+import pandas as pd
 from dotenv import load_dotenv
 from flask import (
     Flask,
@@ -70,54 +70,31 @@ def guess_title(c: dict):
     return f"{kind} {c.get('id','')}"
 
 
+
 def html_table_to_markdown(html: str) -> str | None:
     if not isinstance(html, str) or "<table" not in html.lower():
         return None
-    try:
-        from bs4 import BeautifulSoup
 
-        soup = BeautifulSoup(html, "html.parser")
-        table = soup.find("table")
-        if not table:
+    # Extract only the first <table> block (your chunk includes <a id=...> before it)
+    m = re.search(r"(<table\b.*?</table>)", html, flags=re.IGNORECASE | re.DOTALL)
+    table_html = m.group(1) if m else html
+
+    try:
+
+        dfs = pd.read_html(table_html)  # parses HTML tables
+        if not dfs:
             return None
 
-        headers = []
-        thead = table.find("thead")
-        if thead:
-            hdr_trs = thead.find_all("tr")
-        else:
-            hdr_trs = table.find_all("tr", limit=1)
+        df = dfs[0].fillna("")
 
-        for tr in hdr_trs:
-            ths = [th.get_text(strip=True) for th in tr.find_all(["th"])]
-            if ths:
-                headers = ths
-                break
+        # Drop fully empty columns (optional cleanup)
+        df = df.loc[:, (df != "").any(axis=0)]
 
-        rows = []
-        for tr in table.find_all("tr"):
-            cells = tr.find_all(["td", "th"])
-            if not cells:
-                continue
-            row = [c.get_text(strip=True) for c in cells]
-            if headers and row == headers:
-                continue
-            rows.append(row)
-
-        if not headers and rows:
-            headers = [f"Col {i + 1}" for i in range(len(rows[0]))]
-
-        n = len(headers)
-        norm_rows = [r[:n] + [""] * (n - len(r)) for r in rows]
-
-        md = []
-        md.append("| " + " | ".join(headers) + " |")
-        md.append("| " + " | ".join(["---"] * len(headers)) + " |")
-        for r in norm_rows:
-            md.append("| " + " | ".join(r) + " |")
-        return "\n".join(md)
+        return df.to_markdown(index=False)
     except Exception:
-        return "```html\n" + html.strip() + "\n```"
+        # Fallback: keep the HTML so nothing is lost
+        return "```html\n" + table_html.strip() + "\n```"
+
 
 
 def build_markdown_report(chunks):
