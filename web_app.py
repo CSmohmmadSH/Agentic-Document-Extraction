@@ -83,7 +83,7 @@ def html_table_to_markdown(html: str) -> str | None:
 
         dfs = pd.read_html(table_html)  # parses HTML tables
         if not dfs:
-            return None
+            return None 
 
         df = dfs[0].fillna("")
 
