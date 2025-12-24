@@ -1,6 +1,8 @@
 # Changelog
 
-## 2025-12-21
+## 2025-12-24
+- final version (2f8f069)
+- docs: auto-update CHANGELOG (458e3a4)
 - fix: ensure Markdown tables include missing values (d1db0fa)
 - docs: auto-update CHANGELOG (8c7f712)
 - UPDATE STYLES (0bcff49)
